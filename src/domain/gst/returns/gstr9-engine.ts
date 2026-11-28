@@ -398,7 +398,7 @@ export function buildGstr9(input: Gstr9Input): Gstr9Workings {
       message: `${unfiled.length} period(s) are prepared but not recorded as filed: ${unfiled.map((p) => p.label).join(', ')}.`,
     });
   }
-  issue({ severity: 'info', code: 'advances_not_computed', message: 'Advances received (4F) and e-commerce operator supplies (4G1, 5C1) are not computed. Enter them on the portal if they apply.' });
+  issue({ severity: 'info', code: 'eco_operator_supplies_not_computed', message: 'Supplies on which you pay tax as an e-commerce operator (4G1) are not computed. Enter them on the portal if they apply.' });
   issue({ severity: 'info', code: 'amendments_not_computed', message: 'Amendments (4K, 4L, 5J, 5K) and the next-year amendments in Tables 10 to 13 are not computed. Enter them on the portal if they apply.' });
   issue({ severity: 'info', code: 'tables_10_16_not_computed', message: 'Tables 10 to 16 (previous-year transactions, differential tax, refunds and demands, composition and job-work supplies) are not computed and are not in the file.' });
   issue({ severity: 'info', code: 'reversal_rules_not_split', message: 'Reversals are known only as blocked credit (section 17(5)) and "other". Rules 37, 37A, 38, 39, 42 and 43 (7A to 7D) are not split out, so they show zero; enter them from your workings.' });

@@ -184,7 +184,7 @@
 | 1 | **Every notification amending 17/2017-CT(Rate)** (the original is held). For example, the ones adding restaurant and housekeeping services; the numbers need confirming on the CBIC portal. | Complete s.9(5) services list | E-commerce 14(b) beyond passenger transport and accommodation |
 | 2 | ~~16/2020-CT~~ **received.** It confirms the `Tr` gap is in the official text. A CBIC clarification or FAQ on Rule 43(1)(g) would settle it; until then the engine assumes `Tm`. | Rule 43(1)(g) | Not blocking (assumption recorded) |
 | 3 | ~~14/2019-CT~~ **received** (₹1.5 crore). Optional: the composition threshold for services under s.10(2A) (2/2019-CT(Rate)) | Composition eligibility checks | Nice to have |
-| 4 | **IMS manual/FAQs/advisories; GSTR-2B manual; advisory #389 + ECRRS/RCM statement advisories; 3B auto-population/hard-lock advisories; 3-year-bar advisory; layout note for `at`/`txpd`/`supeco`; GSTR-4 annual + CMP-08 manuals** | Portal behaviour (not law) | Only IMS hard rules and 3B pre-fill; built as warn-only meanwhile |
+| 4 | **IMS manual/FAQs/advisories; GSTR-2B manual; ECRRS/RCM statement advisories; 3B auto-population/hard-lock advisories; 3-year-bar advisory; layout note for `at`/`txpd`/`supeco`; GSTR-4 annual + CMP-08 manuals** | Portal behaviour (not law) | Only IMS hard rules and 3B pre-fill; built as warn-only meanwhile |
 
 Item 4 is not available yet and is tracked in `GST_PENDING.md` §1.
 

@@ -328,7 +328,7 @@ describe('GSTR-9 checks and issues', () => {
   it('says what it cannot compute and that tax paid is unknown', () => {
     const w = buildGstr9(input());
     expect(codes(w)).toEqual(
-      expect.arrayContaining(['ledger_not_imported', 'advances_not_computed', 'tables_10_16_not_computed', 'reversal_rules_not_split']),
+      expect.arrayContaining(['ledger_not_imported', 'eco_operator_supplies_not_computed', 'tables_10_16_not_computed', 'reversal_rules_not_split']),
     );
   });
 
