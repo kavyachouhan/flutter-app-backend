@@ -212,6 +212,103 @@ export function reconcile(
   return results;
 }
 
+/** The counterparty the 2B parser records for imports (the customs authority files no GSTIN). */
+export const CUSTOMS_GSTIN = 'CUSTOMS';
+
+/** A bill of entry as 2B reports it (`impg`, `impgsez`). */
+export interface PortalBillOfEntry {
+  readonly id: string;
+  readonly boeNumber: string;
+  readonly boeDate: string;
+  readonly portCode: string | null;
+  /** IGST plus cess. */
+  readonly totalTax: number;
+}
+
+/** An import purchase bill with its bill-of-entry details. */
+export interface BookBillOfEntry {
+  readonly id: string;
+  readonly boeNumber: string;
+  readonly boeDate: string;
+  readonly portCode: string | null;
+  /** IGST plus cess on the bill; 0 when the bill records none (then tax is not compared). */
+  readonly totalTax: number;
+}
+
+const sameCode = (a: string, b: string): boolean => a.trim().toUpperCase() === b.trim().toUpperCase();
+
+/**
+ * Matches 2B import records to import bills by bill-of-entry number. The same number with another
+ * date, another port (when both sides have one) or other tax is a `mismatch`; only a record equal on
+ * everything compared is `exact`. Taxable value is not compared: the bill of entry's assessable value
+ * includes duties that the supplier's bill does not.
+ */
+export function reconcileBillsOfEntry(
+  portal: readonly PortalBillOfEntry[],
+  books: readonly BookBillOfEntry[],
+  rules: ReconcileRules = DEFAULT_RECONCILE_RULES,
+): MatchResult[] {
+  const results: MatchResult[] = [];
+  const used = new Set<string>();
+  const key = (n: string) => normaliseInvoiceNumber(n);
+
+  for (const row of portal) {
+    const bill = books.find((b) => !used.has(b.id) && key(b.boeNumber) === key(row.boeNumber));
+    if (!bill) {
+      results.push({
+        matchType: 'missing_in_books',
+        portalInvoiceId: row.id,
+        bookInvoiceId: undefined,
+        differences: undefined,
+        taxDifference: row.totalTax,
+      });
+      continue;
+    }
+    used.add(bill.id);
+    const differences: Record<string, { ours: number | string; theirs: number | string }> = {};
+    if (bill.boeDate !== row.boeDate) differences['boeDate'] = { ours: bill.boeDate, theirs: row.boeDate };
+    if (bill.portCode && row.portCode && !sameCode(bill.portCode, row.portCode)) {
+      differences['portCode'] = { ours: bill.portCode, theirs: row.portCode };
+    }
+    const comparable = bill.totalTax !== 0;
+    if (comparable && Math.abs(row.totalTax - bill.totalTax) > rules.taxTolerancePaise) {
+      differences['totalTax'] = { ours: bill.totalTax, theirs: row.totalTax };
+    }
+    const mismatch = Object.keys(differences).length > 0;
+    results.push({
+      matchType: mismatch ? 'mismatch' : 'exact',
+      portalInvoiceId: row.id,
+      bookInvoiceId: bill.id,
+      differences: mismatch ? differences : undefined,
+      taxDifference: comparable ? row.totalTax - bill.totalTax : 0,
+    });
+  }
+  for (const bill of books) {
+    if (used.has(bill.id)) continue;
+    results.push({
+      matchType: 'missing_in_2b',
+      portalInvoiceId: undefined,
+      bookInvoiceId: bill.id,
+      differences: undefined,
+      taxDifference: -bill.totalTax,
+    });
+  }
+  return results;
+}
+
+/**
+ * Matches suppliers' credit notes (2B `cdnr`, type C) to our debit notes: by the supplier's credit
+ * note number we recorded, else probably by amount and date. A debit note with no credit note in 2B
+ * is not reported as credit at risk: our reversal stands whether or not the supplier has filed.
+ */
+export function reconcileCreditNotes(
+  portal: readonly PortalInvoice[],
+  books: readonly BookInvoice[],
+  rules: ReconcileRules = DEFAULT_RECONCILE_RULES,
+): MatchResult[] {
+  return reconcile(portal, books, rules).filter((r) => r.matchType !== 'missing_in_2b');
+}
+
 /** Counts by outcome, for the import's progress row. */
 export function summarise(results: readonly MatchResult[]): Record<MatchType, number> {
   const counts: Record<MatchType, number> = {

@@ -1,26 +1,34 @@
 {
-  "issued": "2026-10-27",
-  "effectiveFrom": "2026-11-01",
-  "verificationStatus": "primary_verified",
-  "notification": "03/2026-CT(R)",
-  "sourceFile": "data/CBIC/notfctn_03_CTR__En.pdf",
-  "treatment": "encoded",
-  "add": {
-    "taxRates": [
-      {
-        "id": "hsn-12119013-psyllium",
-        "scope": {
-          "kind": "hsn",
-          "codePrefixes": [
-            "12119013"
-          ]
-        },
-        "taxability": "exempt",
-        "ratePercent": null,
-        "condition": null,
-        "exemptionBasis": "S.No. 87A, Schedule to Notif. 10/2025-CT(R)",
-        "rcmCategoryCode": null
-      }
-    ]
-  }
+ "notification": "03/2026-CT(R)",
+ "issued": "2026-10-27",
+ "effectiveFrom": "2026-11-01",
+ "sourceFile": "data/CBIC/notfctn_03_CTR__En.pdf",
+ "verificationStatus": "primary_verified",
+ "treatment": "encoded",
+ "reason": "Inserts S.No. 87A: psyllium seeds (Isobgul/Isobgol), 1211 90 13.",
+ "clauses": [
+  "after S. No. 87: \"87A. 1211 90 13 Psyllium seeds (Isobgul/Isobgol)\""
+ ],
+ "add": {
+  "taxRates": [
+   {
+    "id": "ctr10-2025-87a",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "12119013"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 87A: Psyllium seeds (Isobgul/Isobgol)"
+    },
+    "exemptionBasis": "S.No. 87A, Schedule to Notif. 10/2025-CT(R) as amended by 03/2026-CT(R)",
+    "rcmCategoryCode": null
+   }
+  ]
+ }
 }

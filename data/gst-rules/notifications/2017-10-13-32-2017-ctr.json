@@ -1,0 +1,72 @@
+{
+ "notification": "32/2017-CT(R)",
+ "issued": "2017-10-13",
+ "effectiveFrom": "2017-10-13",
+ "sourceFile": "data/CBIC/32-2017-CTR-eng.pdf",
+ "verificationStatus": "primary_verified",
+ "treatment": "encoded",
+ "reason": "Amends 12/2017-CT(R). Heading-level effect: +3 / -0 exempt candidates from 3 serial clause(s); other clauses edit descriptions or conditions only. Date: no in-force clause: in force from the date of issue and publication.",
+ "clauses": [
+  "after serial number 9B and the entries relating thereto, the following serial number and entries shall be inserted namely: - (1) (2)   “9C Chapter 99 Supply of service by a Government Entity to Centra",
+  "after serial number 21 and the entries relating thereto, the following serial number and entries shall be inserted namely: - (1) (2)   “21A Heading 9965 Services provided by a goods transport agency t",
+  "after serial number 23 and the entries relating thereto, the following serial number and entries shall be inserted namely: - (1) (2)   “23A Heading 9967 Service by way of access to a road or a bridge "
+ ],
+ "add": {
+  "taxRates": [
+   {
+    "id": "ctr12-2017-21a@32-2017",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9965"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "12/2017 S.No. 21A: (inserted by 32/2017-CT(R))"
+    },
+    "exemptionBasis": "S.No. 21A of the Table to 12/2017-CT(R) as amended by 32/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr12-2017-23a@32-2017",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9967"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "12/2017 S.No. 23A: (inserted by 32/2017-CT(R))"
+    },
+    "exemptionBasis": "S.No. 23A of the Table to 12/2017-CT(R) as amended by 32/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr12-2017-9c@32-2017",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "99"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "12/2017 S.No. 9C: (inserted by 32/2017-CT(R))"
+    },
+    "exemptionBasis": "S.No. 9C of the Table to 12/2017-CT(R) as amended by 32/2017-CT(R)",
+    "rcmCategoryCode": null
+   }
+  ]
+ }
+}

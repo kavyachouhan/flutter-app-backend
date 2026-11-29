@@ -1,0 +1,77 @@
+{
+ "notification": "04/2022-CT(R)",
+ "issued": "2022-07-13",
+ "effectiveFrom": "2022-07-18",
+ "sourceFile": "data/CBIC/04_2022-ctr-eng.pdf",
+ "verificationStatus": "primary_verified",
+ "treatment": "encoded",
+ "reason": "Amends 12/2017-CT(R). Heading-level effect: +2 / -10 exempt candidates from 12 serial clause(s); other clauses edit descriptions or conditions only.",
+ "clauses": [
+  "serial number 14 and the entries relating thereto shall be omitted",
+  "serial number 26 and the entries relating thereto shall be omitted",
+  "serial number 32 and the entries relating thereto shall be omitted",
+  "serial number 33 and the entries relating thereto shall be omitted",
+  "serial number 47A and the entries relating thereto shall be omitted",
+  "serial number 51 and the entries relating thereto shall be omitted",
+  "after serial number 52 and the entries relating thereto, the following serial number and entries shall be inserted, namely: - (1) (2)   “52A Heading 9985 Tour operator service, which is performed part",
+  "serial number 53A and the entries relating thereto shall be omitted",
+  "serial number 56 and the entries relating thereto shall be omitted",
+  "serial number 73 and the entries relating thereto shall be omitted",
+  "serial number 75 and the entries relating thereto shall be omitted",
+  "after serial number 24B: \"24C Chapter 9968 Services by the Department of Posts ...\""
+ ],
+ "add": {
+  "taxRates": [
+   {
+    "id": "ctr12-2017-24c@04-2022",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9968"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "12/2017 S.No. 24C: Services by the Department of Posts by way of post card, inland letter, book post and ordinary post (envelopes weighing less than 10 grams)"
+    },
+    "exemptionBasis": "S.No. 24C of the Table to 12/2017-CT(R) as amended by 04/2022-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr12-2017-52a@04-2022",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9985"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "12/2017 S.No. 52A: (inserted by 04/2022-CT(R))"
+    },
+    "exemptionBasis": "S.No. 52A of the Table to 12/2017-CT(R) as amended by 04/2022-CT(R)",
+    "rcmCategoryCode": null
+   }
+  ]
+ },
+ "end": {
+  "taxRates": [
+   "ctr12-2017-14",
+   "ctr12-2017-26",
+   "ctr12-2017-32",
+   "ctr12-2017-33",
+   "ctr12-2017-47a@14-2018",
+   "ctr12-2017-51",
+   "ctr12-2017-53a@02-2018",
+   "ctr12-2017-56",
+   "ctr12-2017-73",
+   "ctr12-2017-75"
+  ]
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "notification": "78/2020-CT",
+ "issued": "2020-10-15",
+ "effectiveFrom": "2021-04-01",
+ "sourceFile": "docs/gst/notification/2020/notfctn-78-central-tax-english-2020.pdf",
+ "verificationStatus": "primary_verified",
+ "treatment": "encoded",
+ "reason": "HSN digits on tax invoices from 01.04.2021: 6 above ₹5 crore turnover, 4 up to it (optional for B2C).",
+ "add": {
+  "thresholds": [
+   {
+    "id": "hsn-6digit-aato-2021-04",
+    "key": "hsn_6digit_aato",
+    "value": 5000000000
+   }
+  ]
+ }
+}

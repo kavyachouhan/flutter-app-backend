@@ -1,0 +1,62 @@
+{
+ "notification": "13/2022-CT(R)",
+ "issued": "2022-12-30",
+ "effectiveFrom": "2023-01-01",
+ "sourceFile": "data/CBIC/13_2022-ctr-eng.pdf",
+ "verificationStatus": "primary_verified",
+ "treatment": "encoded",
+ "reason": "Amends 2/2017-CT(R). 2 clause(s) applied (extracted from the text and checked).",
+ "clauses": [
+  "against S. No. 102, in column (3), for the entry, the following entry shall be substituted, namely: - “Aquatic feed including shrimp feed and prawn feed, poultry feed and cattle feed, including grass, hay and straw, supplement and additives, wheat bran and de-",
+  "after S. No. 102B and the entries relating thereto, following S. No. and entries shall be inserted, namely: -   “102C 2302, 2309 Husk of pulses including Chilka, Concentrates including chuni or churi, Khanda”."
+ ],
+ "add": {
+  "taxRates": [
+   {
+    "id": "ctr2-2017-102@13-2022",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "2301",
+      "2302",
+      "2308",
+      "2309"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 102: Aquatic feed including shrimp feed and prawn feed, poultry feed & cattle feed, including grass, hay & straw, supplement & husk of pulses, concentrates & additives, wheat bran & de-oiled cake [other than rice-bran] [column (3) amended: against S. No. 102, in column (3), for the entry, the following entry shall be substituted, namely: - “Aquatic feed including shrimp feed and prawn feed, poultry fee"
+    },
+    "exemptionBasis": "S.No. 102, Schedule to Notif. 2/2017-CT(R) as amended by 13/2022-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-102c",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "2302",
+      "2309"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 102C: Husk of pulses including Chilka, Concentrates including chuni or churi, Khanda"
+    },
+    "exemptionBasis": "S.No. 102C, Schedule to Notif. 2/2017-CT(R) as amended by 13/2022-CT(R)",
+    "rcmCategoryCode": null
+   }
+  ]
+ },
+ "end": {
+  "taxRates": [
+   "ctr2-2017-102@07-2018"
+  ]
+ }
+}

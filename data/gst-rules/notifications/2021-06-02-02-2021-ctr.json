@@ -1,0 +1,34 @@
+{
+ "notification": "02/2021-CT(R)",
+ "issued": "2021-06-02",
+ "effectiveFrom": "2021-06-02",
+ "sourceFile": "data/CBIC/02-2021-CTR-eng.pdf",
+ "verificationStatus": "primary_verified",
+ "treatment": "encoded",
+ "reason": "Amends 11/2017-CT(R). Rate effect at heading level: +1 / -0 candidates from 1 rate clause(s); 4 text-only clause fragment(s) (descriptions, conditions, Explanations) change no rate.",
+ "clauses": [
+  "after item (ia) in column (3) and the entries relating thereto, in columns (3), (4) and (5), the following items and entries shall be inserted, namely –   “(ib) Maintenance, repair or overhaul service"
+ ],
+ "add": {
+  "taxRates": [
+   {
+    "id": "ctr11-2017-25-ib-r2_5@02-2021",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9987"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 5.0,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "11/2017 S.No. 25 item (ib): (inserted by 02/2021-CT(R))"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   }
+  ]
+ }
+}

@@ -1,0 +1,404 @@
+{
+ "notification": "42/2017-CT(R)",
+ "issued": "2017-11-14",
+ "effectiveFrom": "2017-11-15",
+ "sourceFile": "data/CBIC/42-2017-CTR-eng.pdf",
+ "verificationStatus": "primary_verified",
+ "treatment": "encoded",
+ "reason": "Amends 2/2017-CT(R). 20 clause(s) applied (extracted from the text and checked). Also redefines 'registered brand name' in the Explanation (no code or rate change).",
+ "clauses": [
+  "for S. Nos. 8 and 9 and the entries relating thereto, the following shall be substituted, namely: - “8 0203, 0204, 0205, 0206, 0207, 0208, 0209 All goods, fresh or chilled 9 0202, 0203, 0204, 0205, 0206, 0207, 0208, 0209, 0210 All goods [other than fresh or ch",
+  "for S. Nos. 8 and 9 and the entries relating thereto, the following shall be substituted, namely: - “8 0203, 0204, 0205, 0206, 0207, 0208, 0209 All goods, fresh or chilled 9 0202, 0203, 0204, 0205, 0206, 0207, 0208, 0209, 0210 All goods [other than fresh or ch",
+  "S. Nos. 10,11,12,13,14,15,16,17 and the entries relating thereto shall be omitted;",
+  "for S. Nos. 21 and 22 and the entries relating thereto, the following shall be substituted, namely: - “21 0304, 0306, 0307, 0308 All goods, fresh or chilled 22 0303, 0304, 0305, 0306, 0307, 0308 All goods [other than fresh or chilled] and other than those put ",
+  "for S. Nos. 21 and 22 and the entries relating thereto, the following shall be substituted, namely: - “21 0304, 0306, 0307, 0308 All goods, fresh or chilled 22 0303, 0304, 0305, 0306, 0307, 0308 All goods [other than fresh or chilled] and other than those put ",
+  "S. Nos. 23,24 and the entries relating thereto shall be omitted;",
+  "after S. No. 30 and the entries relating thereto, the following S. No. and the entries shall be inserted, namely: - “30A 0504 All goods, fresh or chilled 30B 0504 All goods [other than fresh or chilled] other than those put up in unit container and, - (a) bear",
+  "after S. No. 30 and the entries relating thereto, the following S. No. and the entries shall be inserted, namely: - “30A 0504 All goods, fresh or chilled 30B 0504 All goods [other than fresh or chilled] other than those put up in unit container and, - (a) bear",
+  "after S. No. 43 and the entries relating thereto, the following S. No. and the entries shall be inserted, namely: - “43A 0710 Vegetables (uncooked or cooked by steaming or boiling in water), frozen, other than those put up in unit container and, - (a) bearing ",
+  "in S. No. 46, in column (3), for the words “fresh or chilled” the words “fresh or chilled, dried” shall be substituted;",
+  "after S. No. 46 and the entries relating thereto, the following S. Nos. and the entries shall be inserted, namely: - “46A 0714 Manioc, arrowroot, salep, Jerusalem artichokes, sweet potatoes and similar roots and tubers with high starch or inulin content, froze",
+  "after S. No. 46 and the entries relating thereto, the following S. Nos. and the entries shall be inserted, namely: - “46A 0714 Manioc, arrowroot, salep, Jerusalem artichokes, sweet potatoes and similar roots and tubers with high starch or inulin content, froze",
+  "in S. No. 77, in the entry in column (3), for the words “Flour of potatoes” the words “Flour, powder, flakes, granules or pellets of potatoes”, shall be substituted;",
+  "after S. No. 78 and the entries relating thereto, the following S. No. and the entries shall be inserted, namely: - “78A 1106 10 10 Guar meal” ;",
+  "after S. No. 87 and the entries relating thereto, the following S. No. and the entries shall be inserted, namely: - “87A 1210 10 00 Hop cones, neither ground nor powdered nor in the form of pellets” ;",
+  "after S. No. 93 and the entries relating thereto, the following S. No. and the entries shall be inserted, namely: - “93A 1404 90 60 coconut shell, unworked”;",
+  "in S. No. 94, for the entry in column (3), the entry “Jaggery of all types including Cane Jaggery (gur), Palmyra Jaggery; Khandsari Sugar” shall be substituted;",
+  "in S. No. 103, for the entry in column (3), the entry “Salt (including table salt and denatured salt) and pure sodium chloride, whether or not in aqueous solutions or containing added anti-caking or free flowing agents; sea water”, shall be substituted;",
+  "after S. No. 103 and the entries relating thereto, the following S. No. and the entries shall be inserted, namely: - “103A 26 Uranium Ore Concentrate”;",
+  "after S. No. 136 and the entries relating thereto, the following S. No. and the entries shall be inserted, namely: - “136A 7113 Bangles of lac/ shellac”; (2) in the Explanation, in clause (ii), for sub-clause (b), the following sub-clause shall be substituted,"
+ ],
+ "add": {
+  "taxRates": [
+   {
+    "id": "ctr2-2017-8@42-2017",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "0203",
+      "0204",
+      "0205",
+      "0206",
+      "0207",
+      "0208",
+      "0209"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 8: All goods, fresh or chilled"
+    },
+    "exemptionBasis": "S.No. 8, Schedule to Notif. 2/2017-CT(R) as amended by 42/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-9@42-2017",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "0202",
+      "0203",
+      "0204",
+      "0205",
+      "0206",
+      "0207",
+      "0208",
+      "0209",
+      "0210"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 9: All goods [other than fresh or chilled] other than those put up in unit container and, - (a) bearing a registered brand name; or (b) bearing a brand name on which an actionable claim or enforceable right in a court of law is available [other than those where any actionable claim or enforceable right in respect of such brand name has been foregone voluntarily], subject to the conditions as in the A"
+    },
+    "exemptionBasis": "S.No. 9, Schedule to Notif. 2/2017-CT(R) as amended by 42/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-21@42-2017",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "0304",
+      "0306",
+      "0307",
+      "0308"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 21: All goods, fresh or chilled"
+    },
+    "exemptionBasis": "S.No. 21, Schedule to Notif. 2/2017-CT(R) as amended by 42/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-22@42-2017",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "0303",
+      "0304",
+      "0305",
+      "0306",
+      "0307",
+      "0308"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 22: All goods [other than fresh or chilled] and other than those put up in unit container and, - (a) bearing a registered brand name; or (b) bearing a brand name on which an actionable claim or enforceable right in a court of law is available [other than those where any actionable claim or enforceable right in respect of such brand name has been foregone voluntarily], subject to the conditions as in t"
+    },
+    "exemptionBasis": "S.No. 22, Schedule to Notif. 2/2017-CT(R) as amended by 42/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-30a",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "0504"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 30A: All goods, fresh or chilled"
+    },
+    "exemptionBasis": "S.No. 30A, Schedule to Notif. 2/2017-CT(R) as amended by 42/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-30b",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "0504"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 30B: All goods [other than fresh or chilled] other than those put up in unit container and, - (a) bearing a registered brand name; or (b) bearing a brand name on which an actionable claim or enforceable right in a court of law is available [other than those where any actionable claim or enforceable right in respect of such brand name has been foregone voluntarily], subject to the conditions as in the A"
+    },
+    "exemptionBasis": "S.No. 30B, Schedule to Notif. 2/2017-CT(R) as amended by 42/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-43a",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "0710"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 43A: Vegetables (uncooked or cooked by steaming or boiling in water), frozen, other than those put up in unit container and, - (a) bearing a registered brand name; or (b) bearing a brand name on which an actionable claim or enforceable right in a court of law is available [other than those where any actionable claim or enforceable right in respect of such brand name has been foregone voluntarily], subj"
+    },
+    "exemptionBasis": "S.No. 43A, Schedule to Notif. 2/2017-CT(R) as amended by 42/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-46@42-2017",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "0714"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 46: Manioc, arrowroot, salep, Jerusalem artichokes, sweet potatoes and similar roots and tubers with high starch or inulin content, fresh or chilled, dried; sago pith."
+    },
+    "exemptionBasis": "S.No. 46, Schedule to Notif. 2/2017-CT(R) as amended by 42/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-46a",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "0714"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 46A: Manioc, arrowroot, salep, Jerusalem artichokes, sweet potatoes and similar roots and tubers with high starch or inulin content, frozen, whether or not sliced or in the form of pellets other than those put up in unit container and, - (a) bearing a registered brand name; or (b) bearing a brand name on which an actionable claim or enforceable right in a court of law is available [other than those whe"
+    },
+    "exemptionBasis": "S.No. 46A, Schedule to Notif. 2/2017-CT(R) as amended by 42/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-46b",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "08"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 46B: Dried makhana, whether or not shelled or peeled [other than those put up in unit container and,- (a) bearing a registered brand name; or (b) bearing a brand name on which an actionable claim or enforceable right in a court of law is available [other than those where any actionable claim or enforceable right in respect of such brand name has been foregone voluntarily], subject to the conditions as "
+    },
+    "exemptionBasis": "S.No. 46B, Schedule to Notif. 2/2017-CT(R) as amended by 42/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-77@42-2017",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "1105"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 77: Flour, of potatoes [other than those put up in unit container and bearing a registered brand name] [column (3) amended: in S. No. 77, in the entry in column (3), for the words “Flour of potatoes” the words “Flour, powder, flakes, granules or pellets of potatoes”, shall be substituted;]"
+    },
+    "exemptionBasis": "S.No. 77, Schedule to Notif. 2/2017-CT(R) as amended by 42/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-78a",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "11061010"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 78A: Guar meal"
+    },
+    "exemptionBasis": "S.No. 78A, Schedule to Notif. 2/2017-CT(R) as amended by 42/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-87a",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "12101000"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 87A: Hop cones, neither ground nor powdered nor in the form of pellets"
+    },
+    "exemptionBasis": "S.No. 87A, Schedule to Notif. 2/2017-CT(R) as amended by 42/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-93a",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "14049060"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 93A: coconut shell, unworked"
+    },
+    "exemptionBasis": "S.No. 93A, Schedule to Notif. 2/2017-CT(R) as amended by 42/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-94@42-2017",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "1701",
+      "1702"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 94: Jaggery of all types including Cane Jaggery (gur), Palmyra Jaggery; Khandsari Sugar"
+    },
+    "exemptionBasis": "S.No. 94, Schedule to Notif. 2/2017-CT(R) as amended by 42/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-103@42-2017",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "2501"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 103: Salt (including table salt and denatured salt) and pure sodium chloride, whether or not in aqueous solutions or containing added anti-caking or free flowing agents; sea water"
+    },
+    "exemptionBasis": "S.No. 103, Schedule to Notif. 2/2017-CT(R) as amended by 42/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-103a",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "26"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 103A: Uranium Ore Concentrate"
+    },
+    "exemptionBasis": "S.No. 103A, Schedule to Notif. 2/2017-CT(R) as amended by 42/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-136a",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "7113"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 136A: Bangles of lac/ shellac; (2) in the Explanation, in clause (ii), for sub-clause (b), the following sub-clause shall be substituted, namely: - (b) The phrase registered brand name means, - (A) a brand registered as on or after the 15th May 2017 under the Trade Marks Act, 1999 irrespective of whether or not the brand is subsequently deregistered; (B) a brand registered as on or after the 15th May201"
+    },
+    "exemptionBasis": "S.No. 136A, Schedule to Notif. 2/2017-CT(R) as amended by 42/2017-CT(R)",
+    "rcmCategoryCode": null
+   }
+  ]
+ },
+ "end": {
+  "taxRates": [
+   "ctr2-2017-8",
+   "ctr2-2017-9",
+   "ctr2-2017-10",
+   "ctr2-2017-11",
+   "ctr2-2017-12",
+   "ctr2-2017-13",
+   "ctr2-2017-14",
+   "ctr2-2017-15",
+   "ctr2-2017-16",
+   "ctr2-2017-17",
+   "ctr2-2017-21",
+   "ctr2-2017-22",
+   "ctr2-2017-23",
+   "ctr2-2017-24",
+   "ctr2-2017-46",
+   "ctr2-2017-77",
+   "ctr2-2017-94",
+   "ctr2-2017-103"
+  ]
+ }
+}

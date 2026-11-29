@@ -1,9 +1,11 @@
+import { env } from '../../config/env.js';
 import { withReadTransaction, withTransaction, type Tx } from '../../db/tx.js';
 import { NotFoundError, UnprocessableError, ValidationError } from '../../lib/errors.js';
 import { remove as removeObject, verifyUploadedObject } from '../../lib/storage.js';
 import { buildPage, parsePage } from '../../lib/pagination.js';
 import { diffFields, recordAudit } from '../audit/audit.js';
 import { assertQuota } from '../entitlements/entitlements.js';
+import { assertCatalogueRate } from '../gst/rule-sets/rule-set-provider.js';
 import { tenantsRepository } from '../tenants/tenants.repository.js';
 import { catalogueRepository, type ItemRow } from './catalogue.repository.js';
 import type {
@@ -137,6 +139,7 @@ export async function createItem(body: CreateItemBody) {
 
     await assertQuota(tx, 'items');
     if (body.categoryId) await requireCategory(tx, body.categoryId);
+    await assertCatalogueRate(tx, body.taxRatePercent, env.GST_ALLOWED_RATES);
     const settings = await tenantsRepository.getSettings(tx);
 
     await catalogueRepository.insertItem(tx, {
@@ -150,6 +153,7 @@ export async function createItem(body: CreateItemBody) {
       taxRatePercent: body.taxRatePercent,
       cessRatePercent: body.cessRatePercent ?? 0,
       unit: body.unit,
+      uqc: body.uqc ?? null,
       mrp: body.mrp ?? null,
       salePrice: body.salePrice,
       discountPercent: body.discountPercent ?? null,
@@ -181,6 +185,7 @@ function updateItemInTransaction(id: string, patch: UpdateItemBody) {
     const before = await requireItem(tx, id);
     assertStockTracking(patch.itemType ?? before.itemType, patch.trackStock ?? before.trackStock);
     if (patch.categoryId) await requireCategory(tx, patch.categoryId);
+    if (patch.taxRatePercent !== undefined) await assertCatalogueRate(tx, patch.taxRatePercent, env.GST_ALLOWED_RATES);
 
     const { barcodes, ...fields } = { ...patch, aliases: normaliseAliases(patch.aliases) };
     await catalogueRepository.updateItem(tx, id, fields);

@@ -10,6 +10,7 @@
  * never sees it. Both are the shop's declaration, so each rule here is
  * written to the reason for it.
  */
+import { selectRuleSet, thresholdValue, type GstRuleSet } from './rule-set.js';
 
 /**
  * The GSTR-1 tables this system reports. Amendment tables (9A, 9B, 9C) are
@@ -57,11 +58,15 @@ export const B2CL_THRESHOLD_REDUCED_FROM = '2024-08-01';
  * The B2CL threshold for a document dated `date` (ISO `YYYY-MM-DD`). The Offline
  * Tool applies the limit by return period. A document is reported in the period
  * of its own date, so the document date picks the same threshold.
+ *
+ * With published rule sets, the figure is the rule set's `b2cl_invoice_value` for that date
+ * (data/gst-rules: Rule 59(4), 12/2024-CT). Without them (an unseeded environment, pure unit
+ * tests) the same two statutory figures above apply; a test keeps the two sources equal.
  */
-export function b2clThresholdPaise(date: string): number {
-  return date.slice(0, 10) < B2CL_THRESHOLD_REDUCED_FROM
-    ? B2CL_THRESHOLD_BEFORE_AUG_2024_PAISE
-    : B2CL_THRESHOLD_PAISE;
+export function b2clThresholdPaise(date: string, ruleSets?: readonly GstRuleSet[]): number {
+  const d = date.slice(0, 10);
+  if (ruleSets && ruleSets.length > 0) return thresholdValue(selectRuleSet(d, ruleSets), 'b2cl_invoice_value', d);
+  return d < B2CL_THRESHOLD_REDUCED_FROM ? B2CL_THRESHOLD_BEFORE_AUG_2024_PAISE : B2CL_THRESHOLD_PAISE;
 }
 
 export type SupplyCategory = 'taxable' | 'exempt' | 'nil_rated' | 'non_gst';

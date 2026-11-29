@@ -64,7 +64,8 @@ export const itcEngineRepository = {
     const row = await tx.one<{ through: string | null }>(
       `SELECT max(p.period_to)::text AS through FROM gst_return_periods p
        WHERE p.gstin = $1 AND p.return_type = 'gstr3b' AND p.status = 'filed'
-         AND NOT EXISTS (SELECT 1 FROM itc_movements m WHERE m.return_period_id = p.id)
+         AND NOT EXISTS (SELECT 1 FROM itc_movements m WHERE m.return_period_id = p.id
+                           AND NOT EXISTS (SELECT 1 FROM itc_movement_voids v WHERE v.movement_id = m.id))
          AND COALESCE((p.workings ->> 'itcEngine'), '') = ''`,
       [gstin],
     );
@@ -105,7 +106,9 @@ export const itcEngineRepository = {
                 SUM(sgst) FILTER (WHERE kind = 'reclaim') AS k_sgst, SUM(cess) FILTER (WHERE kind = 'reclaim') AS k_cess,
                 bool_or(kind IN ('ineligible', 'reverse_permanent')) AS closed,
                 COUNT(*) AS cnt
-         FROM itc_movements WHERE gstin = $1 AND register_id IS NOT NULL GROUP BY register_id
+         -- Movements of a reopened GSTR-3B are voided (0058) and count for nothing.
+         FROM itc_movements m WHERE gstin = $1 AND register_id IS NOT NULL AND NOT EXISTS (SELECT 1 FROM itc_movement_voids v WHERE v.movement_id = m.id)
+         GROUP BY register_id
        ),
        twob AS (
          -- The latest GSTR-2B row matched to each bill: exact, mismatch (amounts differ, the
@@ -259,6 +262,7 @@ export const itcEngineRepository = {
          JOIN itc_register r ON r.id = m.register_id
          JOIN purchase_bills pb ON r.source_type = 'purchase_bill' AND pb.id = r.source_id
          WHERE m.gstin = $1 AND m.kind = 'claim' AND pb.itc_category = 'capital_goods'
+           AND NOT EXISTS (SELECT 1 FROM itc_movement_voids v WHERE v.movement_id = m.id)
            AND pb.itc_use IN ('common', 'common_with_non_business')
          GROUP BY m.register_id, r.document_date`,
         [gstin],
@@ -284,8 +288,9 @@ export const itcEngineRepository = {
               COALESCE(SUM(CASE kind WHEN 'reverse_temporary' THEN cgst ELSE -cgst END), 0) AS cgst,
               COALESCE(SUM(CASE kind WHEN 'reverse_temporary' THEN sgst ELSE -sgst END), 0) AS sgst,
               COALESCE(SUM(CASE kind WHEN 'reverse_temporary' THEN cess ELSE -cess END), 0) AS cess
-       FROM itc_movements
+       FROM itc_movements m
        WHERE gstin = $1 AND kind IN ('reverse_temporary', 'reclaim') AND period < $2
+         AND NOT EXISTS (SELECT 1 FROM itc_movement_voids v WHERE v.movement_id = m.id)
          AND ($3::text IS NULL OR period > $3)`,
       [gstin, period, base?.asOf ?? null],
     );
@@ -331,8 +336,11 @@ export const itcEngineRepository = {
   /** Movements recorded for a document (the ITC history screen). */
   movementsFor(tx: Tx, registerId: string) {
     return tx.many(
-      `SELECT period, kind, rule, table4_line AS line, igst, cgst, sgst, cess, note, created_at AS "createdAt"
-       FROM itc_movements WHERE register_id = $1 ORDER BY created_at, id`,
+      // Voided movements (their GSTR-3B was reopened) stay in the history, marked.
+      `SELECT m.period, m.kind, m.rule, m.table4_line AS line, m.igst, m.cgst, m.sgst, m.cess, m.note,
+              m.created_at AS "createdAt",
+              EXISTS (SELECT 1 FROM itc_movement_voids v WHERE v.movement_id = m.id) AS voided
+       FROM itc_movements m WHERE m.register_id = $1 ORDER BY m.created_at, m.id`,
       [registerId],
     );
   },

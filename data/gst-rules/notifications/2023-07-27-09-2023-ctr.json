@@ -1,0 +1,155 @@
+{
+ "notification": "09/2023-CT(R)",
+ "issued": "2023-07-26",
+ "effectiveFrom": "2023-07-27",
+ "sourceFile": "data/CBIC/09-2023-CTR-eng.pdf",
+ "verificationStatus": "primary_verified",
+ "treatment": "encoded",
+ "reason": "Amends 1/2017-CT(R). 7 clause(s) applied (extracted from the text and checked).",
+ "clauses": [
+  "after S. No. 99A and entries relating thereto, the following S. No. and entries shall be inserted, namely: -   “99B. 1905 Un-fried or un-cooked snack pellets, by whatever name called, manufactured through process of extrusion”;",
+  "after S. No. 108 and entries relating thereto, the following S. No. and entries shall be inserted, namely: -   “108A. 2309 Fish soluble paste”;",
+  "after S. No. 218A and the entries relating thereto, the following S. No. and entries shall be inserted, namely: -   “218AA. 56050020 Imitation zari thread or yarn known by any name in trade parlance”; B.",
+  "against S. No. 137, for the entry in column (3), the entry “Metallised yarn, whether or not gimped, being textile yarn, or strip or the like of heading 5404 or 5405, combined with metal in the form of thread, strip or powder or covered with metal, other than- ",
+  "against S. No. 16, in column (3), for the words “toasted bread and similar toasted products”, the words “toasted bread and similar toasted products, un- fried or un-cooked snack pellets, by whatever name called, manufactured through process of extrusion” shall",
+  "against S. No. 28, for the entry in column (3), the entry “Slag, dross (other than granulated slag), scalings and other waste from the manufacture of iron or steel, other than Linz-Donawitz (LD) slag” shall be substituted;",
+  "after S. No. 156A: \"156B. 2619 Linz-Donawitz (LD) Slag\""
+ ],
+ "add": {
+  "taxRates": [
+   {
+    "id": "ctr1-2017-s1-99b",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "1905"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 5,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "Sch. I S.No. 99B: Un-fried or un-cooked snack pellets, by whatever name called, manufactured through process of extrusion"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr1-2017-s1-108a",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "2309"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 5,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "Sch. I S.No. 108A: Fish soluble paste"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr1-2017-s1-218aa",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "56050020"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 5,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "Sch. I S.No. 218AA: Imitation zari thread or yarn known by any name in trade parlance"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr1-2017-s2-137@09-2023",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "5605"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 12,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "Sch. II S.No. 137: Metallised yarn, whether or not gimped, being textile yarn, or strip or the like of heading 5404 or 5405, combined with metal in the form of thread, strip or powder or covered with metal, other than- (i) real zari thread (gold) and silver thread combined with textile thread (ii) imitation zari thread or yarn known by any name in trade parlance"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr1-2017-s3-16@09-2023",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "1905"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 18,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "Sch. III S.No. 16: Pastry, cakes, biscuits and other bakers’ wares, whether or not containing cocoa; communion wafers, empty cachets of a kind suitable for pharmaceutical use, sealing wafers, rice paper and similar products[other than pizza bread, khakhra, plain chapatti or roti, bread, rusks, toasted bread and similar toasted products, un- fried or un-cooked snack pellets, by whatever name called, manufactured thro"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr1-2017-s3-28@09-2023",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "2619"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 18,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "Sch. III S.No. 28: Slag, dross (other than granulated slag), scalings and other waste from the manufacture of iron or steel, other than Linz-Donawitz (LD) slag"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr1-2017-s1-156b",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "2619"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 5,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "Sch. I S.No. 156B: Linz-Donawitz (LD) Slag"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   }
+  ]
+ },
+ "end": {
+  "taxRates": [
+   "ctr1-2017-s2-137@34-2017",
+   "ctr1-2017-s3-16@41-2017",
+   "ctr1-2017-s3-28"
+  ]
+ }
+}

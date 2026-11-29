@@ -1,0 +1,34 @@
+{
+ "notification": "14/2022-CT(R)",
+ "issued": "2022-12-30",
+ "effectiveFrom": "2023-01-01",
+ "sourceFile": "data/CBIC/14_2022-ctr-eng.pdf",
+ "verificationStatus": "primary_verified",
+ "treatment": "encoded",
+ "reason": "Substitutes S.No. 3A: adds 3301 25 90 and Mentha arvensis to the essential oils (unregistered supplier, registered recipient).",
+ "add": {
+  "rcmCategories": [
+   {
+    "id": "rcm-mentha_oils@14-2022",
+    "code": "mentha_oils",
+    "description": "Essential oils of peppermint, other mints and Mentha arvensis (S.No. 3A as substituted)",
+    "direction": "goods",
+    "codePrefixes": [
+     "33012400",
+     "33012510",
+     "33012520",
+     "33012530",
+     "33012540",
+     "33012590"
+    ],
+    "supplierMustBe": "unregistered",
+    "recipientMustBe": "registered"
+   }
+  ]
+ },
+ "end": {
+  "rcmCategories": [
+   "rcm-mentha_oils"
+  ]
+ }
+}

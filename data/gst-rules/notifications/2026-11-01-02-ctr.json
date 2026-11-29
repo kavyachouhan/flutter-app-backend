@@ -1,49 +1,78 @@
 {
-  "issued": "2026-10-27",
-  "effectiveFrom": "2026-11-01",
-  "verificationStatus": "primary_verified",
-  "notification": "02/2026-CT(R)",
-  "sourceFile": "data/CBIC/notfctn_02_CTR_En.pdf",
-  "treatment": "encoded",
-  "reason": "Amends 9/2025-CT(R). The rewording of S.No. 237 (fertilisers) changes no rate. Rates here are CGST + SGST, so Schedule I (2.5%) is 5% and Schedule II (9%) is 18%.",
-  "add": {
-    "taxRates": [
-      {
-        "id": "hsn-4012-retreaded-tractor",
-        "scope": {
-          "kind": "hsn",
-          "codePrefixes": [
-            "4012"
-          ]
-        },
-        "taxability": "taxable",
-        "ratePercent": 5,
-        "condition": {
-          "key": "manual_selection",
-          "value": null,
-          "description": "Retreaded tractor tyres (Schedule I S.No. 272A)"
-        },
-        "exemptionBasis": null,
-        "rcmCategoryCode": null
-      },
-      {
-        "id": "hsn-4012-other",
-        "scope": {
-          "kind": "hsn",
-          "codePrefixes": [
-            "4012"
-          ]
-        },
-        "taxability": "taxable",
-        "ratePercent": 18,
-        "condition": {
-          "key": "manual_selection",
-          "value": null,
-          "description": "Other retreaded or used tyres; solid or cushion tyres, treads, flaps (Schedule II S.No. 138)"
-        },
-        "exemptionBasis": null,
-        "rcmCategoryCode": null
-      }
-    ]
-  }
+ "notification": "02/2026-CT(R)",
+ "issued": "2026-10-27",
+ "effectiveFrom": "2026-11-01",
+ "sourceFile": "data/CBIC/notfctn_02_CTR_En.pdf",
+ "verificationStatus": "primary_verified",
+ "treatment": "encoded",
+ "reason": "Rewords Sch I S.No. 237 (fertilisers; adds sea-weed bio-stimulants explanation, codes unchanged); inserts Sch I S.No. 272A retreaded tractor tyres (5%); Sch II S.No. 138 now excludes retreaded tractor tyres.",
+ "clauses": [
+  "(a)(i) Sch I S.No. 237, column (3) substituted",
+  "(a)(ii) after S. No. 272: \"272A. 4012 Retreaded tractor tyres\"",
+  "(b) Sch II S. No. 138, column (3) substituted"
+ ],
+ "add": {
+  "taxRates": [
+   {
+    "id": "ctr9-2025-s1-237@02-2026",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "3101"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 5,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "Sch. I S.No. 237: All goods i.e. animal or vegetable fertilisers or organic fertilisers pre-packaged and labelled. Explanation: includes sea-weed extract based bio-stimulants registered under Schedule VI to the Fertiliser (Control) Order, 1985"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr9-2025-s1-272a",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "4012"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 5,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "Sch. I S.No. 272A: Retreaded tractor tyres"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr9-2025-s2-138@02-2026",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "4012"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 18,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "Sch. II S.No. 138: Retreaded or used pneumatic tyres of rubber (other than retreaded tractor tyres); solid or cushion tyres, tyre treads and tyre flaps, of rubber"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   }
+  ]
+ },
+ "end": {
+  "taxRates": [
+   "ctr9-2025-s1-237",
+   "ctr9-2025-s2-138"
+  ]
+ }
 }

@@ -1,0 +1,479 @@
+{
+ "notification": "28/2017-CT(R)",
+ "issued": "2017-09-22",
+ "effectiveFrom": "2017-09-22",
+ "sourceFile": "data/CBIC/28-2017-CTR-eng.pdf",
+ "verificationStatus": "primary_verified",
+ "treatment": "encoded",
+ "reason": "Amends 2/2017-CT(R). 23 clause(s) applied (extracted from the text and checked). Date: no in-force clause: in force from the date of issue and publication. Also substitutes Explanation clause (ii) ('brand name'); no code or rate change.",
+ "clauses": [
+  "against S. No. 27, in column (3), for the words “other than put up in unit containers and bearing a registered brand name”, the words, brackets and letters “other than those put up in unit container and,- (a) bearing a registered brand name; or (b) bearing a b",
+  "against S. Nos. 29 and 45, in column (3), for the words “other than put up in unit container and bearing a registered brand name”, the words, brackets and letters “other than those put up in unit container and,- (a) bearing a registered brand name; or (b) bear",
+  "against S. Nos. 29 and 45, in column (3), for the words “other than put up in unit container and bearing a registered brand name”, the words, brackets and letters “other than those put up in unit container and,- (a) bearing a registered brand name; or (b) bear",
+  "against S. Nos. 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 77 8and 78, in column (3), for the words “other than those put up in unit container and bearing a registered brand name”, the words, brackets and letters “other than those put up in unit container and",
+  "against S. Nos. 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 77 8and 78, in column (3), for the words “other than those put up in unit container and bearing a registered brand name”, the words, brackets and letters “other than those put up in unit container and",
+  "against S. Nos. 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 77 8and 78, in column (3), for the words “other than those put up in unit container and bearing a registered brand name”, the words, brackets and letters “other than those put up in unit container and",
+  "against S. Nos. 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 77 8and 78, in column (3), for the words “other than those put up in unit container and bearing a registered brand name”, the words, brackets and letters “other than those put up in unit container and",
+  "against S. Nos. 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 77 8and 78, in column (3), for the words “other than those put up in unit container and bearing a registered brand name”, the words, brackets and letters “other than those put up in unit container and",
+  "against S. Nos. 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 77 8and 78, in column (3), for the words “other than those put up in unit container and bearing a registered brand name”, the words, brackets and letters “other than those put up in unit container and",
+  "against S. Nos. 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 77 8and 78, in column (3), for the words “other than those put up in unit container and bearing a registered brand name”, the words, brackets and letters “other than those put up in unit container and",
+  "against S. Nos. 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 77 8and 78, in column (3), for the words “other than those put up in unit container and bearing a registered brand name”, the words, brackets and letters “other than those put up in unit container and",
+  "against S. Nos. 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 77 8and 78, in column (3), for the words “other than those put up in unit container and bearing a registered brand name”, the words, brackets and letters “other than those put up in unit container and",
+  "against S. Nos. 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 77 8and 78, in column (3), for the words “other than those put up in unit container and bearing a registered brand name”, the words, brackets and letters “other than those put up in unit container and",
+  "against S. Nos. 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 77 8and 78, in column (3), for the words “other than those put up in unit container and bearing a registered brand name”, the words, brackets and letters “other than those put up in unit container and",
+  "against S. No. 101, in column (3), for the words “other than put up in unit container and bearing a registered brand name”, the words, brackets and letters “other than those put up in unit container and,- (a) bearing a registered brand name; or (b) bearing a b",
+  "against S. No. 108, in column (3), for the words “other than put up in unit containers and bearing a registered brand name”, the words, brackets and letters “other than those put up in unit container and,- (a) bearing a registered brand name; or (b) bearing a ",
+  "after S. No. 102 and the entries relating thereto, the following S. No. and the entries shall be inserted, namely:- “102A 2306 Cotton seed oil cake” ;",
+  "after S. No. 130 and the entries relating thereto, the following S. No. and the entries shall be inserted, namely:- “130A 50 to Khadi fabric, sold through Khadi and Village Industries Commission(KVIC) and KVIC certified institutions/outlets” ;",
+  "after S. No. 135 and the entries relating thereto, the following S. No. and the entries shall be inserted, namely:- “135A 69 Idols made of clay” ;",
+  "in S. No. 138, for the entry in column (3) ,the entry “Charkha for hand spinning of yarns, including amber charkha”, shall be substituted;",
+  "in S. No. 143, for the entry in column (3), the entry “Indigenous handmade musical instruments as listed in ANNEXURE II”, shall be substituted;",
+  "in S. No. 144, for the entry in column (3) ,the entry “Muddhas made of sarkanda, Brooms or brushes, consisting of twigs or other vegetable materials, bound together, with or without handles”, shall be substituted;",
+  "in S. No. 102, for the entries in column (2), the entries \"2301, 2302, 2308, 2309\" shall be substituted"
+ ],
+ "add": {
+  "taxRates": [
+   {
+    "id": "ctr2-2017-27@28-2017",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "0406"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 27: Chena or paneer, other than those put up in unit container and,- (a) bearing a registered brand name; or (b) bearing a brand name on which an actionable claim or enforceable right in a court of law is available [other than those where any actionable claim or enforceable right in respect of such brand name has been foregone voluntarily, subject to the conditions as in the ANNEXURE I];"
+    },
+    "exemptionBasis": "S.No. 27, Schedule to Notif. 2/2017-CT(R) as amended by 28/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-29@28-2017",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "0409"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 29: Natural honey, other than those put up in unit container and,- (a) bearing a registered brand name; or (b) bearing a brand name on which an actionable claim or enforceable right in a court of law is available [other than those where any actionable claim or enforceable right in respect of such brand name has been foregone voluntarily, subject to the conditions as in the ANNEXURE I]"
+    },
+    "exemptionBasis": "S.No. 29, Schedule to Notif. 2/2017-CT(R) as amended by 28/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-45@28-2017",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "0713"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 45: Dried leguminous vegetables, shelled, whether or not skinned or split. [column (3) amended: against S. Nos. 29 and 45, in column (3), for the words “other than put up in unit container and bearing a registered brand name”, the words, brackets and letters “other than those put up in unit container and,- (a) bearing a registered brand name; or (b) bearing a brand name on which an actionable ]"
+    },
+    "exemptionBasis": "S.No. 45, Schedule to Notif. 2/2017-CT(R) as amended by 28/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-65@28-2017",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "1001"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 65: Wheat and meslin [other than those put up in unit container and,- (a) bearing a registered brand name; or (b) bearing a brand name on which an actionable claim or enforceable right in a court of law is available [other than those where any actionable claim or enforceable right in respect of such brand name has been foregone voluntarily, subject to the conditions as in the ANNEXURE I]]"
+    },
+    "exemptionBasis": "S.No. 65, Schedule to Notif. 2/2017-CT(R) as amended by 28/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-66@28-2017",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "1002"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 66: Rye [other than those put up in unit container and,- (a) bearing a registered brand name; or (b) bearing a brand name on which an actionable claim or enforceable right in a court of law is available [other than those where any actionable claim or enforceable right in respect of such brand name has been foregone voluntarily, subject to the conditions as in the ANNEXURE I]]"
+    },
+    "exemptionBasis": "S.No. 66, Schedule to Notif. 2/2017-CT(R) as amended by 28/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-67@28-2017",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "1003"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 67: Barley [other than those put up in unit container and,- (a) bearing a registered brand name; or (b) bearing a brand name on which an actionable claim or enforceable right in a court of law is available [other than those where any actionable claim or enforceable right in respect of such brand name has been foregone voluntarily, subject to the conditions as in the ANNEXURE I]]"
+    },
+    "exemptionBasis": "S.No. 67, Schedule to Notif. 2/2017-CT(R) as amended by 28/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-68@28-2017",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "1004"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 68: Oats [other than those put up in unit container and,- (a) bearing a registered brand name; or (b) bearing a brand name on which an actionable claim or enforceable right in a court of law is available [other than those where any actionable claim or enforceable right in respect of such brand name has been foregone voluntarily, subject to the conditions as in the ANNEXURE I]]"
+    },
+    "exemptionBasis": "S.No. 68, Schedule to Notif. 2/2017-CT(R) as amended by 28/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-69@28-2017",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "1005"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 69: Maize (corn) [other than those put up in unit container and,- (a) bearing a registered brand name; or (b) bearing a brand name on which an actionable claim or enforceable right in a court of law is available [other than those where any actionable claim or enforceable right in respect of such brand name has been foregone voluntarily, subject to the conditions as in the ANNEXURE I]]"
+    },
+    "exemptionBasis": "S.No. 69, Schedule to Notif. 2/2017-CT(R) as amended by 28/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-70@28-2017",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "1006"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 70: Rice [other than those put up in unit container and,- (a) bearing a registered brand name; or (b) bearing a brand name on which an actionable claim or enforceable right in a court of law is available [other than those where any actionable claim or enforceable right in respect of such brand name has been foregone voluntarily, subject to the conditions as in the ANNEXURE I]]"
+    },
+    "exemptionBasis": "S.No. 70, Schedule to Notif. 2/2017-CT(R) as amended by 28/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-71@28-2017",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "1007"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 71: Grain sorghum [other than those put up in unit container and,- (a) bearing a registered brand name; or (b) bearing a brand name on which an actionable claim or enforceable right in a court of law is available [other than those where any actionable claim or enforceable right in respect of such brand name has been foregone voluntarily, subject to the conditions as in the ANNEXURE I]]"
+    },
+    "exemptionBasis": "S.No. 71, Schedule to Notif. 2/2017-CT(R) as amended by 28/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-72@28-2017",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "1008"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 72: Buckwheat, millet and canary seed; other cereals such as Jawar, Bajra, Ragi] [other than those put up in unit container and,- (a) bearing a registered brand name; or (b) bearing a brand name on which an actionable claim or enforceable right in a court of law is available [other than those where any actionable claim or enforceable right in respect of such brand name has been foregone voluntarily, s"
+    },
+    "exemptionBasis": "S.No. 72, Schedule to Notif. 2/2017-CT(R) as amended by 28/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-73@28-2017",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "1101"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 73: Wheat or meslin flour [other than those put up in unit container and,- (a) bearing a registered brand name; or (b) bearing a brand name on which an actionable claim or enforceable right in a court of law is available [other than those where any actionable claim or enforceable right in respect of such brand name has been foregone voluntarily, subject to the conditions as in the ANNEXURE I]]."
+    },
+    "exemptionBasis": "S.No. 73, Schedule to Notif. 2/2017-CT(R) as amended by 28/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-74@28-2017",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "1102"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 74: Cereal flours other than of wheat or meslin, [maize (corn) flour, Rye flour, etc.] [other than those put up in unit container and,- (a) bearing a registered brand name; or (b) bearing a brand name on which an actionable claim or enforceable right in a court of law is available [other than those where any actionable claim or enforceable right in respect of such brand name has been foregone voluntar"
+    },
+    "exemptionBasis": "S.No. 74, Schedule to Notif. 2/2017-CT(R) as amended by 28/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-75@28-2017",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "1103"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 75: Cereal groats, meal and pellets [other than those put up in unit container and,- (a) bearing a registered brand name; or (b) bearing a brand name on which an actionable claim or enforceable right in a court of law is available [other than those where any actionable claim or enforceable right in respect of such brand name has been foregone voluntarily, subject to the conditions as in the ANNEXURE I"
+    },
+    "exemptionBasis": "S.No. 75, Schedule to Notif. 2/2017-CT(R) as amended by 28/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-101@28-2017",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "22029090"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 101: Tender coconut water other than those put up in unit container and,- (a) bearing a registered brand name; or (b) bearing a brand name on which an actionable claim or enforceable right in a court of law is available [other than those where any actionable claim or enforceable right in respect of such brand name has been foregone voluntarily, subject to the conditions as in the ANNEXURE I]"
+    },
+    "exemptionBasis": "S.No. 101, Schedule to Notif. 2/2017-CT(R) as amended by 28/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-108@28-2017",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "3101"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 108: All goods and organic manure [other than those put up in unit container and,- (a) bearing a registered brand name; or (b) bearing a brand name on which an actionable claim or enforceable right in a court of law is available [other than those where any actionable claim or enforceable right in respect of such brand name has been foregone voluntarily, subject to the conditions as in the ANNEXURE I]]"
+    },
+    "exemptionBasis": "S.No. 108, Schedule to Notif. 2/2017-CT(R) as amended by 28/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-102a",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "2306"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 102A: Cotton seed oil cake"
+    },
+    "exemptionBasis": "S.No. 102A, Schedule to Notif. 2/2017-CT(R) as amended by 28/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-130a",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "50"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 130A: to Khadi fabric, sold through Khadi and Village Industries Commission(KVIC) and KVIC certified institutions/outlets"
+    },
+    "exemptionBasis": "S.No. 130A, Schedule to Notif. 2/2017-CT(R) as amended by 28/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-135a",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "69"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 135A: Idols made of clay"
+    },
+    "exemptionBasis": "S.No. 135A, Schedule to Notif. 2/2017-CT(R) as amended by 28/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-138@28-2017",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "8445"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 138: Amber charkha [column (3) amended: in S. No. 138, for the entry in column (3) ,the entry “Charkha for hand spinning of yarns, including amber charkha”, shall be substituted;]"
+    },
+    "exemptionBasis": "S.No. 138, Schedule to Notif. 2/2017-CT(R) as amended by 28/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-143@28-2017",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "92"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 143: Indigenous handmade musical instruments as listed in ANNEXURE II"
+    },
+    "exemptionBasis": "S.No. 143, Schedule to Notif. 2/2017-CT(R) as amended by 28/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-144@28-2017",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "9603"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 144: Muddhas made of sarkanda and phool bahari jhadoo [column (3) amended: in S. No. 144, for the entry in column (3) ,the entry “Muddhas made of sarkanda, Brooms or brushes, consisting of twigs or other vegetable materials, bound together, with or without handles”, shall be substituted;]"
+    },
+    "exemptionBasis": "S.No. 144, Schedule to Notif. 2/2017-CT(R) as amended by 28/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-102@28-2017",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "2301",
+      "2302",
+      "2308",
+      "2309"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 102: Aquatic feed including shrimp feed and prawn feed, poultry feed & cattle feed, including grass, hay & straw, supplement & husk of pulses, concentrates & additives, wheat bran & de-oiled cake"
+    },
+    "exemptionBasis": "S.No. 102, Schedule to Notif. 2/2017-CT(R) as amended by 28/2017-CT(R)",
+    "rcmCategoryCode": null
+   }
+  ]
+ },
+ "end": {
+  "taxRates": [
+   "ctr2-2017-27",
+   "ctr2-2017-29",
+   "ctr2-2017-45",
+   "ctr2-2017-65",
+   "ctr2-2017-66",
+   "ctr2-2017-67",
+   "ctr2-2017-68",
+   "ctr2-2017-69",
+   "ctr2-2017-70",
+   "ctr2-2017-71",
+   "ctr2-2017-72",
+   "ctr2-2017-73",
+   "ctr2-2017-74",
+   "ctr2-2017-75",
+   "ctr2-2017-101",
+   "ctr2-2017-108",
+   "ctr2-2017-138",
+   "ctr2-2017-143",
+   "ctr2-2017-144",
+   "ctr2-2017-102"
+  ]
+ }
+}

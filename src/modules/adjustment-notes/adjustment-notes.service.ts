@@ -5,6 +5,7 @@
  * series, and voiding it reverses the khata entry.
  */
 import { env } from '../../config/env.js';
+import { allowedRatesForDate } from '../gst/rule-sets/rule-set-provider.js';
 import { withReadTransaction, withTransaction, type Tx } from '../../db/tx.js';
 import { adjustmentLine, voidRefusal } from '../../domain/gst/corrections.js';
 import { financialYearOf, formatDocumentNumber } from '../../domain/numbering/series.js';
@@ -130,8 +131,13 @@ export async function createSalesDebitNote(body: CreateSalesDebitNoteBody) {
         lines: taxLines,
       },
       {
+        // The original invoice's rates are reused, so the rules of the invoice date apply.
         allowedGstRates: new Set<number>([
-          ...env.GST_ALLOWED_RATES,
+          ...(await allowedRatesForDate(
+            tx,
+            String(invoice['documentDate']).slice(0, 10),
+            env.GST_ALLOWED_RATES,
+          )),
           ...body.lines.flatMap((l) => (l.differentialRatePercent === undefined ? [] : [l.differentialRatePercent])),
         ]),
       },

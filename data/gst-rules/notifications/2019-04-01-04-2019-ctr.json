@@ -1,0 +1,52 @@
+{
+ "notification": "04/2019-CT(R)",
+ "issued": "2019-03-29",
+ "effectiveFrom": "2019-04-01",
+ "sourceFile": "data/CBIC/04-2019-CTR-eng.pdf",
+ "verificationStatus": "primary_verified",
+ "treatment": "encoded",
+ "reason": "Amends 12/2017-CT(R). Heading-level effect: +2 / -0 exempt candidates from 1 serial clause(s); other clauses edit descriptions or conditions only.",
+ "clauses": [
+  "after serial number 41 and the entries relating thereto, the following serial numbers and entries shall be inserted, namely: - (1) (2)   “41A Heading 9972 Service by way of transfer of development rig"
+ ],
+ "add": {
+  "taxRates": [
+   {
+    "id": "ctr12-2017-41a@04-2019",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9972"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "12/2017 S.No. 41A: (inserted by 04/2019-CT(R))"
+    },
+    "exemptionBasis": "S.No. 41A of the Table to 12/2017-CT(R) as amended by 04/2019-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr12-2017-41b@04-2019",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9972"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "12/2017 S.No. 41B: (inserted by 04/2019-CT(R))"
+    },
+    "exemptionBasis": "S.No. 41B of the Table to 12/2017-CT(R) as amended by 04/2019-CT(R)",
+    "rcmCategoryCode": null
+   }
+  ]
+ }
+}

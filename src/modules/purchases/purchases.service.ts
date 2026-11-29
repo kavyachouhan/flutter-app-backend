@@ -22,6 +22,8 @@
  */
 import { randomUUID } from 'node:crypto';
 import { env } from '../../config/env.js';
+import { allowedRatesForDate, assertCessChargeable } from '../gst/rule-sets/rule-set-provider.js';
+import { taxPointStamp } from '../gst/rule-sets/tax-point-stamp.js';
 import { recordDocumentMoney, voidDocumentMoney } from '../accounts/accounts.service.js';
 import { assertAttachments, checkAttachments } from '../../lib/attachments.js';
 import { withReadTransaction, withTransaction, type Tx } from '../../db/tx.js';
@@ -184,8 +186,17 @@ export async function createPurchaseBill(body: CreatePurchaseBillBody) {
           supplyCategory: l.supplyCategory ?? items.get(l.itemId)?.supplyCategory ?? 'taxable',
         })),
       },
-      { allowedGstRates: env.GST_ALLOWED_RATES },
+      {
+        // The rates in force when the supplier invoiced (their tax point), else the bill date.
+        allowedGstRates: await allowedRatesForDate(
+          tx,
+          body.supplierInvoiceDate ?? body.documentDate,
+          env.GST_ALLOWED_RATES,
+        ),
+      },
     );
+
+    await assertCessChargeable(tx, body.supplierInvoiceDate ?? body.documentDate, totals.lines);
 
     const costed = apportionLandedCost({
       lines: totals.lines.map((line) => {
@@ -206,7 +217,13 @@ export async function createPurchaseBill(body: CreatePurchaseBillBody) {
 
     const tenant = await tenantsRepository.findCurrent(tx);
     if (!tenant) throw new NotFoundError('Tenant');
+    // The supplier's tax point, as reported. Reverse charge has its own rules and is not stamped.
+    const taxPoint =
+      taxMode === 'gst' && !body.isReverseCharge
+        ? await taxPointStamp(tx, { date: body.supplierInvoiceDate ?? body.documentDate, provision: 'supplier_reported' })
+        : null;
     await purchasesRepository.insertBill(tx, {
+      taxPoint,
       sellerSnapshot: {
         name: supplier.name,
         legalName: null,
@@ -799,7 +816,8 @@ export function updatePurchaseItc(id: string, body: UpdatePurchaseItcBody) {
     const claimed = await tx.one<{ found: boolean }>(
       `SELECT EXISTS (
          SELECT 1 FROM itc_movements m JOIN itc_register r ON r.id = m.register_id
-          WHERE r.source_type = 'purchase_bill' AND r.source_id = $1) AS found`,
+          WHERE r.source_type = 'purchase_bill' AND r.source_id = $1
+            AND NOT EXISTS (SELECT 1 FROM itc_movement_voids v WHERE v.movement_id = m.id)) AS found`,
       [id],
     );
     if (claimed?.found || (await gstr3bFiledForItc(tx, 'purchase_bill', id))) {

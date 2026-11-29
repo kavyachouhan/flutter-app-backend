@@ -27,6 +27,7 @@ import {
   listMatchesQuery,
   listPeriodsQuery,
   preparePeriodBody,
+  reopenPeriodBody,
 } from './gst.schemas.js';
 
 export const gstRouter: Router = Router();
@@ -58,6 +59,12 @@ const ruleSetsQuery = {
 gstRouter.get('/rule-sets', validate(ruleSetsQuery), async (req, res) => {
   const { query } = validated<typeof ruleSetsQuery>(req);
   res.json({ data: await ruleSets.listRuleSets(query.since) });
+});
+
+const ruleSetByVersion = { params: z.object({ version: z.string().max(32) }) };
+gstRouter.get('/rule-sets/:version', validate(ruleSetByVersion), async (req, res) => {
+  const { params } = validated<typeof ruleSetByVersion>(req);
+  res.json({ data: await ruleSets.getRuleSet(params.version) });
 });
 
 const hsnQuery = { query: z.object({ version: z.string().max(64).optional() }) };
@@ -134,6 +141,23 @@ gstRouter.post(
     res.json({ data: await service.filePeriod(params.id, body) });
   },
 );
+
+const reopenPeriod = { params: idParams, body: reopenPeriodBody };
+// Owner-only and OTP-checked in the service; gst:manage keeps everyone else out first.
+gstRouter.post(
+  '/periods/:id/reopen',
+  requirePermission('gst:manage'),
+  validate(reopenPeriod),
+  async (req, res) => {
+    const { params, body } = validated<typeof reopenPeriod>(req);
+    res.json({ data: await service.reopenPeriod(params.id, body) });
+  },
+);
+
+gstRouter.get('/periods/:id/snapshots', requirePermission('gst:read'), validate(byId), async (req, res) => {
+  const { params } = validated<typeof byId>(req);
+  res.json({ data: await service.periodSnapshots(params.id) });
+});
 
 const exportPeriod = {
   params: idParams,

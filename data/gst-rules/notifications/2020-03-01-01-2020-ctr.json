@@ -1,0 +1,13 @@
+{
+ "notification": "01/2020-CT(R)",
+ "issued": "2020-02-21",
+ "effectiveFrom": "2020-03-01",
+ "sourceFile": "data/CBIC/01-2020-CTR-eng.pdf",
+ "verificationStatus": "primary_verified",
+ "treatment": "no_rule_impact",
+ "reason": "Amends 1/2017-CT(R). 2 clause(s) applied (extracted from the text and checked).",
+ "clauses": [
+  "S. No. 242 and the entries relating thereto shall be omitted; [rows had no tariff code: nothing to end]",
+  "for S. No. 228 and the entries relating thereto, the following S. No. and the entries shall be substituted, namely: - “228. Any chapter Lottery”. [row has no tariff code: nothing to change]"
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "notification": "17/2022-CT",
+ "issued": "2022-08-01",
+ "effectiveFrom": "2022-10-01",
+ "sourceFile": "docs/gst/notification/2022/17-2022-ct-eng.pdf",
+ "verificationStatus": "primary_verified",
+ "treatment": "encoded",
+ "reason": "E-invoice turnover threshold becomes ₹10 crore (amends 13/2020-CT).",
+ "add": {
+  "thresholds": [
+   {
+    "id": "einvoice-aato-2022-10",
+    "key": "einvoice_aato",
+    "value": 10000000000
+   }
+  ]
+ },
+ "end": {
+  "thresholds": [
+   "einvoice-aato-2022-04"
+  ]
+ }
+}

@@ -79,11 +79,17 @@ export interface ValidationRuleEntry extends RuleRef, Dated {
 export interface GstRuleSetContent {
   readonly allowedRates: readonly AllowedRateEntry[];
   readonly taxRates: readonly TaxRateEntry[];
-  readonly cess: RuleRef & {
-    /** Last day (inclusive) on which a new document may charge cess. */
-    readonly allowedUntil: IsoDate;
-    readonly history: readonly CessHistoryEntry[];
-  };
+  /**
+   * Null when no cess rule has been encoded from its source (the Compensation Cess (Rate)
+   * notifications): cess is then not validated, rather than validated against invented dates.
+   */
+  readonly cess:
+    | (RuleRef & {
+        /** Last day (inclusive) on which a new document may charge cess. */
+        readonly allowedUntil: IsoDate;
+        readonly history: readonly CessHistoryEntry[];
+      })
+    | null;
   readonly thresholds: readonly ThresholdEntry[];
   readonly stateCodes: readonly {
     readonly code: string;
@@ -176,13 +182,26 @@ export function thresholdValue(ruleSet: GstRuleSet, key: ThresholdKey, date: Iso
   return hits[0]!.value;
 }
 
+/**
+ * A rate is allowed on `date` when a notification provides it: a slab named in a rate notification's
+ * preamble (`allowedRates`), or the rate of any rate entry in force (service rates such as 7.5% or
+ * 1.5% are set per Table entry, not by a slab).
+ */
 export function isRateAllowed(ruleSet: GstRuleSet, ratePercent: number, date: IsoDate): boolean {
-  return evaluable(ruleSet).allowedRates.some((r) => r.ratePercent === ratePercent && isInForce(r, date));
+  const content = evaluable(ruleSet);
+  return (
+    content.allowedRates.some((r) => r.ratePercent === ratePercent && isInForce(r, date)) ||
+    content.taxRates.some((t) => t.taxability === 'taxable' && t.ratePercent === ratePercent && isInForce(t, date))
+  );
 }
 
-/** Cess may be charged on a new document only up to and including `allowedUntil`. */
-export function isCessAllowed(ruleSet: GstRuleSet, date: IsoDate): boolean {
-  return date <= evaluable(ruleSet).cess.allowedUntil;
+/**
+ * Cess may be charged on a new document only up to and including `allowedUntil`. Null when the
+ * rule set holds no cess rule: the caller must treat cess as not validated, never as allowed.
+ */
+export function isCessAllowed(ruleSet: GstRuleSet, date: IsoDate): boolean | null {
+  const cess = evaluable(ruleSet).cess;
+  return cess === null ? null : date <= cess.allowedUntil;
 }
 
 /** The enforcement of a validation rule on `date`, or null when it is not switched on. */
@@ -204,10 +223,14 @@ function longestPrefixMatch(code: string, prefixes: readonly string[]): number {
 }
 
 /**
- * Candidate rate entries for an HSN/SAC on `date`: entries in force whose scope kind
- * matches and whose prefixes match (minus carve-outs), keeping only the longest
- * matching prefix. Several candidates remain when conditions differ. Sorted by id so
- * both ports return the same order.
+ * Candidate rate entries for an HSN/SAC on `date`: every entry in force whose scope kind
+ * matches and one of whose prefixes matches (minus carve-outs), at any prefix length.
+ *
+ * Every level counts because the rate schedules are description-bound: a row naming heading
+ * 0402 with a description, and another naming 04029990, both describe goods that an 8-digit
+ * code of 0402 may be, and the residual entry ("goods not specified in any other Schedule",
+ * encoded per chapter) applies to anything no row describes. Keeping only the longest prefix
+ * would call a correct rate a mismatch. Sorted by id so both ports return the same order.
  */
 export function ratesFor(
   ruleSet: GstRuleSet,
@@ -215,19 +238,12 @@ export function ratesFor(
   code: string,
   date: IsoDate,
 ): readonly TaxRateEntry[] {
-  let bestLength = 0;
-  let matches: TaxRateEntry[] = [];
+  const matches: TaxRateEntry[] = [];
   for (const entry of evaluable(ruleSet).taxRates) {
     if (entry.scope.kind !== kind || !isInForce(entry, date)) continue;
     if (entry.scope.excludePrefixes && longestPrefixMatch(code, entry.scope.excludePrefixes) > 0) continue;
-    const length = longestPrefixMatch(code, entry.scope.codePrefixes);
-    if (length === 0) continue;
-    if (length > bestLength) {
-      bestLength = length;
-      matches = [entry];
-    } else if (length === bestLength) {
-      matches.push(entry);
-    }
+    if (longestPrefixMatch(code, entry.scope.codePrefixes) === 0) continue;
+    matches.push(entry);
   }
   return matches.sort((a, b) => (a.id < b.id ? -1 : a.id > b.id ? 1 : 0));
 }

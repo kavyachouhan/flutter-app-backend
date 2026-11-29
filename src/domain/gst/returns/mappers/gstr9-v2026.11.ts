@@ -3,16 +3,24 @@
  *
  * Target: the official "GSTR9 - Save GSTR9 data" request schema
  * (`data/gstn-schemas/GSTR9/GSTR9 - Save GSTR9 data request_schema.json`). The *structure* is the
- * official one and is validated against it. Which schema key is which row of the form is read from
- * the keys, the form and the Offline Tool v2.2, and is NOT confirmed by a sample file, so this
- * mapper is `schema_checked_mapping_unverified` and every export is labelled a draft.
+ * official one and is validated against it. Which schema key is which row of the form was read
+ * (29 Nov 2026) from the JSON import code of the GSTR-9 Offline Tool v2.2, and the signs from its
+ * sub-total formulas (4M = J+K-I-L and 5L = I+J-H-K, so credit notes and downward amendments are
+ * positive). No tool- or portal-generated file has been compared, so every export is still a draft.
+ *
+ * Pairing, from `ImportJsontoTable4..8`: table4 b2c..ecom = 4A-4G1, cr_nt/dr_nt/amd_pos/amd_neg =
+ * 4I-4L; table5 zero_rtd, sez, rchrg, ecom_14, exmt, nil, non_gst = 5A-5F (ecom_14 = 5C1), cr_nt..
+ * amd_neg = 5H-5K; table6 itc_otr = 6A1, supp_non_rchrg = 6B, supp_rchrg_unreg = 6C,
+ * supp_rchrg_reg = 6D, iog = 6E, ios = 6F, isd = 6G, itc_clmd = 6H, tran1/tran2/other = 6K-6M;
+ * table7 rule37, rule37A, rule38, rule39, rule42, rule43, sec17, revsl_tran1, revsl_tran2, other =
+ * 7A, 7A1, 7A2, 7B-7H; table8 itc_inwd_supp = 8C, itc_nt_availd = 8E, itc_nt_eleg = 8F,
+ * iog_taxpaid = 8G, iog_nxt_yr = 8H1 (8A and 6A are filled by the portal).
  *
  * Rows the engine does not compute are left out of the file, never written as zero: a zero would
  * overwrite whatever the taxpayer has entered for that row on the portal.
  *
- * Not written: Table 8 (the schema's descriptions for its keys are copied from other rows, so the
- * pairing of key and row cannot be told apart), Tables 10 to 16 (not computed), and the Table 6
- * rows with no schema key (6A, 6A1, 6A2, 6J and 6O are computed by the portal).
+ * Not written: Table 8 (8C, 8E, 8F and 8H1 are not tracked, and the books hold one figure for IGST
+ * on imports, so "paid" (8G) cannot be told from "availed"), and Tables 10 to 16 (not computed).
  */
 import type { Gstr9Hsn, Gstr9ItcType, Gstr9Return, TaxAmounts, TaxedValue } from '../model.js';
 import { rate, rupees } from './format.js';
@@ -191,16 +199,15 @@ function map(model: Gstr9Return): MapResult<Record<string, unknown>> {
   const in18 = itemsFor(model.hsnInward, 'table18', issues);
   if (in18.length > 0) payload['table18'] = { flag: 'A', items: in18 };
 
-  warn('table8_not_written', 'Table 8 is not in the file: the schema does not say which key is which row. Complete it on the portal.', 'table8');
+  warn('table8_not_written', 'Table 8 is not in the file: 8C, 8E, 8F and 8H1 are not tracked, and 8G cannot be told apart from the credit availed. Complete it on the portal.', 'table8');
   warn('tables_10_16_not_written', 'Tables 10 to 16 are not computed and are not in the file.', 'table10');
   warn('rows_not_written', `Not written, so the portal keeps what you entered there: ${model.notComputed.join('; ')}.`, 'table4');
   warn('table9_paid', model.t9.igst.paid === null ? 'Tax paid (Table 9) is not in the file: no ledger was imported.' : 'Tax paid in Table 9 comes from the imported ledgers; check it against the portal.', 'table9');
-  warn('credit_notes_positive', 'Credit notes (4I, 5H) are written as positive amounts, as the form labels them (-). Confirm against a file saved from the portal.', 'table4.cr_nt');
 
   return { mapperId: GSTR9_MAPPER_ID, payload, issues };
 }
 
 export const gstr9Mapper: ReturnMapper<Gstr9Return, Record<string, unknown>> = {
-  meta: { id: GSTR9_MAPPER_ID, form: 'gstr9', verification: 'schema_checked_mapping_unverified' },
+  meta: { id: GSTR9_MAPPER_ID, form: 'gstr9', verification: 'schema_checked_mapping_tool_checked' },
   map,
 };

@@ -10,6 +10,8 @@ import type { IssuedNumberRow } from '../../../domain/gst/returns/docs-issued.js
 import type { TaxAmounts, TaxedValue } from '../../../domain/gst/returns/model.js';
 import type { ItcRegisterRow } from '../../../domain/gst/returns/gstr9-engine.js';
 import type { InwardDoc } from '../../../domain/gst/returns/purchase-register.js';
+import { uqcForUnit } from '../../../domain/gst/uqc.js';
+import { uqcReference } from '../uqc-reference.js';
 
 interface HeaderRow {
   id: string;
@@ -40,6 +42,7 @@ interface LineRow {
   category: SupplyCategory;
   hsn: string | null;
   uqc: string | null;
+  unit: string | null;
   quantity: number | string;
   taxable: number | string;
   ratePercent: number | string;
@@ -47,6 +50,16 @@ interface LineRow {
   sgst: number | string;
   igst: number | string;
   cess: number | string;
+}
+
+/**
+ * The UQC a return reports for a line: the code stored on it, or for older lines the code its unit
+ * text maps to now. Null when neither gives an official code; the engines then report the line and
+ * use `OTH`. Purchases go through the same mapping, so a raw "KG" is never passed off as a code.
+ */
+export function storedOrDerivedUqc(stored: string | null, unit: string | null): string | null {
+  if (stored && stored.trim() !== '') return stored.trim().toUpperCase();
+  return uqcForUnit(uqcReference(), unit);
 }
 
 const HEADER_COLUMNS = (a: string) => `
@@ -83,19 +96,19 @@ export const returnsRepository = {
       [gstin, from, to],
     );
 
-    const lineSql = (table: string, parent: string, fk: string, qty: string, uqc: string) =>
+    const lineSql = (table: string, parent: string, fk: string, qty: string, uqc: string, unit: string) =>
       `SELECT l.${fk} AS "docId", l.supply_category AS category, l.hsn_code AS hsn, ${uqc} AS uqc,
-              ${qty} AS quantity, l.taxable_amount AS taxable, l.tax_rate_percent AS "ratePercent",
+              ${unit} AS unit, ${qty} AS quantity, l.taxable_amount AS taxable, l.tax_rate_percent AS "ratePercent",
               l.cgst, l.sgst, l.igst, l.cess
        FROM ${table} l JOIN ${parent} p ON p.id = l.${fk}
        WHERE p.supplier_gstin = $1 AND p.document_date >= $2::date AND p.document_date <= $3::date`;
 
     const lines = await tx.many<LineRow>(
-      `${lineSql('invoice_lines', 'invoices', 'invoice_id', 'l.quantity', 'l.uqc')}
+      `${lineSql('invoice_lines', 'invoices', 'invoice_id', 'l.quantity', 'l.uqc', 'l.unit')}
        UNION ALL
-       ${lineSql('credit_note_lines', 'credit_notes', 'credit_note_id', 'l.quantity', 'l.uqc')}
+       ${lineSql('credit_note_lines', 'credit_notes', 'credit_note_id', 'l.quantity', 'l.uqc', 'l.unit')}
        UNION ALL
-       ${lineSql('sales_debit_note_lines', 'sales_debit_notes', 'sales_debit_note_id', '0', 'NULL::text')}`,
+       ${lineSql('sales_debit_note_lines', 'sales_debit_notes', 'sales_debit_note_id', '0', 'NULL::text', 'NULL::text')}`,
       [gstin, from, to],
     );
 
@@ -105,7 +118,9 @@ export const returnsRepository = {
       list.push({
         category: l.category,
         hsn: l.hsn && l.hsn.trim() !== '' ? l.hsn.trim() : null,
-        uqc: l.uqc && l.uqc.trim() !== '' ? l.uqc.trim() : null,
+        // Lines written before UQC was stored (or whose unit matched nothing then) are derived
+        // from the unit now; the line itself is never edited.
+        uqc: storedOrDerivedUqc(l.uqc, l.unit),
         quantity: n(l.quantity),
         taxable: n(l.taxable),
         ratePercent: n(l.ratePercent),
@@ -219,7 +234,7 @@ export const returnsRepository = {
     );
 
     const lineSql = (table: string, fk: string, parent: string) =>
-      `SELECT l.${fk} AS "docId", l.supply_category AS category, l.hsn_code AS hsn, l.unit,
+      `SELECT l.${fk} AS "docId", l.supply_category AS category, l.hsn_code AS hsn, l.unit, l.uqc,
               l.quantity, l.taxable_amount AS taxable, l.tax_rate_percent AS "ratePercent",
               l.cess_rate_percent AS "cessRate", l.cgst, l.sgst, l.igst, l.cess
        FROM ${table} l JOIN ${parent} x ON x.id = l.${fk}
@@ -231,6 +246,7 @@ export const returnsRepository = {
       category: SupplyCategory;
       hsn: string | null;
       unit: string | null;
+      uqc: string | null;
       quantity: number | string;
       taxable: number | string;
       ratePercent: number | string;
@@ -271,7 +287,9 @@ export const returnsRepository = {
       list.push({
         category: l.category,
         hsn: l.hsn && l.hsn.trim() !== '' ? l.hsn.trim() : null,
-        unit: l.unit && l.unit.trim() !== '' ? l.unit.trim().toUpperCase() : null,
+        // Purchases report a UQC too: the stored code, else the unit mapped to one (never the
+        // raw unit text uppercased, which is not a code: "KG" vs "KGS").
+        unit: storedOrDerivedUqc(l.uqc, l.unit),
         quantity: n(l.quantity),
         taxable,
         ratePercent: rate,

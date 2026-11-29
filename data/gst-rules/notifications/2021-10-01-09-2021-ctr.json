@@ -1,0 +1,39 @@
+{
+ "notification": "09/2021-CT(R)",
+ "issued": "2021-09-30",
+ "effectiveFrom": "2021-10-01",
+ "sourceFile": "data/CBIC/09-2021-CTR-eng.pdf",
+ "verificationStatus": "primary_verified",
+ "treatment": "encoded",
+ "reason": "Amends 2/2017-CT(R). 1 clause(s) applied (extracted from the text and checked).",
+ "clauses": [
+  "in the Schedule, for S. No. 86 and the entries relating thereto, the following S. No. and entries thereto shall be substituted, namely: - “86. 1209 Seeds, fruit and spores, of a kind used for sowing Explanation : This entry does not cover seeds meant for any u"
+ ],
+ "add": {
+  "taxRates": [
+   {
+    "id": "ctr2-2017-86@09-2021",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "1209"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 86: Seeds, fruit and spores, of a kind used for sowing Explanation : This entry does not cover seeds meant for any use other than sowing"
+    },
+    "exemptionBasis": "S.No. 86, Schedule to Notif. 2/2017-CT(R) as amended by 09/2021-CT(R)",
+    "rcmCategoryCode": null
+   }
+  ]
+ },
+ "end": {
+  "taxRates": [
+   "ctr2-2017-86"
+  ]
+ }
+}

@@ -1,0 +1,9 @@
+{
+ "notification": "05/2022-CT(R)",
+ "issued": "2022-07-13",
+ "effectiveFrom": "2022-07-18",
+ "sourceFile": "data/CBIC/05_2022-ctr-eng.pdf",
+ "verificationStatus": "primary_verified",
+ "treatment": "deferred",
+ "reason": "Reverse charge on services (13/2017-CT(R) chain). Its Table describes each category in words with the supplier and recipient (e.g. 'services supplied by a goods transport agency'), without SAC codes. A reverse-charge category in the rule set needs code prefixes, and choosing them would be inventing law, so this chain is not encoded; a description-based category type is needed first. First clause: \"in the Table, - (1) against serial number 1, in column (2), - (a) the words, figures and symbols “who has not paid central tax at the rate of 6%,” shall be omitted; (b) after the proviso the following proviso shall be inserted, namely: - “Provided further that nothing contained in this entry shall apply where, - i. the supplier has taken registration under the CGST Act, 2017 and exercised the option to pay tax on the\""
+}

@@ -1,0 +1,192 @@
+{
+ "notification": "31/2017-CT(R)",
+ "issued": "2017-10-13",
+ "effectiveFrom": "2017-10-13",
+ "sourceFile": "data/CBIC/31-2017-CTR-eng.pdf",
+ "verificationStatus": "primary_verified",
+ "treatment": "encoded",
+ "reason": "Amends 11/2017-CT(R). Rate effect at heading level: +9 / -3 candidates from 8 rate clause(s); 11 text-only clause fragment(s) (descriptions, conditions, Explanations) change no rate. Date: no in-force clause: in force from the date of issue and publication. Also amends column (3) wording of item 3(iii): no rate change.",
+ "clauses": [
+  "against serial number 8, for item (vi), in columns (3), (4) and (5)and the entries relating thereto, the following shall be substituted, namely: -   “(vi) Transport of passengers by any motor vehicle ",
+  "against serial number 9, for item (v), in columns (3), (4) and (5)and the entries relating thereto, the following shall be substituted, namely: -   “(v) Transportation of natural gas through pipeline ",
+  "against serial number 10, for item (i), in columns (3), (4) and (5)and the entries relating thereto, the following shall be substituted, namely: -   “(i) Renting of any motor vehicle designed to carry",
+  "against serial number 15, for item (v), in columns (3), (4) and (5) and the entries relating thereto, the following shall be substituted, namely: -   “(v) Leasing of motor vehicles purchased and lease",
+  "against serial number 17, for item (vi) in column (3) and the entries relating thereto in columns (3), (4) and (5), the following shall be substituted, namely: -   “(vi) Leasing of motor vehicles purc",
+  "after item (i), in columns (3), (4) and (5)and the entries relating thereto, the following shall be inserted, namely: -   “(ia)Services by way of job work in relation to- (a) manufacture of umbrella; ",
+  "after item (ii), in columns (3), (4) and (5)in column (3) and the entries relating thereto, the following shall be inserted, namely: -   “(iia) Services by way of any treatment or process on goods bel",
+  "(a)D. against serial number 3, for item (vii) ... substituted: (vii) 2.5, (viii) 6, (ix) 9 -"
+ ],
+ "add": {
+  "taxRates": [
+   {
+    "id": "ctr11-2017-15-vi-r9@31-2017",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9971"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 18.0,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "11/2017 S.No. 15 item (vi): (substituted by 31/2017-CT(R))"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr11-2017-26-ia-r6@31-2017",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9988"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 12.0,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "11/2017 S.No. 26 item (ia): (inserted by 31/2017-CT(R))"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr11-2017-26-iia-r6@31-2017",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9988"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 12.0,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "11/2017 S.No. 26 item (iia): (inserted by 31/2017-CT(R))"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr11-2017-3-ix-r9@31-2017",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9954"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 18.0,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "11/2017 S.No. 3 item (ix): Construction services other than (i) to (viii) above"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr11-2017-3-vii-r2_5@31-2017",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9954"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 5.0,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "11/2017 S.No. 3 item (vii): Composite supply of works contract involving predominantly earth work (more than 75% of the value), supplied to the Government, a local authority or a Governmental authority"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr11-2017-3-viii-r6@31-2017",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9954"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 12.0,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "11/2017 S.No. 3 item (viii): Composite supply of works contract (specified works) supplied by a sub-contractor to the main contractor"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr11-2017-9-v-r2_5@31-2017",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9965"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 5.0,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "11/2017 S.No. 9 item (v): (substituted by 31/2017-CT(R))"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr11-2017-9-v-r6@31-2017",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9965"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 12.0,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "11/2017 S.No. 9 item (v): (substituted by 31/2017-CT(R))"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr11-2017-9-vi-r9@31-2017",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9965"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 18.0,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "11/2017 S.No. 9 item (vi): (substituted by 31/2017-CT(R))"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   }
+  ]
+ },
+ "end": {
+  "taxRates": [
+   "ctr11-2017-15-v-r9",
+   "ctr11-2017-3-vii-r9@24-2017",
+   "ctr11-2017-9-v-r9"
+  ]
+ }
+}

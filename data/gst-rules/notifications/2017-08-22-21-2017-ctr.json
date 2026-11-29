@@ -1,0 +1,73 @@
+{
+ "notification": "21/2017-CT(R)",
+ "issued": "2017-08-22",
+ "effectiveFrom": "2017-08-22",
+ "sourceFile": "data/CBIC/21-2017-CTR-eng.pdf",
+ "verificationStatus": "primary_verified",
+ "treatment": "encoded",
+ "reason": "Amends 12/2017-CT(R). Heading-level effect: +3 / -0 exempt candidates from 2 serial clause(s); other clauses edit descriptions or conditions only. Date: no in-force clause: in force from the date of issue and publication.",
+ "clauses": [
+  "after serial number 9 and the entries relating thereto, the following shall be inserted namely:- (1) (2)   “9A Chapter 99 Services provided by and to Fédération Internationale de Football Association ",
+  "after serial number 11 and the entries relating thereto, the following shall be inserted namely:- (1) (2)   “11A Heading 9961 or Heading 9962 Service provided by Fair Price Shops to Central Government"
+ ],
+ "add": {
+  "taxRates": [
+   {
+    "id": "ctr12-2017-11a@21-2017",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9961",
+      "9962"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "12/2017 S.No. 11A: (inserted by 21/2017-CT(R))"
+    },
+    "exemptionBasis": "S.No. 11A of the Table to 12/2017-CT(R) as amended by 21/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr12-2017-11b@21-2017",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9961",
+      "9962"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "12/2017 S.No. 11B: (inserted by 21/2017-CT(R))"
+    },
+    "exemptionBasis": "S.No. 11B of the Table to 12/2017-CT(R) as amended by 21/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr12-2017-9a@21-2017",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "99"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "12/2017 S.No. 9A: (inserted by 21/2017-CT(R))"
+    },
+    "exemptionBasis": "S.No. 9A of the Table to 12/2017-CT(R) as amended by 21/2017-CT(R)",
+    "rcmCategoryCode": null
+   }
+  ]
+ }
+}

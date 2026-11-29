@@ -1,0 +1,2682 @@
+{
+ "notification": "2/2017-CT(R)",
+ "issued": "2017-06-28",
+ "effectiveFrom": "2017-07-01",
+ "sourceFile": "data/CBIC/02-2017-CTR-eng.pdf",
+ "verificationStatus": "primary_verified",
+ "treatment": "encoded",
+ "reason": "Goods exempt from the whole of central tax (s.11(1)) from 01.07.2017 until superseded by 10/2025-CT(R) on 22.09.2025. Rows are description-bound manual_selection candidates; rows whose column (2) is only 'Any Chapter' or '-' are listed in notEncoded. The amendment chain to 2/2025 is held in full. Row count checked against serial continuity.",
+ "rowCounts": {
+  "EXEMPT": 149
+ },
+ "add": {
+  "taxRates": [
+   {
+    "id": "ctr2-2017-1",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "0101"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 1: Live asses, mules and hinnies"
+    },
+    "exemptionBasis": "S.No. 1, Schedule to Notif. 2/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-2",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "0102"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 2: Live bovine animals"
+    },
+    "exemptionBasis": "S.No. 2, Schedule to Notif. 2/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-3",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "0103"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 3: Live swine"
+    },
+    "exemptionBasis": "S.No. 3, Schedule to Notif. 2/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-4",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "0104"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 4: Live sheep and goats"
+    },
+    "exemptionBasis": "S.No. 4, Schedule to Notif. 2/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-5",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "0105"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 5: Live poultry, that is to say, fowls of the species Gallus domesticus, ducks, geese, turkeys and guinea fowls."
+    },
+    "exemptionBasis": "S.No. 5, Schedule to Notif. 2/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-6",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "0106"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 6: Other live animal such as Mammals, Birds, Insects"
+    },
+    "exemptionBasis": "S.No. 6, Schedule to Notif. 2/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-7",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "0201"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 7: Meat of bovine animals, fresh and chilled."
+    },
+    "exemptionBasis": "S.No. 7, Schedule to Notif. 2/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-8",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "0202"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 8: Meat of bovine animals frozen [other than frozen and put up in unit container]"
+    },
+    "exemptionBasis": "S.No. 8, Schedule to Notif. 2/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-9",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "0203"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 9: Meat of swine, fresh, chilled or frozen [other than frozen and put up in unit container]"
+    },
+    "exemptionBasis": "S.No. 9, Schedule to Notif. 2/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-10",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "0204"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 10: Meat of sheep or goats, fresh, chilled or frozen [other than frozen and put up in unit container]"
+    },
+    "exemptionBasis": "S.No. 10, Schedule to Notif. 2/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-11",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "0205"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 11: Meat of horses, asses, mules or hinnies, fresh, chilled or frozen [other than frozen and put up in unit container]"
+    },
+    "exemptionBasis": "S.No. 11, Schedule to Notif. 2/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-12",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "0206"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 12: Edible offal of bovine animals, swine, sheep, goats, horses, asses, mules or hinnies, fresh, chilled or frozen [other than frozen and put up in unit container]"
+    },
+    "exemptionBasis": "S.No. 12, Schedule to Notif. 2/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-13",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "0207"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 13: Meat and edible offal, of the poultry of heading 0105, fresh, chilled or frozen [other than frozen and put up in unit container]"
+    },
+    "exemptionBasis": "S.No. 13, Schedule to Notif. 2/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-14",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "0208"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 14: Other meat and edible meat offal, fresh, chilled or frozen [other than frozen and put up in unit container]"
+    },
+    "exemptionBasis": "S.No. 14, Schedule to Notif. 2/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-15",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "0209"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 15: Pig fat, free of lean meat, and poultry fat, not rendered or otherwise extracted, fresh, chilled or frozen [other than frozen and put up in unit container]"
+    },
+    "exemptionBasis": "S.No. 15, Schedule to Notif. 2/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-16",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "0209"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 16: Pig fat, free of lean meat, and poultry fat, not rendered or otherwise extracted, salted, in brine, dried or smoked [other than put up in unit containers]"
+    },
+    "exemptionBasis": "S.No. 16, Schedule to Notif. 2/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-17",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "0210"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 17: Meat and edible meat offal, salted, in brine, dried or smoked; edible flours and meals of meat or meat offal, other than put up in unit containers"
+    },
+    "exemptionBasis": "S.No. 17, Schedule to Notif. 2/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-18",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "03"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 18: Fish seeds, prawn / shrimp seeds whether or not processed, cured or in frozen state [other than goods falling under Chapter 3 and attracting 2.5%]"
+    },
+    "exemptionBasis": "S.No. 18, Schedule to Notif. 2/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-19",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "0301"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 19: Live fish."
+    },
+    "exemptionBasis": "S.No. 19, Schedule to Notif. 2/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-20",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "0302"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 20: Fish, fresh or chilled, excluding fish fillets and other fish meat of heading 0304"
+    },
+    "exemptionBasis": "S.No. 20, Schedule to Notif. 2/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-21",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "0304"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 21: Fish fillets and other fish meat (whether or not minced), fresh or chilled."
+    },
+    "exemptionBasis": "S.No. 21, Schedule to Notif. 2/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-22",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "0306"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 22: Crustaceans, whether in shell or not, live, fresh or chilled; crustaceans, in shell, cooked by steaming or by boiling in water live, fresh or chilled."
+    },
+    "exemptionBasis": "S.No. 22, Schedule to Notif. 2/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-23",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "0307"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 23: Molluscs, whether in shell or not, live, fresh, chilled; aquatic invertebrates other than crustaceans and molluscs, live, fresh or chilled."
+    },
+    "exemptionBasis": "S.No. 23, Schedule to Notif. 2/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-24",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "0308"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 24: Aquatic invertebrates other than crustaceans and molluscs, live, fresh or chilled."
+    },
+    "exemptionBasis": "S.No. 24, Schedule to Notif. 2/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-25",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "0401"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 25: Fresh milk and pasteurised milk, including separated milk, milk and cream, not concentrated nor containing added sugar or other sweetening matter, excluding Ultra High Temperature (UHT) milk"
+    },
+    "exemptionBasis": "S.No. 25, Schedule to Notif. 2/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-26",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "0403"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 26: Curd; Lassi; Butter milk"
+    },
+    "exemptionBasis": "S.No. 26, Schedule to Notif. 2/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-27",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "0406"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 27: Chena or paneer, other than put up in unit containers and bearing a registered brand name;"
+    },
+    "exemptionBasis": "S.No. 27, Schedule to Notif. 2/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-28",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "0407"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 28: Birds' eggs, in shell, fresh, preserved or cooked"
+    },
+    "exemptionBasis": "S.No. 28, Schedule to Notif. 2/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-29",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "0409"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 29: Natural honey, other than put up in unit container and bearing a registered brand name"
+    },
+    "exemptionBasis": "S.No. 29, Schedule to Notif. 2/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-30",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "0501"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 30: Human hair, unworked, whether or not washed or scoured; waste of human hair"
+    },
+    "exemptionBasis": "S.No. 30, Schedule to Notif. 2/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-31",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "0506"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 31: All goods i.e. Bones and horn-cores, unworked, defatted, simply prepared (but not cut to shape), treated with acid or gelatinised; powder and waste of these products"
+    },
+    "exemptionBasis": "S.No. 31, Schedule to Notif. 2/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-32",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "050790"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 32: All goods i.e. Hoof meal; horn meal; hooves, claws, nails and beaks; antlers; etc."
+    },
+    "exemptionBasis": "S.No. 32, Schedule to Notif. 2/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-33",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "0511"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 33: Semen including frozen semen"
+    },
+    "exemptionBasis": "S.No. 33, Schedule to Notif. 2/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-34",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "06"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 34: Live trees and other plants; bulbs, roots and the like; cut flowers and ornamental foliage"
+    },
+    "exemptionBasis": "S.No. 34, Schedule to Notif. 2/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-35",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "0701"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 35: Potatoes, fresh or chilled."
+    },
+    "exemptionBasis": "S.No. 35, Schedule to Notif. 2/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-36",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "0702"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 36: Tomatoes, fresh or chilled."
+    },
+    "exemptionBasis": "S.No. 36, Schedule to Notif. 2/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-37",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "0703"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 37: Onions, shallots, garlic, leeks and other alliaceous vegetables, fresh or chilled."
+    },
+    "exemptionBasis": "S.No. 37, Schedule to Notif. 2/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-38",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "0704"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 38: Cabbages, cauliflowers, kohlrabi, kale and similar edible brassicas, fresh or chilled."
+    },
+    "exemptionBasis": "S.No. 38, Schedule to Notif. 2/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-39",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "0705"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 39: Lettuce (Lactuca sativa) and chicory (Cichorium spp.), fresh or chilled."
+    },
+    "exemptionBasis": "S.No. 39, Schedule to Notif. 2/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-40",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "0706"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 40: Carrots, turnips, salad beetroot, salsify, celeriac, radishes and similar edible roots, fresh or chilled."
+    },
+    "exemptionBasis": "S.No. 40, Schedule to Notif. 2/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-41",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "0707"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 41: Cucumbers and gherkins, fresh or chilled."
+    },
+    "exemptionBasis": "S.No. 41, Schedule to Notif. 2/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-42",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "0708"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 42: Leguminous vegetables, shelled or unshelled, fresh or chilled."
+    },
+    "exemptionBasis": "S.No. 42, Schedule to Notif. 2/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-43",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "0709"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 43: Other vegetables, fresh or chilled."
+    },
+    "exemptionBasis": "S.No. 43, Schedule to Notif. 2/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-44",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "0712"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 44: Dried vegetables, whole, cut, sliced, broken or in powder, but not further prepared."
+    },
+    "exemptionBasis": "S.No. 44, Schedule to Notif. 2/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-45",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "0713"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 45: Dried leguminous vegetables, shelled, whether or not skinned or split."
+    },
+    "exemptionBasis": "S.No. 45, Schedule to Notif. 2/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-46",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "0714"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 46: Manioc, arrowroot, salep, Jerusalem artichokes, sweet potatoes and similar roots and tubers with high starch or inulin content, fresh or chilled; sago pith."
+    },
+    "exemptionBasis": "S.No. 46, Schedule to Notif. 2/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-47",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "0801"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 47: Coconuts, fresh or dried, whether or not shelled or peeled"
+    },
+    "exemptionBasis": "S.No. 47, Schedule to Notif. 2/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-48",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "0801"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 48: Brazil nuts, fresh, whether or not shelled or peeled"
+    },
+    "exemptionBasis": "S.No. 48, Schedule to Notif. 2/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-49",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "0802"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 49: Other nuts, Other nuts, fresh such as Almonds, Hazelnuts or filberts (Coryius spp.), walnuts, Chestnuts (Castanea spp.), Pistachios, Macadamia nuts, Kola nuts (Cola spp.), Areca nuts, fresh, whether or not shelled or peeled"
+    },
+    "exemptionBasis": "S.No. 49, Schedule to Notif. 2/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-50",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "0803"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 50: Bananas, including plantains, fresh or dried"
+    },
+    "exemptionBasis": "S.No. 50, Schedule to Notif. 2/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-51",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "0804"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 51: Dates, figs, pineapples, avocados, guavas, mangoes and mangosteens, fresh."
+    },
+    "exemptionBasis": "S.No. 51, Schedule to Notif. 2/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-52",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "0805"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 52: Citrus fruit, such as Oranges, Mandarins (including tangerines and satsumas); clementines, wilkings and similar citrus hybrids, Grapefruit, including pomelos, Lemons (Citrus limon, Citrus limonum) and limes (Citrus aurantifolia, Citrus latifolia), fresh."
+    },
+    "exemptionBasis": "S.No. 52, Schedule to Notif. 2/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-53",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "0806"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 53: Grapes, fresh"
+    },
+    "exemptionBasis": "S.No. 53, Schedule to Notif. 2/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-54",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "0807"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 54: Melons (including watermelons) and papaws (papayas), fresh."
+    },
+    "exemptionBasis": "S.No. 54, Schedule to Notif. 2/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-55",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "0808"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 55: Apples, pears and quinces, fresh."
+    },
+    "exemptionBasis": "S.No. 55, Schedule to Notif. 2/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-56",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "0809"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 56: Apricots, cherries, peaches (including nectarines), plums and sloes, fresh."
+    },
+    "exemptionBasis": "S.No. 56, Schedule to Notif. 2/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-57",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "0810"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 57: Other fruit such as strawberries, raspberries, blackberries, mulberries and loganberries, black, white or red currants and gooseberries, cranberries, bilberries and other fruits of the genus vaccinium, Kiwi fruit, Durians, Persimmons, Pomegranates, Tamarind, Sapota (chico), Custard-apple (ata), Bore, Lichi, fresh."
+    },
+    "exemptionBasis": "S.No. 57, Schedule to Notif. 2/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-58",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "0814"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 58: Peel of citrus fruit or melons (including watermelons), fresh."
+    },
+    "exemptionBasis": "S.No. 58, Schedule to Notif. 2/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-59",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "09"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 59: All goods of seed quality"
+    },
+    "exemptionBasis": "S.No. 59, Schedule to Notif. 2/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-60",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "0901"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 60: Coffee beans, not roasted"
+    },
+    "exemptionBasis": "S.No. 60, Schedule to Notif. 2/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-61",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "0902"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 61: Unprocessed green leaves of tea"
+    },
+    "exemptionBasis": "S.No. 61, Schedule to Notif. 2/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-62",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "0909"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 62: Seeds of anise, badian, fennel, coriander, cumin or caraway; juniper berries [of seed quality]"
+    },
+    "exemptionBasis": "S.No. 62, Schedule to Notif. 2/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-63",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "09101110"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 63: Fresh ginger, other than in processed form"
+    },
+    "exemptionBasis": "S.No. 63, Schedule to Notif. 2/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-64",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "09103010"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 64: Fresh turmeric, other than in processed form"
+    },
+    "exemptionBasis": "S.No. 64, Schedule to Notif. 2/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-65",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "1001"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 65: Wheat and meslin [other than those put up in unit container and bearing a registered brand name]"
+    },
+    "exemptionBasis": "S.No. 65, Schedule to Notif. 2/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-66",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "1002"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 66: Rye [other than those put up in unit container and bearing a registered brand name]"
+    },
+    "exemptionBasis": "S.No. 66, Schedule to Notif. 2/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-67",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "1003"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 67: Barley [other than those put up in unit container and bearing a registered brand name]"
+    },
+    "exemptionBasis": "S.No. 67, Schedule to Notif. 2/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-68",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "1004"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 68: Oats [other than those put up in unit container and bearing a registered brand name]"
+    },
+    "exemptionBasis": "S.No. 68, Schedule to Notif. 2/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-69",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "1005"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 69: Maize (corn) [other than those put up in unit container and bearing a registered brand name]"
+    },
+    "exemptionBasis": "S.No. 69, Schedule to Notif. 2/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-70",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "1006"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 70: Rice [other than those put up in unit container and bearing a registered brand name]"
+    },
+    "exemptionBasis": "S.No. 70, Schedule to Notif. 2/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-71",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "1007"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 71: Grain sorghum [other than those put up in unit container and bearing a registered brand name]"
+    },
+    "exemptionBasis": "S.No. 71, Schedule to Notif. 2/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-72",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "1008"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 72: Buckwheat, millet and canary seed; other cereals such as Jawar, Bajra, Ragi] [other than those put up in unit container and bearing a registered brand name]"
+    },
+    "exemptionBasis": "S.No. 72, Schedule to Notif. 2/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-73",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "1101"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 73: Wheat or meslin flour [other than those put up in unit container and bearing a registered brand name]."
+    },
+    "exemptionBasis": "S.No. 73, Schedule to Notif. 2/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-74",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "1102"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 74: Cereal flours other than of wheat or meslin, [maize (corn) flour, Rye flour, etc.] [other than those put up in unit container and bearing a registered brand name]"
+    },
+    "exemptionBasis": "S.No. 74, Schedule to Notif. 2/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-75",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "1103"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 75: Cereal groats, meal and pellets [other than those put up in unit container and bearing a registered brand name]"
+    },
+    "exemptionBasis": "S.No. 75, Schedule to Notif. 2/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-76",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "1104"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 76: Cereal grains hulled"
+    },
+    "exemptionBasis": "S.No. 76, Schedule to Notif. 2/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-77",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "1105"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 77: Flour, of potatoes [other than those put up in unit container and bearing a registered brand name]"
+    },
+    "exemptionBasis": "S.No. 77, Schedule to Notif. 2/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-78",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "1106"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 78: Flour, of the dried leguminous vegetables of heading 0713 (pulses) [other than guar meal 1106 10 10 and guar gum refined split 1106 10 90], of sago or of roots or tubers of heading 0714 or of the products of Chapter 8 i.e. of tamarind, of singoda, mango flour, etc. [other than those put up in unit container and bearing a registered brand name]"
+    },
+    "exemptionBasis": "S.No. 78, Schedule to Notif. 2/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-79",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "12"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 79: All goods of seed quality"
+    },
+    "exemptionBasis": "S.No. 79, Schedule to Notif. 2/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-80",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "1201"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 80: Soya beans, whether or not broken, of seed quality."
+    },
+    "exemptionBasis": "S.No. 80, Schedule to Notif. 2/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-81",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "1202"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 81: Ground-nuts, not roasted or otherwise cooked, whether or not shelled or broken, of seed quality."
+    },
+    "exemptionBasis": "S.No. 81, Schedule to Notif. 2/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-82",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "1204"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 82: Linseed, whether or not broken, of seed quality."
+    },
+    "exemptionBasis": "S.No. 82, Schedule to Notif. 2/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-83",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "1205"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 83: Rape or colza seeds, whether or not broken, of seed quality."
+    },
+    "exemptionBasis": "S.No. 83, Schedule to Notif. 2/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-84",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "1206"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 84: Sunflower seeds, whether or not broken, of seed quality."
+    },
+    "exemptionBasis": "S.No. 84, Schedule to Notif. 2/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-85",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "1207"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 85: Other oil seeds and oleaginous fruits (i.e. Palm nuts and kernels, cotton seeds, Castor oil seeds, Sesamum seeds, Mustard seeds, Saffower (Carthamus tinctorius) seeds, Melon seeds, Poppy seeds, Ajams, Mango kernel, Niger seed, Kokam) whether or not broken, of seed quality."
+    },
+    "exemptionBasis": "S.No. 85, Schedule to Notif. 2/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-86",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "1209"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 86: Seeds, fruit and spores, of a kind used for sowing."
+    },
+    "exemptionBasis": "S.No. 86, Schedule to Notif. 2/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-87",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "1210"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 87: Hop cones, fresh."
+    },
+    "exemptionBasis": "S.No. 87, Schedule to Notif. 2/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-88",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "1211"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 88: Plants and parts of plants (including seeds and fruits), of a kind used primarily in perfumery, in pharmacy or for insecticidal, fungicidal or similar purpose, fresh or chilled."
+    },
+    "exemptionBasis": "S.No. 88, Schedule to Notif. 2/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-89",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "1212"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 89: Locust beans, seaweeds and other algae, sugar beet and sugar cane, fresh or chilled."
+    },
+    "exemptionBasis": "S.No. 89, Schedule to Notif. 2/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-90",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "1213"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 90: Cereal straw and husks, unprepared, whether or not chopped, ground, pressed or in the form of pellets"
+    },
+    "exemptionBasis": "S.No. 90, Schedule to Notif. 2/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-91",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "1214"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 91: Swedes, mangolds, fodder roots, hay, lucerne (alfalfa), clover, sainfoin, forage kale, lupines, vetches and similar forage products, whether or not in the form of pellets."
+    },
+    "exemptionBasis": "S.No. 91, Schedule to Notif. 2/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-92",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "1301"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 92: Lac and Shellac"
+    },
+    "exemptionBasis": "S.No. 92, Schedule to Notif. 2/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-93",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "14049040"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 93: Betel leaves"
+    },
+    "exemptionBasis": "S.No. 93, Schedule to Notif. 2/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-94",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "1701",
+      "1702"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 94: Jaggery of all types including Cane Jaggery (gur) and Palmyra Jaggery"
+    },
+    "exemptionBasis": "S.No. 94, Schedule to Notif. 2/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-95",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "1904"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 95: Puffed rice, commonly known as Muri, flattened or beaten rice, commonly known as Chira, parched rice, commonly known as khoi, parched paddy or rice coated with sugar or gur, commonly known as Murki"
+    },
+    "exemptionBasis": "S.No. 95, Schedule to Notif. 2/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-96",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "1905"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 96: Pappad, by whatever name it is known, except when served for consumption"
+    },
+    "exemptionBasis": "S.No. 96, Schedule to Notif. 2/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-97",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "1905"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 97: Bread (branded or otherwise), except when served for consumption and pizza bread"
+    },
+    "exemptionBasis": "S.No. 97, Schedule to Notif. 2/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-98",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "2106"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 98: Prasadam supplied by religious places like temples, mosques, churches, gurudwaras, dargahs, etc."
+    },
+    "exemptionBasis": "S.No. 98, Schedule to Notif. 2/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-99",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "2201"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 99: Water [other than aerated, mineral, purified, distilled, medicinal, ionic, battery, de-mineralized and water sold in sealed container]"
+    },
+    "exemptionBasis": "S.No. 99, Schedule to Notif. 2/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-100",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "2201"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 100: Non-alcoholic Toddy, Neera including date and palm neera"
+    },
+    "exemptionBasis": "S.No. 100, Schedule to Notif. 2/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-101",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "22029090"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 101: Tender coconut water other than put up in unit container and bearing a registered brand name"
+    },
+    "exemptionBasis": "S.No. 101, Schedule to Notif. 2/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-102",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "2302",
+      "2304",
+      "2305",
+      "2306",
+      "2308",
+      "2309"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 102: Aquatic feed including shrimp feed and prawn feed, poultry feed & cattle feed, including grass, hay & straw, supplement & husk of pulses, concentrates & additives, wheat bran & de-oiled cake"
+    },
+    "exemptionBasis": "S.No. 102, Schedule to Notif. 2/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-103",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "2501"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 103: Salt, all types"
+    },
+    "exemptionBasis": "S.No. 103, Schedule to Notif. 2/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-104",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "27160000"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 104: Electrical energy"
+    },
+    "exemptionBasis": "S.No. 104, Schedule to Notif. 2/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-105",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "2835"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 105: Dicalcium phosphate (DCP) of animal feed grade conforming to IS specification No.5470 : 2002"
+    },
+    "exemptionBasis": "S.No. 105, Schedule to Notif. 2/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-106",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "3002"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 106: Human Blood and its components"
+    },
+    "exemptionBasis": "S.No. 106, Schedule to Notif. 2/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-107",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "3006"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 107: All types of contraceptives"
+    },
+    "exemptionBasis": "S.No. 107, Schedule to Notif. 2/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-108",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "3101"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 108: All goods and organic manure [other than put up in unit containers and bearing a registered brand name]"
+    },
+    "exemptionBasis": "S.No. 108, Schedule to Notif. 2/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-109",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "3304"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 109: Kajal [other than kajal pencil sticks], Kumkum, Bindi, Sindur, Alta"
+    },
+    "exemptionBasis": "S.No. 109, Schedule to Notif. 2/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-110",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "3825"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 110: Municipal waste, sewage sludge, clinical waste"
+    },
+    "exemptionBasis": "S.No. 110, Schedule to Notif. 2/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-111",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "3926"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 111: Plastic bangles"
+    },
+    "exemptionBasis": "S.No. 111, Schedule to Notif. 2/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-112",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "4014"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 112: Condoms and contraceptives"
+    },
+    "exemptionBasis": "S.No. 112, Schedule to Notif. 2/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-113",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "4401"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 113: Firewood or fuel wood"
+    },
+    "exemptionBasis": "S.No. 113, Schedule to Notif. 2/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-114",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "4402"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 114: Wood charcoal (including shell or nut charcoal), whether or not agglomerated"
+    },
+    "exemptionBasis": "S.No. 114, Schedule to Notif. 2/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-115",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "4802"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 115: / 4907 Judicial, Non-judicial stamp papers, Court fee stamps when sold by the Government Treasuries or Vendors authorized by the Government"
+    },
+    "exemptionBasis": "S.No. 115, Schedule to Notif. 2/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-116",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "4817"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 116: / 4907 Postal items, like envelope, Post card etc., sold by Government"
+    },
+    "exemptionBasis": "S.No. 116, Schedule to Notif. 2/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-117",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "48"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 117: / 4907 Rupee notes when sold to the Reserve Bank of India"
+    },
+    "exemptionBasis": "S.No. 117, Schedule to Notif. 2/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-118",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "4907"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 118: Cheques, lose or in book form"
+    },
+    "exemptionBasis": "S.No. 118, Schedule to Notif. 2/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-119",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "4901"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 119: Printed books, including Braille books"
+    },
+    "exemptionBasis": "S.No. 119, Schedule to Notif. 2/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-120",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "4902"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 120: Newspapers, journals and periodicals, whether or not illustrated or containing advertising material"
+    },
+    "exemptionBasis": "S.No. 120, Schedule to Notif. 2/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-121",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "4903"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 121: Children's picture, drawing or colouring books"
+    },
+    "exemptionBasis": "S.No. 121, Schedule to Notif. 2/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-122",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "4905"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 122: Maps and hydrographic or similar charts of all kinds, including atlases, wall maps, topographical plans and globes, printed"
+    },
+    "exemptionBasis": "S.No. 122, Schedule to Notif. 2/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-123",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "5001"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 123: Silkworm laying, cocoon"
+    },
+    "exemptionBasis": "S.No. 123, Schedule to Notif. 2/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-124",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "5002"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 124: Raw silk"
+    },
+    "exemptionBasis": "S.No. 124, Schedule to Notif. 2/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-125",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "5003"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 125: Silk waste"
+    },
+    "exemptionBasis": "S.No. 125, Schedule to Notif. 2/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-126",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "5101"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 126: Wool, not carded or combed"
+    },
+    "exemptionBasis": "S.No. 126, Schedule to Notif. 2/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-127",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "5102"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 127: Fine or coarse animal hair, not carded or combed"
+    },
+    "exemptionBasis": "S.No. 127, Schedule to Notif. 2/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-128",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "5103"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 128: Waste of wool or of fine or coarse animal hair"
+    },
+    "exemptionBasis": "S.No. 128, Schedule to Notif. 2/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-129",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "52"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 129: Gandhi Topi"
+    },
+    "exemptionBasis": "S.No. 129, Schedule to Notif. 2/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-130",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "52"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 130: Khadi yarn"
+    },
+    "exemptionBasis": "S.No. 130, Schedule to Notif. 2/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-131",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "5303"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 131: Jute fibres, raw or processed but not spun"
+    },
+    "exemptionBasis": "S.No. 131, Schedule to Notif. 2/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-132",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "5305"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 132: Coconut, coir fibre"
+    },
+    "exemptionBasis": "S.No. 132, Schedule to Notif. 2/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-133",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "63"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 133: Indian National Flag"
+    },
+    "exemptionBasis": "S.No. 133, Schedule to Notif. 2/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-134",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "6703"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 134: Human hair, dressed, thinned, bleached or otherwise worked"
+    },
+    "exemptionBasis": "S.No. 134, Schedule to Notif. 2/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-135",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "69120040"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 135: Earthen pot and clay lamps"
+    },
+    "exemptionBasis": "S.No. 135, Schedule to Notif. 2/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-136",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "7018"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 136: Glass bangles (except those made from precious metals)"
+    },
+    "exemptionBasis": "S.No. 136, Schedule to Notif. 2/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-137",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "8201"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 137: Agricultural implements manually operated or animal driven i.e. Hand tools, such as spades, shovels, mattocks, picks, hoes, forks and rakes; axes, bill hooks and similar hewing tools; secateurs and pruners of any kind; scythes, sickles, hay knives, hedge shears, timber wedges and other tools of a kind used in agriculture, horticulture or forestry."
+    },
+    "exemptionBasis": "S.No. 137, Schedule to Notif. 2/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-138",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "8445"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 138: Amber charkha"
+    },
+    "exemptionBasis": "S.No. 138, Schedule to Notif. 2/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-139",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "8446"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 139: Handloom [weaving machinery]"
+    },
+    "exemptionBasis": "S.No. 139, Schedule to Notif. 2/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-140",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "88026000"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 140: Spacecraft (including satellites) and suborbital and spacecraft launch vehicles"
+    },
+    "exemptionBasis": "S.No. 140, Schedule to Notif. 2/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-141",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "8803"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 141: Parts of goods of heading 8801"
+    },
+    "exemptionBasis": "S.No. 141, Schedule to Notif. 2/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-142",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "9021"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 142: Hearing aids"
+    },
+    "exemptionBasis": "S.No. 142, Schedule to Notif. 2/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-143",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "92"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 143: Indigenous handmade musical instruments"
+    },
+    "exemptionBasis": "S.No. 143, Schedule to Notif. 2/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-144",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "9603"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 144: Muddhas made of sarkanda and phool bahari jhadoo"
+    },
+    "exemptionBasis": "S.No. 144, Schedule to Notif. 2/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-145",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "9609"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 145: Slate pencils and chalk sticks"
+    },
+    "exemptionBasis": "S.No. 145, Schedule to Notif. 2/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-146",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "96100000"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 146: Slates"
+    },
+    "exemptionBasis": "S.No. 146, Schedule to Notif. 2/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-147",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "9803"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 147: Passenger baggage"
+    },
+    "exemptionBasis": "S.No. 147, Schedule to Notif. 2/2017-CT(R)",
+    "rcmCategoryCode": null
+   }
+  ]
+ },
+ "notEncoded": [
+  {
+   "schedule": "EXEMPT",
+   "sno": "148",
+   "reason": "column (2) names no tariff code (\"Any Chapter\"/none); description-bound, chosen by hand",
+   "description": "Puja samagri namely,- (i) Rudraksha, rudraksha mala, tulsi kanthi mala, panchgavya (mixture of cowdung, desi ghee, milk and curd); (ii) Sacred thread (commonly known as yagnopavit); (iii) Wooden khada"
+  },
+  {
+   "schedule": "EXEMPT",
+   "sno": "149",
+   "reason": "column (2) names no tariff code (\"Any Chapter\"/none); description-bound, chosen by hand",
+   "description": "- Supply of lottery by any person other than State Government, Union Territory or Local authority subject to the condition that the supply of such lottery has suffered appropriate central tax, State t"
+  }
+ ]
+}

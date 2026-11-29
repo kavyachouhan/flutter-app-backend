@@ -1,0 +1,93 @@
+{
+ "notification": "21/2019-CT(R)",
+ "issued": "2019-09-30",
+ "effectiveFrom": "2019-10-01",
+ "sourceFile": "data/CBIC/21-2019-CTR-eng.pdf",
+ "verificationStatus": "primary_verified",
+ "treatment": "encoded",
+ "reason": "Amends 12/2017-CT(R). Heading-level effect: +4 / -0 exempt candidates from 4 serial clause(s); other clauses edit descriptions or conditions only.",
+ "clauses": [
+  "after serial number 9A and the entries relating thereto, the following shall be inserted namely: - (1) (2)   “9AA Chapter 99 Services provided by and to Fédération Internationale de Football Associati",
+  "after serial number 24A and the entries relating thereto, the following serial number and entries relating thereto shall be inserted, namely: - (1) (2)   “24B Heading 9967 or Heading 9985 Services by ",
+  "after serial number 29A and the entries relating thereto, the following serial number and entries shall be inserted, namely: - (1) (2)   “29B Heading 9971 or Heading 9991 Services of life insurance pr",
+  "after serial number 82 and the entries relating thereto, the following shall be inserted, namely: - (1) (2)   “82A Heading 9996 Services by way of right to admission to the events organised under FIFA"
+ ],
+ "add": {
+  "taxRates": [
+   {
+    "id": "ctr12-2017-24b@21-2019",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9967",
+      "9985"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "12/2017 S.No. 24B: (inserted by 21/2019-CT(R))"
+    },
+    "exemptionBasis": "S.No. 24B of the Table to 12/2017-CT(R) as amended by 21/2019-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr12-2017-29b@21-2019",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9971",
+      "9991"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "12/2017 S.No. 29B: (inserted by 21/2019-CT(R))"
+    },
+    "exemptionBasis": "S.No. 29B of the Table to 12/2017-CT(R) as amended by 21/2019-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr12-2017-82a@21-2019",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9996"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "12/2017 S.No. 82A: (inserted by 21/2019-CT(R))"
+    },
+    "exemptionBasis": "S.No. 82A of the Table to 12/2017-CT(R) as amended by 21/2019-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr12-2017-9aa@21-2019",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "99"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "12/2017 S.No. 9AA: (inserted by 21/2019-CT(R))"
+    },
+    "exemptionBasis": "S.No. 9AA of the Table to 12/2017-CT(R) as amended by 21/2019-CT(R)",
+    "rcmCategoryCode": null
+   }
+  ]
+ }
+}

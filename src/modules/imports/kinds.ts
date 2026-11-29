@@ -433,6 +433,8 @@ export const itemsKind: KindHandler = {
         taxRatePercent: num(values['taxRatePercent']) ?? 0,
         cessRatePercent: num(values['cessRatePercent']) ?? 0,
         unit: str(values['unit']) ?? 'pcs',
+        // Derived from the unit when returns are prepared; set from the app if it maps to none.
+        uqc: null,
         mrp: num(values['mrp']),
         salePrice: num(values['salePrice']) ?? 0,
         discountPercent: num(values['discountPercent']),

@@ -4,17 +4,24 @@
  */
 import { withReadTransaction } from '../../db/tx.js';
 import type { GstRuleSet } from '../../domain/gst/rule-set.js';
+import { NotFoundError } from '../../lib/errors.js';
 
 export interface PublishedRuleSet extends GstRuleSet {
   readonly changedAt: string;
 }
 
-/** Published and withdrawn versions, so a device also learns a version was withdrawn. */
-export async function listRuleSets(since: string | undefined): Promise<PublishedRuleSet[]> {
+/** A version as listed: everything but its content. */
+export type RuleSetSummary = Omit<PublishedRuleSet, 'content'>;
+
+/**
+ * Published and withdrawn versions, so a device also learns a version was withdrawn. The list carries
+ * no content: a version is about 1 MB, so a device asks for the ones it needs (`getRuleSet`).
+ */
+export async function listRuleSets(since: string | undefined): Promise<RuleSetSummary[]> {
   return withReadTransaction((tx) =>
-    tx.many<PublishedRuleSet & Record<string, unknown>>(
+    tx.many<RuleSetSummary & Record<string, unknown>>(
       `SELECT version, to_char(effective_from, 'YYYY-MM-DD') AS "effectiveFrom", revision, supersedes,
-              status, content,
+              status,
               to_char(GREATEST(published_at, withdrawn_at) AT TIME ZONE 'UTC', 'YYYY-MM-DD"T"HH24:MI:SS.US"Z"')
                 AS "changedAt"
          FROM gst_rule_sets
@@ -24,6 +31,22 @@ export async function listRuleSets(since: string | undefined): Promise<Published
       [since ?? null],
     ),
   );
+}
+
+/** One published or withdrawn version in full. Versions never change, so a device keeps it. */
+export async function getRuleSet(version: string): Promise<PublishedRuleSet> {
+  const row = await withReadTransaction((tx) =>
+    tx.one<PublishedRuleSet & Record<string, unknown>>(
+      `SELECT version, to_char(effective_from, 'YYYY-MM-DD') AS "effectiveFrom", revision, supersedes,
+              status, content,
+              to_char(GREATEST(published_at, withdrawn_at) AT TIME ZONE 'UTC', 'YYYY-MM-DD"T"HH24:MI:SS.US"Z"')
+                AS "changedAt"
+         FROM gst_rule_sets WHERE version = $1 AND status IN ('published', 'withdrawn')`,
+      [version],
+    ),
+  );
+  if (!row) throw new NotFoundError('Rule set version');
+  return row;
 }
 
 export interface HsnMaster {

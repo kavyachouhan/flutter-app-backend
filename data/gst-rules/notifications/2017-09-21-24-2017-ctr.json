@@ -1,0 +1,57 @@
+{
+ "notification": "24/2017-CT(R)",
+ "issued": "2017-09-21",
+ "effectiveFrom": "2017-09-21",
+ "sourceFile": "data/CBIC/24-2017-CTR-eng.pdf",
+ "verificationStatus": "primary_verified",
+ "treatment": "encoded",
+ "reason": "Amends 11/2017-CT(R). Rate effect at heading level: +2 / -1 candidates from 1 rate clause(s); 0 text-only clause fragment(s) (descriptions, conditions, Explanations) change no rate. Date: no in-force clause: in force from the date of issue and publication.",
+ "clauses": [
+  "in the Table, against serial number 3, for item (vi) in column (3) and the entries relating thereto, in columns (3), (4) and (5), the following shall be substituted, namely:-   “(vi)Services provided "
+ ],
+ "add": {
+  "taxRates": [
+   {
+    "id": "ctr11-2017-3-vi-r6@24-2017",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9954"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 12.0,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "11/2017 S.No. 3 item (vi): (substituted by 24/2017-CT(R))"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr11-2017-3-vii-r9@24-2017",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9954"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 18.0,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "11/2017 S.No. 3 item (vii): (substituted by 24/2017-CT(R))"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   }
+  ]
+ },
+ "end": {
+  "taxRates": [
+   "ctr11-2017-3-vi-r9@20-2017"
+  ]
+ }
+}

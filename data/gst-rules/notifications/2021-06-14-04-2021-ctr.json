@@ -1,0 +1,34 @@
+{
+ "notification": "04/2021-CT(R)",
+ "issued": "2021-06-14",
+ "effectiveFrom": "2021-06-14",
+ "sourceFile": "data/CBIC/04-2021-CTR-eng.pdf",
+ "verificationStatus": "primary_verified",
+ "treatment": "encoded",
+ "reason": "Amends 11/2017-CT(R). Rate effect at heading level: +1 / -0 candidates from 0 rate clause(s); 0 text-only clause fragment(s) (descriptions, conditions, Explanations) change no rate. Date: no in-force clause: in force from the date of issue and publication.",
+ "clauses": [],
+ "add": {
+  "taxRates": [
+   {
+    "id": "ctr11-2017-3-iv-temp-r2_5@04-2021",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9954"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 5.0,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "11/2017 S.No. 3 item (iv-temp): Item (iv) clause (f): 2.5% central tax from 14.06.2021 to 30.09.2021, irrespective of column (4) (proviso inserted by 4/2021)"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null,
+    "effectiveFrom": "2021-06-14",
+    "effectiveTo": "2021-10-01"
+   }
+  ]
+ }
+}

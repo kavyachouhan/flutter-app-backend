@@ -1,0 +1,9 @@
+{
+ "notification": "17/2021-CT(R)",
+ "issued": "2021-11-18",
+ "effectiveFrom": "2022-01-01",
+ "sourceFile": "data/CBIC/17-2021-CTR-eng.pdf",
+ "verificationStatus": "primary_verified",
+ "treatment": "deferred",
+ "reason": "Services through e-commerce operators under s.9(5) (17/2017-CT(R) chain). The categories are described in words (passenger transport by motor vehicle, accommodation, house-keeping, restaurant, local delivery) without SAC codes, so they are not encoded as code-prefix categories; the chain is held complete (23/2017, 17/2021, 16/2023, 8/2025, 17/2025, 9/2026). First clause: \"in Explanation, - (i) in item (b), for the words, brackets, numbers and figures “and “motor cycle” shall have the same meanings as assigned to them respectively in clauses (22), (25) and (26) of section 2 of the Motor Vehicle Act, 1988 (59 of 1988).”, the words, brackets, numbers and figures ,“, motor cycle, motor vehicle and omnibus shall have the same meanings as assigned to them respectively in clauses (22), (25),\""
+}

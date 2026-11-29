@@ -1,0 +1,14 @@
+{
+ "notification": "CGST Rule 59(4)",
+ "issued": null,
+ "effectiveFrom": "2017-07-01",
+ "sourceFile": "docs/gst/rules/Central_Goods_and_Services_Tax_Rules_2017.pdf",
+ "verificationStatus": "primary_verified",
+ "treatment": "encoded",
+ "reason": "Rule 59(4)(a)(ii): inter-State supplies to unregistered persons are reported invoice-wise (GSTR-1 B2CL) when the invoice value is more than two and a half lakh rupees. 12/2024-CT substitutes these very words from 01.08.2024, which confirms the earlier figure.",
+ "add": {
+  "thresholds": [
+   {"id": "rule59-4-b2cl-2_5-lakh", "key": "b2cl_invoice_value", "value": 25000000}
+  ]
+ }
+}

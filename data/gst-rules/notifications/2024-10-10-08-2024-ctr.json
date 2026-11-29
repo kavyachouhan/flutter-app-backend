@@ -1,0 +1,99 @@
+{
+ "notification": "08/2024-CT(R)",
+ "issued": "2024-10-08",
+ "effectiveFrom": "2024-10-10",
+ "sourceFile": "data/CBIC/CTR-08-2024.pdf",
+ "verificationStatus": "primary_verified",
+ "treatment": "encoded",
+ "reason": "Amends 12/2017-CT(R). Heading-level effect: +4 / -1 exempt candidates from 4 serial clause(s); other clauses edit descriptions or conditions only. 4/2024-CT(R) (12.07.2024), the amendment before this one, is held only as a scan without text: whatever it inserted or omitted is not applied.",
+ "clauses": [
+  "after serial number 25 and the entries relating thereto, the following serial number and entries relating thereto in columns (2), (3), (4) and (5) shall be inserted, namely: - (1) (2)   “25A Heading 9",
+  "after serial number 44 and the entries relating thereto, the following serial number and entries relating thereto in columns (2), (3), (4) and (5) shall be inserted, namely: - (1) (2)   “44A Heading 9",
+  "after serial number 66 and the entries relating thereto, the following serial number and entries relating thereto in columns (2), (3), (4) and (5) shall be inserted, namely: - (1) (2)   “66A Heading 9",
+  "for serial number 69 ... columns (2)-(5) substituted: \"69 Heading 9983 or Heading 9991 or Heading 9992 Any services provided by ...\""
+ ],
+ "add": {
+  "taxRates": [
+   {
+    "id": "ctr12-2017-25a@08-2024",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9969",
+      "9986"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "12/2017 S.No. 25A: (inserted by 08/2024-CT(R))"
+    },
+    "exemptionBasis": "S.No. 25A of the Table to 12/2017-CT(R) as amended by 08/2024-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr12-2017-44a@08-2024",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9981"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "12/2017 S.No. 44A: (inserted by 08/2024-CT(R))"
+    },
+    "exemptionBasis": "S.No. 44A of the Table to 12/2017-CT(R) as amended by 08/2024-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr12-2017-66a@08-2024",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9992"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "12/2017 S.No. 66A: (inserted by 08/2024-CT(R))"
+    },
+    "exemptionBasis": "S.No. 66A of the Table to 12/2017-CT(R) as amended by 08/2024-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr12-2017-69@08-2024",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9983",
+      "9991",
+      "9992"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "12/2017 S.No. 69: Any services provided by the National Skill Development Corporation, Sector Skill Councils, assessment and training partners as specified"
+    },
+    "exemptionBasis": "S.No. 69 of the Table to 12/2017-CT(R) as amended by 08/2024-CT(R)",
+    "rcmCategoryCode": null
+   }
+  ]
+ },
+ "end": {
+  "taxRates": [
+   "ctr12-2017-69"
+  ]
+ }
+}

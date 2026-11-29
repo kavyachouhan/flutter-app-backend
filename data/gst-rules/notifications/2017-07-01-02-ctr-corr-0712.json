@@ -1,0 +1,20 @@
+{
+ "notification": "Corrigendum of 12.07.2017 to 2/2017-CT(R)",
+ "issued": "2017-07-12",
+ "effectiveFrom": "2017-07-01",
+ "sourceFile": "data/CBIC/corrigendum-02-cgst.pdf",
+ "verificationStatus": "primary_verified",
+ "treatment": "encoded",
+ "reason": "Applied. \"[proposed GST Nil]\" was never carried into the entries.",
+ "clauses": [
+  "S.No. 45: dried leguminous vegetables [other than put up in unit container and bearing a registered brand name]",
+  "omit \"[proposed GST Nil]\""
+ ],
+ "correct": {
+  "taxRates": {
+   "ctr2-2017-45": {
+    "description": "S.No. 45: Dried leguminous vegetables, shelled, whether or not skinned or split [other than put up in unit container and bearing a registered brand name]."
+   }
+  }
+ }
+}

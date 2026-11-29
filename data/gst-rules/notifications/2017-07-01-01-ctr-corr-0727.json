@@ -1,0 +1,103 @@
+{
+ "notification": "Corrigendum of 27.07.2017 to 1/2017-CT(R)",
+ "issued": "2017-07-27",
+ "effectiveFrom": "2017-07-01",
+ "sourceFile": "data/CBIC/corrigendum-1-CGST-2017-English.pdf",
+ "verificationStatus": "primary_verified",
+ "treatment": "encoded",
+ "reason": "Applied as printed. S.No. 59 and 61 read \"0713\" where \"1106 10 90\" stood, which is what the corrigendum says.",
+ "clauses": [
+  "Corrections to Schedule I S.Nos. 59, 61, 92, 185, 220, 234; Schedule II S.Nos. 14, 16, 56, 74, 231; Schedule III S.Nos. 55, 133, 233, 247, 323, 395, 447; Schedule IV S.Nos. 158, 161, 215"
+ ],
+ "correct": {
+  "taxRates": {
+   "ctr1-2017-s1-59": {
+    "description": "Sch. I S.No. 59: Meal and powder of the dried leguminous vegetables of heading 0713 (pulses) [other than guar meal 1106 10 10 and guar gum refined split 0713], of sago or of roots or tubers of heading 0714 or of the products of Chapter 8, put up in unit container and bearing a registered brand name"
+   },
+   "ctr1-2017-s1-61": {
+    "codePrefixes": [
+     "0713"
+    ]
+   },
+   "ctr1-2017-s1-92": {
+    "codePrefixes": [
+     "1702",
+     "1704"
+    ],
+    "description": "Sch. I S.No. 92: Palmyra sugar, mishri, batasha, bura"
+   },
+   "ctr1-2017-s1-92@41-2017": {
+    "codePrefixes": [
+     "1702",
+     "1704"
+    ]
+   },
+   "ctr1-2017-s1-185": {
+    "description": "Sch. I S.No. 185: Agarbatti, lobhan"
+   },
+   "ctr1-2017-s1-220": {
+    "description": "Sch. I S.No. 220: Embroidery or zari articles, that is to say,- imi, zari, kasab, salma, dabka, chumki, gota, sitara, naqsi, kora, glass beads, badla, gizai"
+   },
+   "ctr1-2017-s1-234": {
+    "description": "Sch. I S.No. 234: Following renewable energy devices & parts for their manufacture (a) Bio-gas plant (b) Solar power based devices (c) Solar power generating system (d) Wind mills, Wind Operated Electricity Generator (WOEG) (e) Waste to energy plants / devices (f) Solar lantern / solar lamp (g) Ocean waves/tidal waves energy devices/plants (h) Photo voltaic cells, whether or not assembled in modules or made up into panels"
+   },
+   "ctr1-2017-s2-14": {
+    "description": "Sch. II S.No. 14: Brazil nuts, dried, whether or not shelled or peeled and desiccated coconuts"
+   },
+   "ctr1-2017-s2-16": {
+    "description": "Sch. II S.No. 16: Dates (soft or hard), figs, pineapples, avocados, guavas, mangoes and mangosteens, dried"
+   },
+   "ctr1-2017-s2-56": {
+    "description": "Sch. II S.No. 56: Micronutrients, which are covered under serial number 1(g) of Schedule 1, Part (A) of the Fertilizer Control Order, 1985 and are manufactured by the manufacturers which are registered under the Fertilizer Control Order, 1985"
+   },
+   "ctr1-2017-s2-56@06-2018": {
+    "description": "Sch. II S.No. 56: Micronutrients, which are covered under serial number 1(g) of Schedule 1, Part (A) of the Fertilizer Control Order, 1985 and are manufactured by the manufacturers which are registered under the Fertilizer Control Order, 1985"
+   },
+   "ctr1-2017-s2-74": {
+    "codePrefixes": [
+     "29",
+     "30",
+     "3301"
+    ]
+   },
+   "ctr1-2017-s2-231": {
+    "description": "Sch. II S.No. 231: Fishing rods, fishing hooks, and other line fishing tackle; fish landing nets, butterfly nets and smilar nets; decoy “birds” (other than those of heading 9208 or 9705) and similar hunting or shooting requisites"
+   },
+   "ctr1-2017-s3-55": {
+    "description": "Sch. III S.No. 55: Printing ink, writing or drawing ink and other inks, whether or not concentrated or solid (other than Fountain pen ink and Ball pen ink)"
+   },
+   "ctr1-2017-s3-133": {
+    "description": "Sch. III S.No. 133: Artificial fur other than articles thereof"
+   },
+   "ctr1-2017-s3-233": {
+    "description": "Sch. III S.No. 233: knitting needles, bodkins, crochet hooks, embroidery stilettos and similar articles, for use in the hand, of iron or steel; safety pins and other pins of iron or steel, not elsewhere specified or included"
+   },
+   "ctr1-2017-s3-247": {
+    "description": "Sch. III S.No. 247: Copper plates, sheets and strip, of a thickness exceeding 0.15 mm"
+   },
+   "ctr1-2017-s3-323": {
+    "codePrefixes": [
+     "84222000",
+     "84223000",
+     "84224000",
+     "842290"
+    ]
+   },
+   "ctr1-2017-s3-395": {
+    "description": "Sch. III S.No. 395: Winding Wires; Coaxial cables; Optical Fibre Cable"
+   },
+   "ctr1-2017-s3-447": {
+    "description": "Sch. III S.No. 447: Fountain pens, stylograph pens "
+   },
+   "ctr1-2017-s4-158": {
+    "description": "Sch. IV S.No. 158: Electrical apparatus for switching or protecting electrical circuits, or for making connections to or in electrical circuits (for example, switches, relays, fuses, surge suppressors, plugs, sockets, lamp-holders, and other connectors, junction boxes), for a voltage not exceeding 1,000 volts : connectors for optical fibres, optical fibre bundles or cables"
+   },
+   "ctr1-2017-s4-161": {
+    "description": "Sch. IV S.No. 161: Insulated (including enamelled or anodised) wire, cable and other insulated electric conductors, whether or not fitted with connectors [other than Winding Wires; Coaxial cables; Optical Fibre Cables]"
+   },
+   "ctr1-2017-s4-215": {
+    "description": "Sch. IV S.No. 215: Video games consoles and Machines, article and accessories for billiards [9504 20 00], other games operated by coins, banknotes, i.e., casino games [9504 20 00] and others [other than board games of 9504 90 90]"
+   }
+  }
+ }
+}

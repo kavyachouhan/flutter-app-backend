@@ -1,0 +1,35 @@
+{
+ "notification": "35/2017-CT(R)",
+ "issued": "2017-10-13",
+ "effectiveFrom": "2017-10-13",
+ "sourceFile": "data/CBIC/35-2017-CTR-eng.pdf",
+ "verificationStatus": "primary_verified",
+ "treatment": "encoded",
+ "reason": "Amends 2/2017-CT(R). 2 clause(s) applied (extracted from the text and checked). Date: no in-force clause: in force from the date of issue and publication. Also inserts Explanation clause (v) ('Government Entity'); no code or rate change.",
+ "clauses": [
+  "after S. No. 122 and the entries relating thereto, the following S. No. and the entries shall be inserted, namely: - “122A 4907 Duty Credit Scrips”;",
+  "after S. No. 149 and the entries relating thereto, the following S. No. and the entries shall be inserted, namely: - “150 - Supply of goods by a Government entity to Central Government, State Government, Union territory, local authority or any person specified [no tariff code: not encoded]"
+ ],
+ "add": {
+  "taxRates": [
+   {
+    "id": "ctr2-2017-122a",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "4907"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 122A: Duty Credit Scrips"
+    },
+    "exemptionBasis": "S.No. 122A, Schedule to Notif. 2/2017-CT(R) as amended by 35/2017-CT(R)",
+    "rcmCategoryCode": null
+   }
+  ]
+ }
+}

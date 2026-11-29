@@ -31,6 +31,7 @@ import {
   type Gstr1Ecommerce,
 } from '../../../domain/gst/returns/ecommerce.js';
 import { amendmentDifference } from '../../../domain/gst/amendments.js';
+import { thresholdRuleSets } from '../rule-sets/rule-set-provider.js';
 import {
   activeAmendments,
   toGstr1Amendments,
@@ -78,7 +79,11 @@ export async function computeGstr1(
     gstin: p.gstin,
     period: p.period,
     documents: forTables,
-    options: { excludeEinvoiceFromPortal: options.excludeEinvoiceFromPortal ?? true },
+    options: {
+      excludeEinvoiceFromPortal: options.excludeEinvoiceFromPortal ?? true,
+      // Thresholds for each document's own date, from the published GST rule sets.
+      ruleSets: await thresholdRuleSets(tx),
+    },
   });
   const base = withEcommerce(engine, ecommerce);
 
@@ -479,8 +484,9 @@ export async function computeGstr3b(
       ),
     );
   }
-  // Advisory #389 (GSTN, Dec 2025, 2nd source): a negative closing balance in the Electronic
-  // Credit Reversal and Re-claimed Statement or the RCM Liability/ITC Statement blocks GSTR-3B.
+  // GSTN advisory and FAQ of 29.12.2025 (data/advisory/): the portal will "shortly" stop a GSTR-3B
+  // that leaves the Electronic Credit Reversal and Re-claimed Statement or the RCM Liability/ITC
+  // Statement negative. At that date it only warned.
   const periodKey = `${p.period.year}-${String(p.period.month).padStart(2, '0')}`;
   const ecrrs = await itcEngineRepository.ecrrsBalanceBefore(tx, p.gstin, periodKey);
   if (ecrrs) {

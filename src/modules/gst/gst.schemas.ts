@@ -67,6 +67,18 @@ export const filePeriodBody = z.object({
 });
 export type FilePeriodBody = z.infer<typeof filePeriodBody>;
 
+/**
+ * Reopening a filed return corrects BillBanao's record of it (a wrong ARN, a return marked filed by
+ * mistake). It does not revise anything on the portal: a return filed there is corrected through
+ * GSTR-1A or amendments in a later return. Owners only, with a fresh one-time code sent to their
+ * own phone (POST /v1/auth/otp/request) and a reason that is kept with the audit trail.
+ */
+export const reopenPeriodBody = z.object({
+  code: z.string().regex(/^\d+$/),
+  reason: z.string().trim().min(10).max(500),
+});
+export type ReopenPeriodBody = z.infer<typeof reopenPeriodBody>;
+
 export const itcRegisterQuery = pageQuery.extend({
   gstin: gstin.optional(),
   from: isoDate.optional(),

@@ -1,0 +1,179 @@
+{
+ "notification": "03/2022-CT(R)",
+ "issued": "2022-07-13",
+ "effectiveFrom": "2022-07-18",
+ "sourceFile": "data/CBIC/03_2022-ctr-eng.pdf",
+ "verificationStatus": "primary_verified",
+ "treatment": "encoded",
+ "reason": "Amends 11/2017-CT(R). Rate effect at heading level: +8 / -5 candidates from 11 rate clause(s); 16 text-only clause fragment(s) (descriptions, conditions, Explanations) change no rate.",
+ "clauses": [
+  "against items (vii) and (x), for the entry in column (4), the entry “6” shall be substituted",
+  "against items (vii) and (x), for the entry in column (4), the entry “6” shall be substituted",
+  "after item (vi) and the corresponding entries relating thereto in columns (4) and (5), the following shall be inserted, namely: -   “(via) Transport of passengers, with or without accompanied belongin",
+  "for item (vii) and the corresponding entries relating thereto in columns (4) and (5), the following shall be substituted, namely: -   “(vii) Passenger transport services other than (i), (ii), (iii), (",
+  "after item (vi) and the corresponding entries relating thereto in columns (4) and (5), the following shall be inserted, namely: -   “(via) Transport of goods by ropeways. 2.5 The credit of input tax c",
+  "for item (vii) and the corresponding entries relating thereto in columns (4) and (5), the following shall be substituted, namely: -   “(vii) Goods transport services other than (i), (ii), (iii), (iv),",
+  "after item (i) and the corresponding entries relating thereto in columns (4) and (5), the following shall be inserted, namely: -   “(ia) Renting of goods carriage where the cost of fuel is included in",
+  "against serial number 11, in column (3), for items (i) and (ii) and the corresponding entries relating thereto in columns (4) and (5), the following shall be substituted, namely:-   “Supporting servic",
+  "after serial number 31 and the entries relating thereto, the following serial number and entries shall be inserted, namely: - (1) (2)   “31A Heading 9993 Services provided by a clinical establishment ",
+  "after item (i) and the corresponding entries relating thereto in columns (4) and (5), the following shall be inserted, namely: -   “(ia) Services by way of treatment or disposal of biomedical waste or",
+  "(a) against serial number 9, for item (iii) ... substituted: (a) 2.5; (b) 2.5 ... or 6 (the 'or 6' follows the closing quote in the text)"
+ ],
+ "add": {
+  "taxRates": [
+   {
+    "id": "ctr11-2017-10-ia-r6@03-2022",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9966"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 12.0,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "11/2017 S.No. 10 item (ia): (inserted by 03/2022-CT(R))"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr11-2017-11---r9@03-2022",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9967"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 18.0,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "11/2017 S.No. 11 item (-): (substituted by 03/2022-CT(R))"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr11-2017-3-vii-r6@03-2022",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9954"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 12.0,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "11/2017 S.No. 3 item (vii): Composite supply of works contract involving predominantly earth work (more than 75% of the value), supplied to the Government, a local authority or a Governmental authority"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr11-2017-3-x-r6@03-2022",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9954"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 12.0,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "11/2017 S.No. 3 item (x): Composite supply of works contract where services are supplied to the Government etc., predominantly earth work (as substituted by 1/2018)"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr11-2017-31a---r2_5@03-2022",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9993"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 5.0,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "11/2017 S.No. 31A item (-): (inserted by 03/2022-CT(R))"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr11-2017-32-ia-r6@03-2022",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9994"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 12.0,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "11/2017 S.No. 32 item (ia): (inserted by 03/2022-CT(R))"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr11-2017-8-via-r2_5@03-2022",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9964"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 5.0,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "11/2017 S.No. 8 item (via): (inserted by 03/2022-CT(R))"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr11-2017-9-via-r2_5@03-2022",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9965"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 5.0,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "11/2017 S.No. 9 item (via): (inserted by 03/2022-CT(R))"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   }
+  ]
+ },
+ "end": {
+  "taxRates": [
+   "ctr11-2017-11-i-r2_5",
+   "ctr11-2017-11-i-r6@20-2017",
+   "ctr11-2017-11-ii-r9",
+   "ctr11-2017-3-vii-r2_5@31-2017",
+   "ctr11-2017-3-x-r2_5@01-2018"
+  ]
+ }
+}

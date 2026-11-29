@@ -1,0 +1,100 @@
+{
+ "notification": "01/2022-CT(R)",
+ "issued": "2022-03-31",
+ "effectiveFrom": "2022-04-01",
+ "sourceFile": "data/CBIC/01_2022_CTR_Eng.pdf",
+ "verificationStatus": "primary_verified",
+ "treatment": "encoded",
+ "reason": "Amends 1/2017-CT(R). 5 clause(s) applied (extracted from the text and checked).",
+ "clauses": [
+  "S. Nos. 225B,226, 227, 228 and the entries relating thereto shall be omitted;",
+  "after S. No. 176A and the entries relating thereto, the following S. Nos. and entries shall be inserted, namely: - “176B 6815 Fly ash bricks or fly ash aggregate with 90 per cent. or more fly ash content; Fly ash blocks 176C 6901 00 10 Bricks of fossil meals o",
+  "after S. No. 176A and the entries relating thereto, the following S. Nos. and entries shall be inserted, namely: - “176B 6815 Fly ash bricks or fly ash aggregate with 90 per cent. or more fly ash content; Fly ash blocks 176C 6901 00 10 Bricks of fossil meals o",
+  "after S. No. 176A and the entries relating thereto, the following S. Nos. and entries shall be inserted, namely: - “176B 6815 Fly ash bricks or fly ash aggregate with 90 per cent. or more fly ash content; Fly ash blocks 176C 6901 00 10 Bricks of fossil meals o",
+  "after S. No. 176A and the entries relating thereto, the following S. Nos. and entries shall be inserted, namely: - “176B 6815 Fly ash bricks or fly ash aggregate with 90 per cent. or more fly ash content; Fly ash blocks 176C 6901 00 10 Bricks of fossil meals o"
+ ],
+ "add": {
+  "taxRates": [
+   {
+    "id": "ctr1-2017-s2-176b",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "6815"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 12,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "Sch. II S.No. 176B: Fly ash bricks or fly ash aggregate with 90 per cent. or more fly ash content; Fly ash blocks"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr1-2017-s2-176c",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "69010010"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 12,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "Sch. II S.No. 176C: Bricks of fossil meals or similar siliceous earths"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr1-2017-s2-176d",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "69041000"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 12,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "Sch. II S.No. 176D: Building bricks"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr1-2017-s2-176e",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "69051000"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 12,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "Sch. II S.No. 176E: Earthen or roofing tiles"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   }
+  ]
+ },
+ "end": {
+  "taxRates": [
+   "ctr1-2017-s1-225b",
+   "ctr1-2017-s1-226",
+   "ctr1-2017-s1-227",
+   "ctr1-2017-s1-228"
+  ]
+ }
+}

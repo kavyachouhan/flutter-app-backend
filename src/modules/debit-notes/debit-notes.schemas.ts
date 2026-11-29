@@ -54,4 +54,14 @@ export const listDebitNotesQuery = pageQuery.extend({
 });
 export type ListDebitNotesQuery = z.infer<typeof listDebitNotesQuery>;
 
+/** The credit note the supplier issued against our debit note, as GSTR-2B will report it. */
+export const supplierNoteBody = z.object({
+  supplierNoteNumber: z.string().trim().min(1).max(16).nullable(),
+  supplierNoteDate: isoDate.nullable(),
+}).refine((v) => (v.supplierNoteNumber === null) === (v.supplierNoteDate === null), {
+  message: 'Give both the supplier credit note number and its date, or neither.',
+  path: ['supplierNoteDate'],
+});
+export type SupplierNoteBody = z.infer<typeof supplierNoteBody>;
+
 export const voidDebitNoteBody = z.object({ reason: nonEmpty.max(200) });

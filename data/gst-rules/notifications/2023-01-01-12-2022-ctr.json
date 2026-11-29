@@ -1,0 +1,119 @@
+{
+ "notification": "12/2022-CT(R)",
+ "issued": "2022-12-30",
+ "effectiveFrom": "2023-01-01",
+ "sourceFile": "data/CBIC/12_2022-ctr-eng.pdf",
+ "verificationStatus": "primary_verified",
+ "treatment": "encoded",
+ "reason": "Amends 1/2017-CT(R). 5 clause(s) applied (extracted from the text and checked). S.No. 103A (inserted by the corrigendum of 12.07.2017) substituted.",
+ "clauses": [
+  "against S. No. 102A, in column (3), for the entry, the following entry shall be substituted, namely: - “Ethyl alcohol supplied to Oil Marketing Companies or Petroleum refineries for blending with motor spirit (petrol)”;",
+  "against S. No. 48, in column (3), for the entry, the following entry shall be substituted, namely: - “Fruit pulp or fruit juice based drinks [other than Carbonated Beverages of Fruit Drink or Carbonated Beverages with Fruit Juice]”;",
+  "against S. No. 180, in column (3), for the entry, the following entry shall be substituted, namely: - “Mathematical boxes, geometry boxes and colour boxes”;",
+  "against S. No. 25, in column (3), for the entry, the following entry shall be substituted, namely: - “Ethyl alcohol and other spirits, denatured, of any strength [other than ethyl alcohol supplied to Oil Marketing Companies or Petroleum refineries for blending"
+ ],
+ "add": {
+  "taxRates": [
+   {
+    "id": "ctr1-2017-s1-102a@12-2022",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "2207"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 5,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "Sch. I S.No. 102A: Ethyl alcohol supplied to Oil Marketing Companies for blending with motor spirit (petrol) [column (3) amended: against S. No. 102A, in column (3), for the entry, the following entry shall be substituted, namely: - “Ethyl alcohol supplied to Oil Marketing Companies or Petroleum refineries for blending with motor spirit (petrol)”;]"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr1-2017-s2-48@12-2022",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "22029020"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 12,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "Sch. II S.No. 48: Fruit pulp or fruit juice based drinks [column (3) amended: against S. No. 48, in column (3), for the entry, the following entry shall be substituted, namely: - “Fruit pulp or fruit juice based drinks [other than Carbonated Beverages of Fruit Drink or Carbonated Beverages with Fruit Juice]”;]"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr1-2017-s2-180@12-2022",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "7310",
+      "7326"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 12,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "Sch. II S.No. 180: Mathematical boxes, geometry boxes and colour boxes, pencil sharpeners [column (3) amended: against S. No. 180, in column (3), for the entry, the following entry shall be substituted, namely: - “Mathematical boxes, geometry boxes and colour boxes”;]"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr1-2017-s3-25@12-2022",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "2207"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 18,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "Sch. III S.No. 25: Ethyl alcohol and other spirits, denatured, of any strength[other than ethyl alcohol supplied to Oil Marketing Companies for blending with motor spirit (petrol)] [column (3) amended: against S. No. 25, in column (3), for the entry, the following entry shall be substituted, namely: - “Ethyl alcohol and other spirits, denatured, of any strength [other than ethyl alcohol supplied to Oil Marketing Com"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr1-2017-s1-103a@12-2022",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "2302"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 5,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "Sch. I S.No. 103A: Bran, sharps and other residues, whether or not in the form of pellets, derived from the sifting, milling or other working of cereals or of leguminous plants [other than aquatic feed including shrimp feed and prawn feed, poultry feed and cattle feed, including grass, hay and straw, supplement and additives, husk of pulses including chilka, concentrates including chuni or churi, khanda, wheat bran, de-oiled cake]"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   }
+  ]
+ },
+ "end": {
+  "taxRates": [
+   "ctr1-2017-s1-102a",
+   "ctr1-2017-s2-48",
+   "ctr1-2017-s2-180",
+   "ctr1-2017-s3-25@18-2018",
+   "ctr1-2017-s1-103a"
+  ]
+ }
+}

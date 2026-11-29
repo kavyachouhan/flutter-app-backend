@@ -10,7 +10,8 @@ import {
   type RuleBaseFile,
 } from './rule-set-compose.js';
 import { RULE_46_UNREGISTERED_TAXABLE_PAISE } from './invoice-rules.js';
-import { ratesFor, selectRuleSet, type GstRuleSet } from './rule-set.js';
+import { isCessAllowed, isInForce, ratesFor, selectRuleSet, thresholdValue, type GstRuleSet } from './rule-set.js';
+import { b2clThresholdPaise } from './classify.js';
 
 const base: RuleBaseFile = { stateCodes: [], uqc: [], gstr1aAmendableFields: {} };
 const n = (over: Partial<NotificationFile> & Pick<NotificationFile, 'notification' | 'effectiveFrom'>): NotificationFile => ({
@@ -98,13 +99,8 @@ describe('composing rule files', () => {
 describe('the rule files in this repository', () => {
   const files = loadRuleFiles();
 
-  it('account for every notification in data/CBIC, and stay unpublishable until the verified foundation exists', () => {
-    // Slabs, thresholds and the cess rule were removed until their primary text is verified.
-    // When they return, this becomes `toEqual([])`.
-    expect(checkRuleFiles(files)).toEqual([
-      '2017-07-01: No cess rule in force on 2017-07-01',
-      '2026-11-01: No cess rule in force on 2026-11-01',
-    ]);
+  it('account for every notification in data/CBIC and compose without problems on every version date', () => {
+    expect(checkRuleFiles(files)).toEqual([]);
   });
 
   it('record the same Rule 46 limit the invoice check uses', () => {
@@ -112,28 +108,138 @@ describe('the rule files in this repository', () => {
     expect(rule46?.add?.thresholds?.[0]?.['value']).toBe(RULE_46_UNREGISTERED_TAXABLE_PAISE);
   });
 
-  it('evaluate the verified 2026 notifications from the date they take effect', () => {
-    // Test-only stand-in for the foundation; it carries no rates.
-    const notifications = [n({ notification: 'test foundation', effectiveFrom: '2017-07-01' }), ...files.notifications];
-    const versions = versionDates(notifications).map(
+  describe('evaluated on the date of the transaction', () => {
+    const versions = versionDates(files.notifications).map(
       (date): GstRuleSet => ({
         version: `${date}.1`,
         effectiveFrom: date,
         revision: 1,
         supersedes: null,
         status: 'published',
-        content: composeRuleSet(files.base, notifications, date),
+        content: composeRuleSet(files.base, files.notifications, date),
       }),
     );
     const on = (date: string): GstRuleSet => selectRuleSet(date, versions);
+    const rates = (kind: 'hsn' | 'sac', code: string, date: string): number[] =>
+      [...new Set(ratesFor(on(date), kind, code, date).filter((r) => r.taxability === 'taxable').map((r) => r.ratePercent as number))].sort((a, b) => a - b);
+    const ids = (kind: 'hsn' | 'sac', code: string, date: string): string[] =>
+      ratesFor(on(date), kind, code, date).map((r) => r.id);
 
-    // 02/2026: retreaded tractor tyres move to 5%, everything else in 4012 stays 18%.
-    expect(ratesFor(on('2026-10-31'), 'hsn', '40121010', '2026-10-31')).toEqual([]);
-    expect(ratesFor(on('2026-11-01'), 'hsn', '40121010', '2026-11-01').map((r) => r.ratePercent).sort()).toEqual([18, 5]);
-    // 03/2026: psyllium seeds are exempt.
-    expect(ratesFor(on('2026-11-01'), 'hsn', '12119013', '2026-11-01')[0]).toMatchObject({ taxability: 'exempt' });
-    // 04/2026: four reverse-charge goods.
-    expect(on('2026-11-01').content.rcmCategories.map((c) => c.codePrefixes[0]).sort()).toEqual(['1518', '3915', '4004', '8549']);
+    it('02/2026: retreaded tractor tyres get 5% from 01.11.2026, not the day before', () => {
+      expect(rates('hsn', '40121010', '2026-10-31')).not.toContain(5);
+      expect(rates('hsn', '40121010', '2026-11-01')).toContain(5);
+      expect(rates('hsn', '40121010', '2026-11-01')).toContain(18);
+    });
+
+    it('19/2025: cigarettes move from 28% (Sch VII) to 40% (Sch III) on 01.02.2026; the 28% goods slab ends', () => {
+      expect(rates('hsn', '24021010', '2026-01-31')).toContain(28);
+      expect(rates('hsn', '24021010', '2026-01-31')).not.toContain(40);
+      expect(rates('hsn', '24021010', '2026-02-01')).toContain(40);
+      expect(rates('hsn', '24021010', '2026-02-01')).not.toContain(28);
+      const slab = (date: string, id: string) =>
+        on(date).content.allowedRates.some((r) => (r as unknown as { id: string }).id === id && isInForce(r, date));
+      expect(slab('2026-01-31', 'ctr9-2025-slab-28')).toBe(true);
+      expect(slab('2026-02-01', 'ctr9-2025-slab-28')).toBe(false);
+    });
+
+    it('9/2025 supersedes 1/2017 on 22.09.2025: the old 12% goods slab ends and old entries stop', () => {
+      const slab12 = (date: string) =>
+        on(date).content.allowedRates.some((r) => r.ratePercent === 12 && isInForce(r, date));
+      expect(slab12('2025-09-21')).toBe(true);
+      expect(slab12('2025-09-22')).toBe(false);
+      expect(ids('hsn', '84799090', '2025-09-21').some((i) => i.startsWith('ctr1-2017-'))).toBe(true);
+      expect(ids('hsn', '84799090', '2025-09-22').some((i) => i.startsWith('ctr1-2017-'))).toBe(false);
+      expect(ids('hsn', '84799090', '2025-09-22').some((i) => i.startsWith('ctr9-2025-'))).toBe(true);
+    });
+
+    it('a goods code no row describes still has the residual rate of its period', () => {
+      expect(rates('hsn', '84799090', '2019-06-01')).toContain(18); // 1/2017 Sch III S.No. 453
+      expect(rates('hsn', '84799090', '2026-11-01')).toContain(18); // 9/2025 Sch II S.No. 639
+    });
+
+    it('03/2026: S.No. 87A exempts psyllium seeds from 01.11.2026', () => {
+      expect(ids('hsn', '12119013', '2026-10-31')).not.toContain('ctr10-2025-87a');
+      expect(ids('hsn', '12119013', '2026-11-01')).toContain('ctr10-2025-87a');
+    });
+
+    it('services are evaluated at heading level (11/2017): 9963 restaurant and hotel rates of 2017', () => {
+      expect(rates('sac', '996331', '2017-07-01')).toEqual(expect.arrayContaining([12, 18, 28]));
+    });
+
+    it('a document dated before a later notification keeps the earlier rules', () => {
+      // The 2026 additions are not candidates for a 2024 bill.
+      expect(ids('hsn', '40121010', '2024-06-01').some((i) => i.startsWith('ctr9-2025-'))).toBe(false);
+    });
+
+    it('B2CL threshold: the rule data and the code figures agree on both sides of 01.08.2024', () => {
+      for (const date of ['2017-07-01', '2024-07-31', '2024-08-01', '2026-11-01']) {
+        expect(b2clThresholdPaise(date, versions)).toBe(b2clThresholdPaise(date));
+      }
+      expect(b2clThresholdPaise('2024-07-31', versions)).toBe(25_000_000);
+      expect(b2clThresholdPaise('2024-08-01', versions)).toBe(10_000_000);
+    });
+
+    it('e-invoice threshold steps down from 13/2020 to 10/2023, to the day', () => {
+      const crore = 1_000_000_000;
+      const at = (date: string) => thresholdValue(on(date), 'einvoice_aato', date) / crore;
+      expect(() => thresholdValue(on('2020-09-30'), 'einvoice_aato', '2020-09-30')).toThrow();
+      const steps: [string, number][] = [
+        ['2020-10-01', 500], ['2020-12-31', 500], ['2021-01-01', 100], ['2021-04-01', 50], ['2022-03-31', 50],
+        ['2022-04-01', 20], ['2022-10-01', 10], ['2023-07-31', 10], ['2023-08-01', 5],
+      ];
+      for (const [date, value] of steps) expect(at(date), date).toBe(value);
+    });
+
+    it('78/2020: six HSN digits above ₹5 crore from 01.04.2021', () => {
+      expect(() => thresholdValue(on('2021-03-31'), 'hsn_6digit_aato', '2021-03-31')).toThrow();
+      expect(thresholdValue(on('2021-04-01'), 'hsn_6digit_aato', '2021-04-01')).toBe(5_000_000_000);
+    });
+
+    it('2017 corrigenda: inserted entries and corrected codes apply from 01.07.2017', () => {
+      expect(ids('hsn', '23023000', '2017-07-01')).toContain('ctr1-2017-s1-103a');
+      expect(ids('hsn', '08059000', '2017-07-01')).toContain('ctr1-2017-s2-16a');
+      expect(ids('hsn', '22029910', '2017-07-01')).toContain('ctr1-2017-s2-47');
+      expect(ids('hsn', '22029010', '2017-07-01')).not.toContain('ctr1-2017-s2-47');
+      expect(ids('hsn', '10011900', '2017-07-01')).toContain('ctr2-2017-59');
+      // 30.06.2017 item (ii): the 18% row is fertiliser clearly *not* used as fertiliser.
+      const urea = ratesFor(on('2017-07-01'), 'hsn', '31021000', '2017-07-01').find((r) => r.id === 'ctr1-2017-s3-42');
+      expect(urea?.condition?.description).toContain('nitrogenous, which are clearly not');
+    });
+
+    it('103A is substituted by 12/2022 and ends with the schedule', () => {
+      expect(ids('hsn', '23023000', '2022-12-31')).toContain('ctr1-2017-s1-103a');
+      expect(ids('hsn', '23023000', '2023-01-01')).toContain('ctr1-2017-s1-103a@12-2022');
+      expect(ids('hsn', '23023000', '2023-01-01')).not.toContain('ctr1-2017-s1-103a');
+      expect(ids('hsn', '23023000', '2025-09-22').some((i) => i.startsWith('ctr1-2017-'))).toBe(false);
+    });
+
+    it('12/2017 S.Nos. 19A and 19B lapse after 30.09.2022 (the last sunset, 07/2021)', () => {
+      expect(ids('sac', '996531', '2022-09-30')).toContain('ctr12-2017-19a@02-2018');
+      expect(ids('sac', '996531', '2022-10-01')).not.toContain('ctr12-2017-19a@02-2018');
+      expect(ids('sac', '996531', '2022-10-01')).not.toContain('ctr12-2017-19b@02-2018');
+    });
+
+    it('04/2024: hostel accommodation exemption from 15.07.2024; 9963 leaves S.No. 12', () => {
+      expect(ids('sac', '996322', '2024-07-14')).toContain('ctr12-2017-12');
+      expect(ids('sac', '996322', '2024-07-15')).toContain('ctr12-2017-12a@04-2024');
+      expect(ids('sac', '996322', '2024-07-15')).not.toContain('ctr12-2017-12@04-2024');
+    });
+
+    it('compensation cess may be charged up to 31.01.2026 and not after', () => {
+      expect(isCessAllowed(on('2026-01-31'), '2026-01-31')).toBeNull();
+      expect(isCessAllowed(on('2026-02-01'), '2026-02-01')).toBe(false);
+      expect(isCessAllowed(on('2026-11-29'), '2026-11-29')).toBe(false);
+    });
+
+    it('4/2017 and 04/2026: reverse-charge goods by date', () => {
+      const codes = (date: string) =>
+        on(date).content.rcmCategories.filter((c) => isInForce(c, date)).flatMap((c) => c.codePrefixes);
+      expect(codes('2017-07-01')).toEqual(expect.arrayContaining(['0801', '2401']));
+      expect(codes('2017-07-01')).not.toContain('5201');
+      expect(codes('2017-11-15')).toContain('5201');
+      expect(codes('2026-10-31')).not.toContain('1518');
+      expect(codes('2026-11-01')).toContain('1518');
+    });
   });
 });
 

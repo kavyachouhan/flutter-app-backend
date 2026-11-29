@@ -1,0 +1,9 @@
+{
+ "notification": "22/2019-CT(R)",
+ "issued": "2019-09-30",
+ "effectiveFrom": "2019-10-01",
+ "sourceFile": "data/CBIC/22-2019-CTR-eng.pdf",
+ "verificationStatus": "primary_verified",
+ "treatment": "deferred",
+ "reason": "Reverse charge on services (13/2017-CT(R) chain). Its Table describes each category in words with the supplier and recipient (e.g. 'services supplied by a goods transport agency'), without SAC codes. A reverse-charge category in the rule set needs code prefixes, and choosing them would be inventing law, so this chain is not encoded; a description-based category type is needed first. First clause: \"in the Table, - (i) for serial number 9 and the entries relating thereto, the following shall be substituted, namely: - (1) (2) (3) (4) “9 Supply of services by a music composer, photographer, artist or the like by way of transfer or permitting the use or enjoyment of a copyright covered under clause (a) of sub-section (1) of section 13 of the Copyright Act, 1957 relating to original dramatic, musical or artistic wor\""
+}

@@ -1,0 +1,1498 @@
+{
+ "notification": "12/2017-CT(R)",
+ "issued": "2017-06-28",
+ "effectiveFrom": "2017-07-01",
+ "sourceFile": "data/CBIC/12-2017-CTR-eng.pdf",
+ "verificationStatus": "primary_verified",
+ "treatment": "encoded",
+ "reason": "Service exemptions at heading level: each serial of the Table (81, continuity checked) is an 'exempt' manual_selection candidate under its column (2) heading, group, section or Chapter 99; its description and conditions are text, not evaluated.",
+ "add": {
+  "taxRates": [
+   {
+    "id": "ctr12-2017-1",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "99"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "12/2017 S.No. 1: Services by an entity registered under section 12AA of the Income-tax Act, 1961 (43 of 1961) by way of charitable activities."
+    },
+    "exemptionBasis": "S.No. 1 of the Table to 12/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr12-2017-10",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9954"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "12/2017 S.No. 10: Services provided by way of pure labour contracts of construction, erection, commissioning, installation, completion, fitting out, repair, maintenance, renovation, or alteration of a civil structure or any other original works pertaining to the beneficiary-led individual house construction or enhanc"
+    },
+    "exemptionBasis": "S.No. 10 of the Table to 12/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr12-2017-11",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9954"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "12/2017 S.No. 11: Services by way of pure labour contracts of construction, erection, commissioning, or installation of original works pertaining to a single residential unit otherwise than as a part of a residential complex."
+    },
+    "exemptionBasis": "S.No. 11 of the Table to 12/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr12-2017-12",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9963",
+      "9972"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "12/2017 S.No. 12: Services by way of renting of residential dwelling for use as residence."
+    },
+    "exemptionBasis": "S.No. 12 of the Table to 12/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr12-2017-13",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9963",
+      "9972",
+      "9995"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "12/2017 S.No. 13: or any other Heading of Section 9 Services by a person by way of- (a) conduct of any religious ceremony; (b) renting of precincts of a religious place meant for general public, owned or managed by an entity registered as a charitable or religious trust under section 12AA of the Income-tax Act, 1961"
+    },
+    "exemptionBasis": "S.No. 13 of the Table to 12/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr12-2017-14",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9963"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "12/2017 S.No. 14: Services by a hotel, inn, guest house, club or campsite, by whatever name called, for residential or lodging purposes, having declared tariff of a unit of accommodation below one thousand rupees per day or equivalent."
+    },
+    "exemptionBasis": "S.No. 14 of the Table to 12/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr12-2017-15",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9964"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "12/2017 S.No. 15: Transport of passengers, with or without accompanied belongings, by – (a) air, embarking from or terminating in an airport located in the state of Arunachal Pradesh, Assam, Manipur, Meghalaya, Mizoram, Nagaland, Sikkim, or Tripura or at Bagdogra located in West Bengal; (b) non-airconditioned contrac"
+    },
+    "exemptionBasis": "S.No. 15 of the Table to 12/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr12-2017-16",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9964"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "12/2017 S.No. 16: Services provided to the Central Government, by way of transport of passengers with or without accompanied belongings, by air, embarking from or terminating at a regional connectivity scheme airport, against consideration in the form of viability gap funding: Provided that nothing contained in"
+    },
+    "exemptionBasis": "S.No. 16 of the Table to 12/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr12-2017-17",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9964"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "12/2017 S.No. 17: first class; or"
+    },
+    "exemptionBasis": "S.No. 17 of the Table to 12/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr12-2017-18",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9965"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "12/2017 S.No. 18: a goods transportation agency;"
+    },
+    "exemptionBasis": "S.No. 18 of the Table to 12/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr12-2017-19",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9965"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "12/2017 S.No. 19: Services by way of transportation of goods by an aircraft from a place outside India upto the customs station of clearance in India."
+    },
+    "exemptionBasis": "S.No. 19 of the Table to 12/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr12-2017-2",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "99"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "12/2017 S.No. 2: Services by way of transfer of a going concern, as a whole or an independent part thereof."
+    },
+    "exemptionBasis": "S.No. 2 of the Table to 12/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr12-2017-20",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9965"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "12/2017 S.No. 20: Services by way of transportation by rail or a vessel from one place in India to another of the following goods – (a) relief materials meant for victims of natural or man-made disasters, calamities, accidents or mishap; (b) defence or military equipments; (c) newspaper or magazines registered with t"
+    },
+    "exemptionBasis": "S.No. 20 of the Table to 12/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr12-2017-21",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9965",
+      "9967"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "12/2017 S.No. 21: Services provided by a goods transport agency, by way of transport in a goods carriage of - (a) agricultural produce; (b) goods, where consideration charged for the transportation of goods on a consignment transported in a single carriage does not exceed one thousand five hundred rupees; (c) goods,"
+    },
+    "exemptionBasis": "S.No. 21 of the Table to 12/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr12-2017-22",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9966",
+      "9973"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "12/2017 S.No. 22: Services by way of giving on hire – (a) to a state transport undertaking, a motor vehicle meant to carry more than twelve passengers; or (b) to a goods transport agency, a means of transportation of goods."
+    },
+    "exemptionBasis": "S.No. 22 of the Table to 12/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr12-2017-23",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9967"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "12/2017 S.No. 23: Service by way of access to a road or a bridge on payment of toll charges."
+    },
+    "exemptionBasis": "S.No. 23 of the Table to 12/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr12-2017-24",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9967",
+      "9985"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "12/2017 S.No. 24: Services by way of loading, unloading, packing, storage or warehousing of rice."
+    },
+    "exemptionBasis": "S.No. 24 of the Table to 12/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr12-2017-25",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9969"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "12/2017 S.No. 25: Transmission or distribution of electricity by an electricity transmission or distribution utility."
+    },
+    "exemptionBasis": "S.No. 25 of the Table to 12/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr12-2017-26",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9971"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "12/2017 S.No. 26: Services by the Reserve Bank of India."
+    },
+    "exemptionBasis": "S.No. 26 of the Table to 12/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr12-2017-27",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9971"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "12/2017 S.No. 27: Services by way of— (a) extending deposits, loans or advances in so far as the consideration is represented by way of interest or discount"
+    },
+    "exemptionBasis": "S.No. 27 of the Table to 12/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr12-2017-28",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9971",
+      "9991"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "12/2017 S.No. 28: Services of life insurance business provided by way of annuity under the National Pension System regulated by the Pension Fund Regulatory and Development Authority of India under the Pension Fund Regulatory and Development Authority Act, 2013 (23 of 2013)."
+    },
+    "exemptionBasis": "S.No. 28 of the Table to 12/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr12-2017-29",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9971",
+      "9991"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "12/2017 S.No. 29: Services of life insurance business provided or agreed to be provided by the Army, Naval and Air Force Group Insurance Funds to members of the Army, Navy and Air Force, respectively, under the Group Insurance Schemes of the Central Government."
+    },
+    "exemptionBasis": "S.No. 29 of the Table to 12/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr12-2017-3",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "99"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "12/2017 S.No. 3: Pure services (excluding works contract service or other composite supplies involving supply of any goods) provided to the Central Government, State Government or Union territory or local authority or a Governmental authority by way of any activity in relation to any function entrusted to a Panchaya"
+    },
+    "exemptionBasis": "S.No. 3 of the Table to 12/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr12-2017-30",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9971",
+      "9991"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "12/2017 S.No. 30: Services by the Employees’ State Insurance Corporation to persons governed under the Employees’ State Insurance Act, 1948 (34 of 1948)."
+    },
+    "exemptionBasis": "S.No. 30 of the Table to 12/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr12-2017-31",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9971"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "12/2017 S.No. 31: Services provided by the Employees Provident Fund Organisation to the persons governed under the Employees Provident Funds and the Miscellaneous Provisions Act, 1952 (19 of 1952)."
+    },
+    "exemptionBasis": "S.No. 31 of the Table to 12/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr12-2017-32",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9971"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "12/2017 S.No. 32: Services provided by the Insurance Regulatory and Development Authority of India to insurers under the Insurance Regulatory and Development Authority of India Act, 1999 (41 of 1999)."
+    },
+    "exemptionBasis": "S.No. 32 of the Table to 12/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr12-2017-33",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9971"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "12/2017 S.No. 33: Services provided by the Securities and Exchange Board of India set up under the Securities and Exchange Board of India Act, 1992 (15 of 1992) by way of protecting the interests of investors in securities and to promote the development of, and to regulate, the securities market."
+    },
+    "exemptionBasis": "S.No. 33 of the Table to 12/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr12-2017-34",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9971"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "12/2017 S.No. 34: Services by an acquiring bank, to any"
+    },
+    "exemptionBasis": "S.No. 34 of the Table to 12/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr12-2017-35",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9971",
+      "9991"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "12/2017 S.No. 35: Jan Arogya Bima Policy; (j) National Agricultural Insurance Scheme (Rashtriya Krishi Bima Yojana); (k) Pilot Scheme on Seed Crop Insurance; (l) Central Sector Scheme on Cattle Insurance; (m) Universal Health Insurance Scheme; (n) Rashtriya Swasthya Bima Yojana; (o) Coconut Palm Insurance Scheme;"
+    },
+    "exemptionBasis": "S.No. 35 of the Table to 12/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr12-2017-36",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9971",
+      "9991"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "12/2017 S.No. 36: Services of life insurance business provided under following schemes- (a) Janashree Bima Yojana; (b) Aam Aadmi Bima Yojana; (c) Life micro-insurance product as approved by the Insurance Regulatory and Development Authority, having maximum amount of cover of fifty thousand rupees; (d) Varishtha Pensi"
+    },
+    "exemptionBasis": "S.No. 36 of the Table to 12/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr12-2017-37",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9971",
+      "9991"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "12/2017 S.No. 37: Services by way of collection of contribution under the Atal Pension Yojana."
+    },
+    "exemptionBasis": "S.No. 37 of the Table to 12/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr12-2017-38",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9971",
+      "9991"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "12/2017 S.No. 38: Services by way of collection of contribution under any pension scheme of the State Governments."
+    },
+    "exemptionBasis": "S.No. 38 of the Table to 12/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr12-2017-39",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9971",
+      "9985"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "12/2017 S.No. 39: Services by the following persons in respective capacities – (a) business facilitator or a business correspondent to a banking company with respect to accounts in its rural area branch; (b) any person as an intermediary to a business facilitator or a business correspondent with respect to services m"
+    },
+    "exemptionBasis": "S.No. 39 of the Table to 12/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr12-2017-4",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "99"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "12/2017 S.No. 4: Services by Central Government, State Government, Union territory, local authority or governmental authority by way of any activity in relation to any function entrusted to a municipality under article 243 W of the Constitution."
+    },
+    "exemptionBasis": "S.No. 4 of the Table to 12/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr12-2017-40",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9971",
+      "9991"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "12/2017 S.No. 40: Services provided to the Central Government, State Government, Union territory under any insurance scheme for which total premium is paid by the Central Government, State Government, Union territory."
+    },
+    "exemptionBasis": "S.No. 40 of the Table to 12/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr12-2017-41",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9972"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "12/2017 S.No. 41: One time upfront amount (called as premium, salami, cost, price, development charges or by any other name) leviable in respect of the service, by way of granting long term (thirty years, or more) lease of industrial plots, provided by the State Government Industrial Development Corporations or Under"
+    },
+    "exemptionBasis": "S.No. 41 of the Table to 12/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr12-2017-42",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9973",
+      "9991"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "12/2017 S.No. 42: Services provided by the Central Government, State Government, Union territory or local authority by way of allowing a business entity to operate as a telecom service provider or use radio frequency spectrum during the period prior to the 1st April, 2016, on payment of licence fee or spectrum user c"
+    },
+    "exemptionBasis": "S.No. 42 of the Table to 12/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr12-2017-43",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9973"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "12/2017 S.No. 43: Services of leasing of assets (rolling stock assets including wagons, coaches, locos) by the Indian Railways Finance Corporation to Indian Railways."
+    },
+    "exemptionBasis": "S.No. 43 of the Table to 12/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr12-2017-44",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9981"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "12/2017 S.No. 44: Services provided by an incubatee up to a total turnover of fifty lakh rupees in a financial year subject to the following conditions, namely:- (a) the total turnover had not exceeded fifty lakh rupees during the preceding financial year; and (b) a period of three years has not elapsed from the date"
+    },
+    "exemptionBasis": "S.No. 44 of the Table to 12/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr12-2017-45",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9982",
+      "9991"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "12/2017 S.No. 45: any person other than a business entity; or"
+    },
+    "exemptionBasis": "S.No. 45 of the Table to 12/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr12-2017-46",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9983"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "12/2017 S.No. 46: Services by a veterinary clinic in relation to health care of animals or birds."
+    },
+    "exemptionBasis": "S.No. 46 of the Table to 12/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr12-2017-47",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9983",
+      "9991"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "12/2017 S.No. 47: Services provided by the Central Government, State Government, Union territory or local authority by way of- (a) registration required under any law for the time being in force; (b) testing, calibration, safety check or certification relating to protection or safety of workers, consumers or public a"
+    },
+    "exemptionBasis": "S.No. 47 of the Table to 12/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr12-2017-48",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9983"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "12/2017 S.No. 48: or any other Heading of Chapter 99 Taxable services, provided or to be provided, by a Technology Business Incubator or a Science and Technology Entrepreneurship Park recognised by the National Science and Technology"
+    },
+    "exemptionBasis": "S.No. 48 of the Table to 12/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr12-2017-49",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9984"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "12/2017 S.No. 49: Services by way of collecting or providing news by an independent journalist, Press Trust of India or United News of India."
+    },
+    "exemptionBasis": "S.No. 49 of the Table to 12/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr12-2017-5",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "99"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "12/2017 S.No. 5: Services by a governmental authority by way of any activity in relation to any function entrusted to a Panchayat under article 243G of the Constitution."
+    },
+    "exemptionBasis": "S.No. 5 of the Table to 12/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr12-2017-50",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9984"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "12/2017 S.No. 50: Services of public libraries by way of lending of books, publications or any other knowledge-enhancing content or material."
+    },
+    "exemptionBasis": "S.No. 50 of the Table to 12/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr12-2017-51",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9984"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "12/2017 S.No. 51: Services provided by the Goods and Services Tax Network to the Central Government or State Governments or Union territories for implementation of Goods and Services Tax."
+    },
+    "exemptionBasis": "S.No. 51 of the Table to 12/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr12-2017-52",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9985"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "12/2017 S.No. 52: Services by an organiser to any person in respect of a business exhibition held outside India."
+    },
+    "exemptionBasis": "S.No. 52 of the Table to 12/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr12-2017-53",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9985"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "12/2017 S.No. 53: Services by way of sponsorship of sporting events organised - (a) by a national sports federation, or its affiliated federations, where the participating teams or individuals represent any district, State, zone or Country; (b) by Association of Indian Universities, Inter-University Sports Board, Sch"
+    },
+    "exemptionBasis": "S.No. 53 of the Table to 12/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr12-2017-54",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9986"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "12/2017 S.No. 54: Services relating to cultivation of plants"
+    },
+    "exemptionBasis": "S.No. 54 of the Table to 12/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr12-2017-55",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9986"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "12/2017 S.No. 55: Carrying out an intermediate production process as job work in relation to cultivation of plants and rearing of all life forms of animals, except the rearing of horses, for food, fibre, fuel, raw material or other similar products or agricultural produce."
+    },
+    "exemptionBasis": "S.No. 55 of the Table to 12/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr12-2017-56",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9988"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "12/2017 S.No. 56: Services by way of slaughtering of animals."
+    },
+    "exemptionBasis": "S.No. 56 of the Table to 12/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr12-2017-57",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9988"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "12/2017 S.No. 57: or any other Services by way of pre-conditioning, pre- cooling, ripening, waxing, retail packing, labelling of fruits and vegetables which do not change or alter the essential"
+    },
+    "exemptionBasis": "S.No. 57 of the Table to 12/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr12-2017-58",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9988",
+      "9992"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "12/2017 S.No. 58: Services provided by the National Centre for Cold Chain Development under the Ministry of Agriculture, Cooperation and Farmer’s Welfare by way of cold chain knowledge dissemination."
+    },
+    "exemptionBasis": "S.No. 58 of the Table to 12/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr12-2017-59",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9999"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "12/2017 S.No. 59: Services by a foreign diplomatic mission located in India."
+    },
+    "exemptionBasis": "S.No. 59 of the Table to 12/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr12-2017-6",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "99"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "12/2017 S.No. 6: Services by the Central Government, State Government, Union territory or local authority excluding the following services— (a) services by the Department of Posts by way of speed post, express parcel post, life insurance, and agency services provided to a person other than the Central Government, St"
+    },
+    "exemptionBasis": "S.No. 6 of the Table to 12/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr12-2017-60",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9991"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "12/2017 S.No. 60: Services by a specified organisation in respect of a religious pilgrimage facilitated by the Ministry of External Affairs, the Government of India, under bilateral arrangement."
+    },
+    "exemptionBasis": "S.No. 60 of the Table to 12/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr12-2017-61",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9991"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "12/2017 S.No. 61: Services provided by the Central Government, State Government, Union territory or local authority by way of issuance of passport, visa, driving licence, birth certificate or death certificate."
+    },
+    "exemptionBasis": "S.No. 61 of the Table to 12/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr12-2017-62",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9991",
+      "9997"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "12/2017 S.No. 62: Services provided by the Central Government, State Government, Union territory or local authority by way of tolerating non-performance of a contract for which consideration in the form of fines or liquidated damages is payable to the Central Government, State Government, Union territory or local aut"
+    },
+    "exemptionBasis": "S.No. 62 of the Table to 12/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr12-2017-63",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9991"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "12/2017 S.No. 63: Services provided by the Central Government, State Government, Union territory or local authority by way of assignment of right to use natural resources to an individual farmer for cultivation of plants and rearing of all life forms of animals, except the rearing of horses, for food, fibre, fuel, ra"
+    },
+    "exemptionBasis": "S.No. 63 of the Table to 12/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr12-2017-64",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9991",
+      "9973"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "12/2017 S.No. 64: Services provided by the Central Government, State Government, Union territory or local authority by way of assignment of right to use any natural"
+    },
+    "exemptionBasis": "S.No. 64 of the Table to 12/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr12-2017-65",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9991"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "12/2017 S.No. 65: Services provided by the Central Government, State Government, Union territory by way of deputing officers after office hours or on holidays for inspection or container stuffing or such other duties in relation to import export cargo on payment of Merchant Overtime charges."
+    },
+    "exemptionBasis": "S.No. 65 of the Table to 12/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr12-2017-66",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9992"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "12/2017 S.No. 66: transportation of students, faculty and staff;"
+    },
+    "exemptionBasis": "S.No. 66 of the Table to 12/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr12-2017-67",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9992"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "12/2017 S.No. 67: Services provided by the Indian Institutes of Management, as per the guidelines of the Central Government, to their students, by way of the following educational"
+    },
+    "exemptionBasis": "S.No. 67 of the Table to 12/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr12-2017-68",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9992",
+      "9996"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "12/2017 S.No. 68: Services provided to a recognised sports body by- (a) an individual as a player, referee, umpire, coach or team manager for participation in a sporting event organised by a recognized sports body; (b) another recognised sports body."
+    },
+    "exemptionBasis": "S.No. 68 of the Table to 12/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr12-2017-69",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9992",
+      "9983",
+      "9991"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "12/2017 S.No. 69: the National Skill Development Programme implemented by the National Skill Development Corporation; or"
+    },
+    "exemptionBasis": "S.No. 69 of the Table to 12/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr12-2017-7",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "99"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "12/2017 S.No. 7: by the Department of Posts by way"
+    },
+    "exemptionBasis": "S.No. 7 of the Table to 12/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr12-2017-70",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9983",
+      "9985",
+      "9992"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "12/2017 S.No. 70: Services of assessing bodies empanelled centrally by the Directorate General of Training, Ministry of Skill Development and Entrepreneurship by way of assessments under the Skill Development Initiative Scheme."
+    },
+    "exemptionBasis": "S.No. 70 of the Table to 12/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr12-2017-71",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9992"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "12/2017 S.No. 71: Services provided by training providers (Project implementation agencies) under Deen Dayal Upadhyaya Grameen Kaushalya Yojana implemented by the Ministry of Rural Development, Government of India by way of offering skill or vocational training courses certified by the National Council for Vocational"
+    },
+    "exemptionBasis": "S.No. 71 of the Table to 12/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr12-2017-72",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9992"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "12/2017 S.No. 72: Services provided to the Central Government, State Government, Union territory administration under any training programme for which total expenditure is borne by the Central Government, State Government, Union territory administration."
+    },
+    "exemptionBasis": "S.No. 72 of the Table to 12/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr12-2017-73",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9993"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "12/2017 S.No. 73: Services provided by the cord blood banks by way of preservation of stem cells or any other service in relation to such preservation."
+    },
+    "exemptionBasis": "S.No. 73 of the Table to 12/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr12-2017-74",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9993"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "12/2017 S.No. 74: Services by way of- (a) health care services by a clinical establishment, an authorised medical practitioner or para-medics; (b) services provided by way of transportation of a patient in an ambulance, other than those specified in (a) above."
+    },
+    "exemptionBasis": "S.No. 74 of the Table to 12/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr12-2017-75",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9994"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "12/2017 S.No. 75: Services provided by operators of the common bio-medical waste treatment facility to a clinical establishment by way of treatment or disposal of bio-medical waste or the processes incidental thereto."
+    },
+    "exemptionBasis": "S.No. 75 of the Table to 12/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr12-2017-76",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9994"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "12/2017 S.No. 76: Services by way of public conveniences such as provision of facilities of"
+    },
+    "exemptionBasis": "S.No. 76 of the Table to 12/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr12-2017-77",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9995"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "12/2017 S.No. 77: Service by an unincorporated body or a non- profit entity registered under any law for the time being in force, to its own members by way of reimbursement of charges or share of contribution – (a) as a trade union; (b) for the provision of carrying out any activity which is exempt from the levy of G"
+    },
+    "exemptionBasis": "S.No. 77 of the Table to 12/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr12-2017-78",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9996"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "12/2017 S.No. 78: Services by an artist by way of a performance in folk or classical art forms of- (a) music, or (b) dance, or (c) theatre, if the consideration charged for such performance is not more than one lakh and fifty thousand rupees: Provided that the exemption shall not apply to service provided by such art"
+    },
+    "exemptionBasis": "S.No. 78 of the Table to 12/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr12-2017-79",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9996"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "12/2017 S.No. 79: Services by way of admission to a museum, national park, wildlife sanctuary, tiger reserve or zoo."
+    },
+    "exemptionBasis": "S.No. 79 of the Table to 12/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr12-2017-8",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "99"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "12/2017 S.No. 8: by the Department of Posts by way of speed post, express parcel post, life insurance, and agency services provided to a person other than the Central Government, State Government, Union territory;"
+    },
+    "exemptionBasis": "S.No. 8 of the Table to 12/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr12-2017-80",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9996"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "12/2017 S.No. 80: Services by way of training or coaching in recreational activities relating to- (a) arts or culture, or (b) sports by charitable entities registered under section 12AA of the Income-tax Act."
+    },
+    "exemptionBasis": "S.No. 80 of the Table to 12/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr12-2017-81",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9996"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "12/2017 S.No. 81: Services by way of right to admission to- (a) circus, dance, or theatrical performance including drama or ballet; (b) award function, concert, pageant, musical performance or any sporting"
+    },
+    "exemptionBasis": "S.No. 81 of the Table to 12/2017-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr12-2017-9",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "99"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "12/2017 S.No. 9: services by the Department of Posts by way of speed post, express parcel post, life insurance, and agency services provided to a person other than the Central Government, State Government, Union territory;"
+    },
+    "exemptionBasis": "S.No. 9 of the Table to 12/2017-CT(R)",
+    "rcmCategoryCode": null
+   }
+  ]
+ },
+ "notEncoded": []
+}

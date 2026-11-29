@@ -1,0 +1,88 @@
+{
+ "notification": "07/2021-CT(R)",
+ "issued": "2021-09-30",
+ "effectiveFrom": "2021-10-01",
+ "sourceFile": "data/CBIC/07-2021-CTR-eng.pdf",
+ "verificationStatus": "primary_verified",
+ "treatment": "encoded",
+ "reason": "Amends 12/2017-CT(R). Heading-level effect: +3 / -1 exempt candidates from 4 serial clause(s); other clauses edit descriptions or conditions only. S.Nos. 19A and 19B lapse after 30.09.2022.",
+ "clauses": [
+  "after serial number 9AA and the entries relating thereto, the following shall be inserted, namely : - (1) (2)   “9AB Chapter 99 Services provided by and to Asian Football Confederation (AFC) and its s",
+  "serial number 43 and the entries relating thereto shall be omitted",
+  "after serial number 61 and the entries relating thereto, the following shall be inserted, namely:- (1) (2)   “61A Heading 9991 Services by way of granting National Permit to a goods carriage to operat",
+  "after serial number 82A and the entries relating thereto, the following shall be inserted, namely : - (1) (2)   “82B Heading 9996 Services by way of right to admission to the events organised under AF"
+ ],
+ "add": {
+  "taxRates": [
+   {
+    "id": "ctr12-2017-61a@07-2021",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9991"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "12/2017 S.No. 61A: (inserted by 07/2021-CT(R))"
+    },
+    "exemptionBasis": "S.No. 61A of the Table to 12/2017-CT(R) as amended by 07/2021-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr12-2017-82b@07-2021",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9996"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "12/2017 S.No. 82B: (inserted by 07/2021-CT(R))"
+    },
+    "exemptionBasis": "S.No. 82B of the Table to 12/2017-CT(R) as amended by 07/2021-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr12-2017-9ab@07-2021",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "99"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "12/2017 S.No. 9AB: (inserted by 07/2021-CT(R))"
+    },
+    "exemptionBasis": "S.No. 9AB of the Table to 12/2017-CT(R) as amended by 07/2021-CT(R)",
+    "rcmCategoryCode": null
+   }
+  ]
+ },
+ "end": {
+  "taxRates": [
+   "ctr12-2017-43"
+  ]
+ },
+ "correct": {
+  "taxRates": {
+   "ctr12-2017-19a@02-2018": {
+    "effectiveTo": "2022-10-01"
+   },
+   "ctr12-2017-19b@02-2018": {
+    "effectiveTo": "2022-10-01"
+   }
+  }
+ }
+}

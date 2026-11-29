@@ -1,0 +1,61 @@
+{
+ "notification": "27/2019-CT(R)",
+ "issued": "2019-12-30",
+ "effectiveFrom": "2020-01-01",
+ "sourceFile": "data/CBIC/27-2019-CTR-eng.pdf",
+ "verificationStatus": "primary_verified",
+ "treatment": "encoded",
+ "reason": "Amends 1/2017-CT(R). 3 clause(s) applied (extracted from the text and checked).",
+ "clauses": [
+  "S. Nos. 80AA and 171A and the entries relating thereto shall be omitted;",
+  "after S. No. 163A and the entries relating thereto, the following S. Nos. and entries shall be inserted, namely: - “163B 3923 or 6305 Woven and non-woven bags and sacks of polyethylene or polypropylene strips or the like, whether or not laminated, of a kind us",
+  "after S. No. 163A and the entries relating thereto, the following S. Nos. and entries shall be inserted, namely: - “163B 3923 or 6305 Woven and non-woven bags and sacks of polyethylene or polypropylene strips or the like, whether or not laminated, of a kind us"
+ ],
+ "add": {
+  "taxRates": [
+   {
+    "id": "ctr1-2017-s3-163b",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "3923",
+      "6305"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 18,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "Sch. III S.No. 163B: Woven and non-woven bags and sacks of polyethylene or polypropylene strips or the like, whether or not laminated, of a kind used for packing of goods"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr1-2017-s3-163c",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "63053200"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 18,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "Sch. III S.No. 163C: Flexible intermediate bulk containers"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   }
+  ]
+ },
+ "end": {
+  "taxRates": [
+   "ctr1-2017-s2-80aa",
+   "ctr1-2017-s2-171a~2"
+  ]
+ }
+}

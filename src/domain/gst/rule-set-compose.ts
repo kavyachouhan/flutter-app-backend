@@ -61,6 +61,18 @@ export interface NotificationFile {
   readonly end?: Partial<Record<RuleCollection, readonly string[]>>;
   /** Replaces the cess block when the rule changes. */
   readonly cess?: Record<string, unknown>;
+  /**
+   * Changes to rate entries as published (a corrigendum, or a moved sunset date): unlike `end` +
+   * `add`, the entry keeps its id and dates, so later notifications that end it still do.
+   */
+  readonly correct?: { readonly taxRates?: Readonly<Record<string, EntryCorrection>> };
+}
+
+export interface EntryCorrection {
+  readonly codePrefixes?: readonly string[];
+  readonly description?: string;
+  /** Exclusive; only ever shortens an entry's life. */
+  readonly effectiveTo?: IsoDate;
 }
 
 /** Reference data that is not dated law: state codes, UQC, 1A field lists. */
@@ -128,13 +140,39 @@ export function composeRuleSet(
       };
     }
   }
-  if (!cess) throw new RuleFileError(`No cess rule in force on ${date}`);
+  // No cess rule encoded yet: the version says so (null) instead of failing or inventing one.
+
+  // Corrections apply after every addition: an entry added later may repeat the corrected words.
+  const rates = collected.get('taxRates')!;
+  for (const n of [...notifications].sort(byEffectiveDate)) {
+    if (n.effectiveFrom > date || n.treatment !== 'encoded') continue;
+    for (const [id, fix] of Object.entries(n.correct?.taxRates ?? {})) {
+      const existing = rates.get(id) as
+        | undefined
+        | (Record<string, unknown> & { scope: object; condition: object | null; effectiveTo: IsoDate | null });
+      if (!existing) {
+        // Added after this version's date, which is fine; an id no file adds is a mistake.
+        if (notifications.some((f) => f.add?.taxRates?.some((e) => e.id === id))) continue;
+        throw new RuleFileError(`${n.notification}: cannot correct unknown taxRates entry "${id}"`);
+      }
+      const ends =
+        fix.effectiveTo && (existing.effectiveTo === null || fix.effectiveTo < existing.effectiveTo)
+          ? fix.effectiveTo
+          : existing.effectiveTo;
+      rates.set(id, {
+        ...existing,
+        scope: fix.codePrefixes ? { ...existing.scope, codePrefixes: fix.codePrefixes } : existing.scope,
+        condition: fix.description ? { ...existing.condition, description: fix.description } : existing.condition,
+        effectiveTo: ends,
+      });
+    }
+  }
 
   const list = (c: RuleCollection): Record<string, unknown>[] => [...collected.get(c)!.values()];
   return {
     allowedRates: list('allowedRates'),
     taxRates: list('taxRates'),
-    cess,
+    cess: cess ?? null,
     thresholds: list('thresholds'),
     stateCodes: base.stateCodes,
     uqc: base.uqc,
@@ -145,6 +183,30 @@ export function composeRuleSet(
     gstr1aAmendableFields: base.gstr1aAmendableFields,
     ewbIntraStateThresholds: list('ewbIntraStateThresholds'),
   } as unknown as GstRuleSetContent;
+}
+
+/**
+ * The content a published version stores: entries that ended on or before the version's own date
+ * are left out. A version is only ever selected for dates on or after its `effectiveFrom`
+ * (`selectRuleSet`), so such an entry can never be in force when it is evaluated; dropping it keeps
+ * each stored version (and the device download) to the rules of its own period. The full history
+ * stays in the files and in the earlier versions.
+ */
+export function pruneForVersion(content: GstRuleSetContent, date: IsoDate): GstRuleSetContent {
+  const live = <T extends { effectiveTo: IsoDate | null }>(xs: readonly T[]): T[] =>
+    xs.filter((x) => x.effectiveTo === null || x.effectiveTo > date);
+  return {
+    ...content,
+    allowedRates: live(content.allowedRates),
+    taxRates: live(content.taxRates),
+    thresholds: live(content.thresholds),
+    rcmCategories: live(content.rcmCategories),
+    blockedCredits: live(content.blockedCredits),
+    einvoiceExclusions: live(content.einvoiceExclusions),
+    validationRules: live(content.validationRules),
+    ewbIntraStateThresholds: live(content.ewbIntraStateThresholds),
+    cess: content.cess === null ? null : { ...content.cess, history: live(content.cess.history) },
+  };
 }
 
 /** A problem with a composed snapshot, in words the author of the file can act on. */

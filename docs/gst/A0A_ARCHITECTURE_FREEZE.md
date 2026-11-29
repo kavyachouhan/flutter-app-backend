@@ -718,10 +718,12 @@ CREATE TABLE hsn_master (
 ### 6.4 Distribution
 
 - Endpoints:
-  - `GET /v1/gst/rule-sets?since=<published_at cursor>` serves published, withdrawn and legacy rows, so devices also learn about withdrawals.
+  - `GET /v1/gst/rule-sets?since=<changedAt cursor>` lists published and withdrawn versions **without content**, so devices also learn about withdrawals.
+  - `GET /v1/gst/rule-sets/{version}` serves one version with its content.
   - `GET /v1/gst/hsn-master?version=` serves the HSN master.
 - Neither is part of the tenant sync cursor.
-- Devices cache every row and run `selectRuleSet` locally.
+- Devices select locally and fetch only the versions they need (today's and later); a version is about 1 MB.
+- *Amended 29 Nov 2026:* the list no longer carries content and the `legacy` row is not served (it encodes no rules). Changed before any client used the endpoint.
 - A2 cannot publish a version containing an in-force `allowedRates` or `taxRates` entry that is still `secondary_only` (exit gate).
 
 ## 7. Shared enums (TS `src/domain/gst/enums.ts` ↔ Dart `lib/src/gst/enums.dart`)
@@ -916,7 +918,7 @@ Named GST constraints that bad input can reach are reported as `VALIDATION_FAILE
 - **The direction flipped (0044).** The tenant and outlet APIs now call `app.set_tenant_gst` and `app.set_outlet_gstin`, which write `gst_registrations` and its profiles and then mirror the old columns. The triggers that derived registrations from those columns are gone. `gst_registrations.is_principal` marks the business's own GSTIN. The contract migration still has to drop the old columns once no app version reads them.
 - Estimates, sales orders, proforma invoices and delivery challans have `registration_id` and the party snapshots, refreshed on each edit because they stay editable. `ship_to_snapshot` on a challan is filled by the e-way bill work (B4).
 - Round-off is per registration (D5): `round_off_enabled` is set through `PATCH /v1/gst/registrations/:id`, and a device starts each bill from it. The bill's own choice still wins for that bill.
-- **Still waiting on A2:** `tax_point_*` and `rule_set_version` need a published rule set.
+- **Still waiting on A2:** `tax_point_*` and `rule_set_version` need a published rule set. *(29 Nov 2026: published on TEST; forward-charge tax invoices and ordinary purchases are stamped. See `GST_PENDING.md` for what is not.)*
 
 **A4 as built (7 Nov 2026):**
 - `src/domain/gst/corrections.ts` is the D27 matrix, with a Dart twin and `corrections-vectors.json`. Cancelling an invoice or note is refused once the GSTR-1 for its period is filed.

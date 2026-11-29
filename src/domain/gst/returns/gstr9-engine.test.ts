@@ -328,7 +328,7 @@ describe('GSTR-9 checks and issues', () => {
   it('says what it cannot compute and that tax paid is unknown', () => {
     const w = buildGstr9(input());
     expect(codes(w)).toEqual(
-      expect.arrayContaining(['ledger_not_imported', 'advances_not_computed', 'tables_10_16_not_computed', 'reversal_rules_not_split']),
+      expect.arrayContaining(['ledger_not_imported', 'eco_operator_supplies_not_computed', 'tables_10_16_not_computed', 'reversal_rules_not_split']),
     );
   });
 
@@ -399,7 +399,7 @@ describe('GSTR-9 portal file', () => {
     expect(out.issues.filter((i) => i.severity === 'error')).toEqual([]);
     expect(out.portalReady).toBe(false);
     expect(out.status).toBe('draft');
-    expect(out.verification).toBe('schema_checked_mapping_unverified');
+    expect(out.verification).toBe('schema_checked_mapping_tool_checked');
   });
 
   it('writes the period as the financial year', () => {

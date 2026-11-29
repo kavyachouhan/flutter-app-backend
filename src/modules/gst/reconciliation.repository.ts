@@ -1,5 +1,11 @@
 import type { Tx } from '../../db/tx.js';
-import type { BookInvoice, MatchType, PortalInvoice } from '../../domain/gst/reconcile.js';
+import type {
+  BookBillOfEntry,
+  BookInvoice,
+  MatchType,
+  PortalBillOfEntry,
+  PortalInvoice,
+} from '../../domain/gst/reconcile.js';
 import type { Cursor } from '../../lib/pagination.js';
 
 /** 2B document types that are supplier invoices, matched against purchase bills. */
@@ -62,6 +68,9 @@ export interface MatchRow {
   matchType: MatchType;
   gstr2bInvoiceId: string | null;
   purchaseBillId: string | null;
+  /** Our debit note a supplier's credit note matched (0059). */
+  debitNoteId: string | null;
+  portalDocumentType: string | null;
   differences: Record<string, { ours: unknown; theirs: unknown }> | null;
   taxDifference: number;
   acceptedAt: Date | null;
@@ -212,6 +221,79 @@ export const reconciliationRepository = {
     );
   },
 
+  /** 2B bill-of-entry records (`impg`, `impgsez`); IGST plus cess is their tax. */
+  portalBillsOfEntry(tx: Tx, importId: string): Promise<PortalBillOfEntry[]> {
+    return tx.many<PortalBillOfEntry>(
+      `SELECT id, invoice_no AS "boeNumber", to_char(invoice_date, 'YYYY-MM-DD') AS "boeDate",
+              raw ->> 'portcode' AS "portCode", (igst + cess) AS "totalTax"
+       FROM gstr2b_invoices
+       WHERE import_id = $1 AND document_type IN ('import_goods', 'import_goods_sez')
+       ORDER BY row_no`,
+      [importId],
+    );
+  },
+
+  /** 2B credit notes from suppliers (`cdnr` type C and its amendments). */
+  portalCreditNotes(tx: Tx, importId: string): Promise<PortalInvoice[]> {
+    return tx.many<PortalInvoice>(
+      `SELECT id, supplier_gstin AS "supplierGstin", invoice_no AS "invoiceNo",
+              invoice_date AS "invoiceDate", taxable_amount AS "taxableAmount",
+              (cgst + sgst + igst + cess) AS "totalTax"
+       FROM gstr2b_invoices
+       WHERE import_id = $1 AND document_type IN ('credit_note', 'credit_note_amended')
+       ORDER BY row_no`,
+      [importId],
+    );
+  },
+
+  /** 2B documents we hold no book document for: supplier debit notes and ISD distributions. */
+  async portalWithoutBookDocument(tx: Tx, importId: string): Promise<{ debitNotes: number; isd: number }> {
+    const row = await tx.one<{ debitNotes: string; isd: string }>(
+      `SELECT count(*) FILTER (WHERE document_type IN ('debit_note', 'debit_note_amended'))::text AS "debitNotes",
+              count(*) FILTER (WHERE document_type IN ('isd', 'isd_amended', 'isd_credit_note'))::text AS isd
+       FROM gstr2b_invoices WHERE import_id = $1`,
+      [importId],
+    );
+    return { debitNotes: Number(row?.debitNotes ?? 0), isd: Number(row?.isd ?? 0) };
+  },
+
+  /** Import bills (with a bill of entry) of this registration in the window. */
+  bookBillsOfEntry(tx: Tx, gstin: string, from: string, to: string): Promise<BookBillOfEntry[]> {
+    return tx.many<BookBillOfEntry>(
+      `SELECT b.id, b.boe_number AS "boeNumber", to_char(b.boe_date, 'YYYY-MM-DD') AS "boeDate",
+              b.boe_port_code AS "portCode", (b.total_igst + b.total_cess) AS "totalTax"
+       FROM purchase_bills b
+       LEFT JOIN gst_registrations reg ON reg.id = b.registration_id
+       WHERE b.status <> 'void' AND b.boe_number IS NOT NULL
+         AND (reg.gstin IS NULL OR reg.gstin = $1)
+         AND b.boe_date >= $2::date AND b.boe_date <= $3::date
+       ORDER BY b.boe_date, b.id`,
+      [gstin, from, to],
+    );
+  },
+
+  /**
+   * Our purchase debit notes, as the other side of a supplier's credit note: matched by the supplier
+   * note number recorded on it (0058), else by amount and date.
+   */
+  bookDebitNotes(tx: Tx, gstin: string, from: string, to: string): Promise<BookInvoice[]> {
+    return tx.many<BookInvoice>(
+      `SELECT d.id, b.supplier_gstin AS "supplierGstin",
+              COALESCE(d.supplier_note_number, '') AS "supplierInvoiceNo",
+              COALESCE(d.supplier_note_date, d.document_date) AS "supplierInvoiceDate",
+              d.taxable_amount AS "taxableAmount", d.total_tax AS "totalTax"
+       FROM debit_notes d
+       JOIN purchase_bills b ON b.id = d.purchase_bill_id
+       LEFT JOIN gst_registrations reg ON reg.id = b.registration_id
+       WHERE d.status <> 'void'
+         AND (reg.gstin IS NULL OR reg.gstin = $1)
+         AND COALESCE(d.supplier_note_date, d.document_date) >= $2::date
+         AND COALESCE(d.supplier_note_date, d.document_date) <= $3::date
+       ORDER BY d.document_date, d.id`,
+      [gstin, from, to],
+    );
+  },
+
   /**
    * The shop's own bills for the comparison window.
    *
@@ -250,6 +332,7 @@ export const reconciliationRepository = {
       matchType: string;
       gstr2bInvoiceId: string | null;
       purchaseBillId: string | null;
+      debitNoteId: string | null;
       differences: Record<string, unknown> | null;
       taxDifference: number;
     }[],
@@ -263,11 +346,11 @@ export const reconciliationRepository = {
     if (rows.length === 0) return;
     await tx.query(
       `INSERT INTO gstr2b_matches (id, tenant_id, import_id, gstr2b_invoice_id, purchase_bill_id,
-         match_type, differences, tax_difference)
+         debit_note_id, match_type, differences, tax_difference)
        SELECT r.id, app.current_tenant_id(), $1, r."gstr2bInvoiceId", r."purchaseBillId",
-              r."matchType", r.differences, r."taxDifference"
+              r."debitNoteId", r."matchType", r.differences, r."taxDifference"
        FROM jsonb_to_recordset($2::jsonb) AS r(
-         id uuid, "gstr2bInvoiceId" uuid, "purchaseBillId" uuid, "matchType" text,
+         id uuid, "gstr2bInvoiceId" uuid, "purchaseBillId" uuid, "debitNoteId" uuid, "matchType" text,
          differences jsonb, "taxDifference" bigint)
        ON CONFLICT DO NOTHING`,
       [importId, JSON.stringify(rows)],
@@ -309,17 +392,19 @@ export const reconciliationRepository = {
   ): Promise<MatchRow[]> {
     return tx.many<MatchRow>(
       `SELECT m.id, m.match_type AS "matchType", m.gstr2b_invoice_id AS "gstr2bInvoiceId",
-              m.purchase_bill_id AS "purchaseBillId", m.differences,
+              m.purchase_bill_id AS "purchaseBillId", m.debit_note_id AS "debitNoteId", m.differences,
               m.tax_difference AS "taxDifference", m.accepted_at AS "acceptedAt",
               m.accepted_by AS "acceptedBy", m.note,
               g.invoice_no AS "portalInvoiceNo", g.invoice_date AS "portalInvoiceDate",
               g.supplier_gstin AS "portalSupplierGstin", g.supplier_name AS "portalSupplierName",
-              b.supplier_invoice_no AS "bookInvoiceNo",
-              b.supplier_invoice_date AS "bookInvoiceDate",
-              b.document_number AS "bookDocumentNumber"
+              g.document_type AS "portalDocumentType",
+              COALESCE(b.boe_number, b.supplier_invoice_no, d.supplier_note_number) AS "bookInvoiceNo",
+              COALESCE(b.boe_date, b.supplier_invoice_date, d.supplier_note_date) AS "bookInvoiceDate",
+              COALESCE(b.document_number, d.document_number) AS "bookDocumentNumber"
        FROM gstr2b_matches m
        LEFT JOIN gstr2b_invoices g ON g.id = m.gstr2b_invoice_id
        LEFT JOIN purchase_bills b ON b.id = m.purchase_bill_id
+       LEFT JOIN debit_notes d ON d.id = m.debit_note_id
        WHERE m.import_id = $1
          AND ($2::text IS NULL OR m.match_type = $2)
          AND ($3::timestamptz IS NULL OR (m.created_at, m.id) < ($3::timestamptz, $4::uuid))
@@ -332,9 +417,9 @@ export const reconciliationRepository = {
   findMatch(tx: Tx, id: string): Promise<MatchRow | undefined> {
     return tx.one<MatchRow>(
       `SELECT m.id, m.match_type AS "matchType", m.gstr2b_invoice_id AS "gstr2bInvoiceId",
-              m.purchase_bill_id AS "purchaseBillId", m.differences,
+              m.purchase_bill_id AS "purchaseBillId", m.debit_note_id AS "debitNoteId", m.differences,
               m.tax_difference AS "taxDifference", m.accepted_at AS "acceptedAt",
-              m.accepted_by AS "acceptedBy", m.note,
+              m.accepted_by AS "acceptedBy", m.note, NULL::text AS "portalDocumentType",
               NULL::text AS "portalInvoiceNo", NULL::date AS "portalInvoiceDate",
               NULL::text AS "portalSupplierGstin", NULL::text AS "portalSupplierName",
               NULL::text AS "bookInvoiceNo", NULL::date AS "bookInvoiceDate",

@@ -1,0 +1,13 @@
+{
+ "notification": "11/2023-CT(R)",
+ "issued": "2023-09-29",
+ "effectiveFrom": "2023-10-01",
+ "sourceFile": "data/CBIC/11-2023-CTR-eng.pdf",
+ "verificationStatus": "primary_verified",
+ "treatment": "no_rule_impact",
+ "reason": "Amends 1/2017-CT(R). 2 clause(s) applied (extracted from the text and checked). Inserts Sch IV S. No. 227A 'Any Chapter' specified actionable claims and omits 228-229 (lottery): no tariff codes, nothing encoded. Also adds Explanation clause (v); no code or rate change.",
+ "clauses": [
+  "after S. No. 227 and the entries relating thereto, the following S. No. and entries shall be inserted, namely:-   “227A Any Chapter Specified actionable claim; Explanation: “specified actionable claim” as defined in section 2(102A) of the CGST Act, 2017 means  [no tariff code: not encoded]",
+  "S. No. 228 and 229 and the entries relating thereto shall be omitted. [rows had no tariff code: nothing to end]"
+ ]
+}

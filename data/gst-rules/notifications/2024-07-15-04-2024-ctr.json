@@ -1,0 +1,108 @@
+{
+ "notification": "04/2024-CT(R)",
+ "issued": "2024-07-12",
+ "effectiveFrom": "2024-07-15",
+ "sourceFile": "data/CBIC/central-tax-rate-04-2024-12072024.pdf",
+ "verificationStatus": "primary_verified",
+ "treatment": "encoded",
+ "reason": "Amends 12/2017-CT(R): inserts S.Nos. 9E-9G and 12A; S.No. 12 loses heading 9963 and gains an Explanation. Read from page images (the PDF has no text).",
+ "add": {
+  "taxRates": [
+   {
+    "id": "ctr12-2017-9e@04-2024",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "99"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "12/2017 S.No. 9E: Services provided by Ministry of Railways (Indian Railways) to individuals by way of sale of platform tickets; retiring rooms/waiting rooms; cloak room services; battery operated car services."
+    },
+    "exemptionBasis": "S.No. 9E of the Table to 12/2017-CT(R) as amended by 04/2024-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr12-2017-9f@04-2024",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "99"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "12/2017 S.No. 9F: Services provided by one zone/division under Ministry of Railways (Indian Railways) to another zone(s)/division(s) under Ministry of Railways (Indian Railways)."
+    },
+    "exemptionBasis": "S.No. 9F of the Table to 12/2017-CT(R) as amended by 04/2024-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr12-2017-9g@04-2024",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "99"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "12/2017 S.No. 9G: Services provided by Special Purpose Vehicles (SPVs) to Ministry of Railways (Indian Railways) by way of allowing it to use the infrastructure built and owned by them during the concession period against consideration, and maintenance supplied by the Ministry to SPVs for that infrastructure."
+    },
+    "exemptionBasis": "S.No. 9G of the Table to 12/2017-CT(R) as amended by 04/2024-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr12-2017-12@04-2024",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9972"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "12/2017 S.No. 12: Services by way of renting of residential dwelling for use as residence. Explanation 2: not accommodation services for students in student residences, or by hostels, camps, paying guest accommodations and the like."
+    },
+    "exemptionBasis": "S.No. 12 of the Table to 12/2017-CT(R) as amended by 04/2024-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr12-2017-12a@04-2024",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9963"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "12/2017 S.No. 12A: Supply of accommodation services having value of supply less than or equal to twenty thousand rupees per person per month, supplied for a minimum continuous period of ninety days."
+    },
+    "exemptionBasis": "S.No. 12A of the Table to 12/2017-CT(R) as amended by 04/2024-CT(R)",
+    "rcmCategoryCode": null
+   }
+  ]
+ },
+ "end": {
+  "taxRates": [
+   "ctr12-2017-12"
+  ]
+ }
+}

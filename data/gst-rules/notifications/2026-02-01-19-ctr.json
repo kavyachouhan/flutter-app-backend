@@ -1,0 +1,167 @@
+{
+ "notification": "19/2025-CT(R)",
+ "issued": "2025-12-31",
+ "effectiveFrom": "2026-02-01",
+ "sourceFile": "data/CBIC/19-2025-CTR-Eng.pdf",
+ "verificationStatus": "primary_verified",
+ "treatment": "encoded",
+ "reason": "Biris move to Sch II (18%); pan masala and tobacco products move to Sch III (40%); Schedule VII (28%) is omitted, so the 28% slab ends.",
+ "clauses": [
+  "(a) Sch II, after S. No. 4: \"4A. 2403 19 21, 2403 19 29 Biris\"",
+  "(b) Sch III, after S. No. 13: \"14. 2106 90 20 Pan masala\"",
+  "(b) \"15. 2401\"",
+  "(b) \"16. 2402\"",
+  "(b) \"17. 2403 (other than 2403 19 21, 2403 19 29)\"",
+  "(b) \"18. 2404 11 00\"",
+  "(b) \"19. 2404 19 00\"",
+  "(c) the Schedule VII - 14%, and the entries relating thereto shall be omitted"
+ ],
+ "add": {
+  "taxRates": [
+   {
+    "id": "ctr9-2025-s2-4a",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "24031921",
+      "24031929"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 18,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "Sch. II S.No. 4A: Biris"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr9-2025-s3-14",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "21069020"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 40,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "Sch. III S.No. 14: Pan masala"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr9-2025-s3-15",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "2401"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 40,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "Sch. III S.No. 15: Unmanufactured tobacco; tobacco refuse [other than tobacco leaves]"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr9-2025-s3-16",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "2402"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 40,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "Sch. III S.No. 16: Cigars, cheroots, cigarillos and cigarettes, of tobacco or of tobacco substitutes"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr9-2025-s3-17",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "2403"
+     ],
+     "excludePrefixes": [
+      "24031921",
+      "24031929"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 40,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "Sch. III S.No. 17: Other manufactured tobacco and manufactured tobacco substitutes; homogenised or reconstituted tobacco; tobacco extracts and essences [other than biris]"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr9-2025-s3-18",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "24041100"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 40,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "Sch. III S.No. 18: Products containing tobacco or reconstituted tobacco and intended for inhalation without combustion"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr9-2025-s3-19",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "24041900"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 40,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "Sch. III S.No. 19: Products containing tobacco or nicotine substitutes and intended for inhalation without combustion"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   }
+  ]
+ },
+ "end": {
+  "taxRates": [
+   "ctr9-2025-s7-1",
+   "ctr9-2025-s7-2",
+   "ctr9-2025-s7-3",
+   "ctr9-2025-s7-4",
+   "ctr9-2025-s7-5",
+   "ctr9-2025-s7-6"
+  ],
+  "allowedRates": [
+   "ctr9-2025-slab-28"
+  ]
+ }
+}

@@ -1,0 +1,70 @@
+{
+ "notification": "16/2025-CT(R)",
+ "issued": "2025-09-17",
+ "effectiveFrom": "2025-09-22",
+ "sourceFile": "data/CBIC/16-2025-CTR-eng.pdf",
+ "verificationStatus": "primary_verified",
+ "treatment": "encoded",
+ "reason": "Amends 12/2017-CT(R). Heading-level effect: +3 / -0 exempt candidates from 1 serial clause(s); other clauses edit descriptions or conditions only.",
+ "clauses": [
+  "after serial number 36B and the entries relating thereto, the following serial numbers and entries relating thereto shall be inserted, namely: - (1) (2)   “36C Heading 9971 Services of life insurance "
+ ],
+ "add": {
+  "taxRates": [
+   {
+    "id": "ctr12-2017-36c@16-2025",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9971"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "12/2017 S.No. 36C: (inserted by 16/2025-CT(R))"
+    },
+    "exemptionBasis": "S.No. 36C of the Table to 12/2017-CT(R) as amended by 16/2025-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr12-2017-36d@16-2025",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9971"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "12/2017 S.No. 36D: (inserted by 16/2025-CT(R))"
+    },
+    "exemptionBasis": "S.No. 36D of the Table to 12/2017-CT(R) as amended by 16/2025-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr12-2017-36e@16-2025",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9971"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "12/2017 S.No. 36E: (inserted by 16/2025-CT(R))"
+    },
+    "exemptionBasis": "S.No. 36E of the Table to 12/2017-CT(R) as amended by 16/2025-CT(R)",
+    "rcmCategoryCode": null
+   }
+  ]
+ }
+}

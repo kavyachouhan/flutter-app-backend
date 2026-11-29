@@ -1,0 +1,377 @@
+{
+ "notification": "01/2018-CT(R)",
+ "issued": "2018-01-25",
+ "effectiveFrom": "2018-01-25",
+ "sourceFile": "data/CBIC/01-2018-CTR-eng.pdf",
+ "verificationStatus": "primary_verified",
+ "treatment": "encoded",
+ "reason": "Amends 11/2017-CT(R). Rate effect at heading level: +19 / -7 candidates from 9 rate clause(s); 5 text-only clause fragment(s) (descriptions, conditions, Explanations) change no rate. Date: no in-force clause: in force from the date of issue and publication. Substitutes sub-item (c) wording of an item under serial 9 (column (3)): no rate change.",
+ "clauses": [
+  "against serial number 10, for item (ii) in column (3) and the entries relating thereto in columns (3), (4) and (5), the following shall be substituted, namely: -   “(ii) Time charter of vessels for tr",
+  "for serial number 16 and the entries relating thereto, the following shall be substituted, namely: - (1) (2)   “16 Heading 9972 (i) Services by the Central Government, State Government, Union territor",
+  "against serial number 17, for item (vii) in column (3), and the entries relating thereto in columns (3), (4) and (5), the following shall be substituted, namely: -   “(vii) Time charter of vessels for",
+  "against serial number 23, for item (ii) in column (3) and the entries relating thereto in columns (3), (4) and (5), the following shall be substituted, namely: -   “(ii) Services by way of house-keepi",
+  "for serial number 25 and the entries relating thereto, the following shall be substituted, namely:- (1) (2)   “25 Heading 9987 (i) Services by way of house-keeping, such as plumbing, carpentering, etc",
+  "for serial number 32 and the entries relating thereto, the following shall be substituted, namely:- (1) (2)   “32 Heading 9994 (i) Services by way of treatment of effluents by a Common Effluent Treatm",
+  "against serial number 34, in column (3),- (A) for item (iii) and the entries relating thereto in columns (3), (4) and (5), the following shall be substituted, namely: -   “(iii) Services by way of adm",
+  "(i)(a)(C) against serial number 3, for item (ix) ... substituted: (ix) 6, (x) 2.5, (xi) 2.5, (xii) 9 -",
+  "(h)(B) against serial number 24, for item (ii) ... substituted: (ii) 6 -, (iii) 9 -"
+ ],
+ "add": {
+  "taxRates": [
+   {
+    "id": "ctr11-2017-10-ii-r2_5@01-2018",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9966"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 5.0,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "11/2017 S.No. 10 item (ii): (substituted by 01/2018-CT(R))"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr11-2017-10-iii-r9@01-2018",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9966"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 18.0,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "11/2017 S.No. 10 item (iii): (substituted by 01/2018-CT(R))"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr11-2017-16-i-rnil@01-2018",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9972"
+     ]
+    },
+    "taxability": "nil_rated",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "11/2017 S.No. 16 item (i): (substituted by 01/2018-CT(R))"
+    },
+    "exemptionBasis": "S.No. 16 item (i) of the Table to 11/2017-CT(R): rate Nil",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr11-2017-16-ii-rnil@01-2018",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9972"
+     ]
+    },
+    "taxability": "nil_rated",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "11/2017 S.No. 16 item (ii): (substituted by 01/2018-CT(R))"
+    },
+    "exemptionBasis": "S.No. 16 item (ii) of the Table to 11/2017-CT(R): rate Nil",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr11-2017-16-iii-r9@01-2018",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9972"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 18.0,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "11/2017 S.No. 16 item (iii): (substituted by 01/2018-CT(R))"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr11-2017-17-vii-r2_5@01-2018",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9973"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 5.0,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "11/2017 S.No. 17 item (vii): (substituted by 01/2018-CT(R))"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr11-2017-23-ii-r2_5@01-2018",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9985"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 5.0,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "11/2017 S.No. 23 item (ii): (substituted by 01/2018-CT(R))"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr11-2017-23-iii-r9@01-2018",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9985"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 18.0,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "11/2017 S.No. 23 item (iii): (substituted by 01/2018-CT(R))"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr11-2017-24-ii-r6@01-2018",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9986"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 12.0,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "11/2017 S.No. 24 item (ii): Service of exploration, mining or drilling of petroleum crude or natural gas or both"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr11-2017-25-i-r2_5@01-2018",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9987"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 5.0,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "11/2017 S.No. 25 item (i): (substituted by 01/2018-CT(R))"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr11-2017-25-ii-r9@01-2018",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9987"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 18.0,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "11/2017 S.No. 25 item (ii): (substituted by 01/2018-CT(R))"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr11-2017-3-ix-r6@01-2018",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9954"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 12.0,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "11/2017 S.No. 3 item (ix): Composite supply of works contract (specified works) supplied by a sub-contractor (item (ix) as substituted by 1/2018)"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr11-2017-3-x-r2_5@01-2018",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9954"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 5.0,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "11/2017 S.No. 3 item (x): Composite supply of works contract where services are supplied to the Government etc., predominantly earth work (as substituted by 1/2018)"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr11-2017-3-xi-r2_5@01-2018",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9954"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 5.0,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "11/2017 S.No. 3 item (xi): Services by way of house-keeping, such as plumbing, carpentering etc. where the person supplying such service through an e-commerce operator is not liable for registration (as substituted by 1/2018)"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr11-2017-3-xii-r9@01-2018",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9954"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 18.0,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "11/2017 S.No. 3 item (xii): Construction services other than (i) to (xi) above"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr11-2017-32-i-r6@01-2018",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9994"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 12.0,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "11/2017 S.No. 32 item (i): (substituted by 01/2018-CT(R))"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr11-2017-32-ii-r9@01-2018",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9994"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 18.0,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "11/2017 S.No. 32 item (ii): (substituted by 01/2018-CT(R))"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr11-2017-34-iii-r9@01-2018",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9996"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 18.0,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "11/2017 S.No. 34 item (iii): (substituted by 01/2018-CT(R))"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr11-2017-34-iiia-r14@01-2018",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9996"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 28.0,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "11/2017 S.No. 34 item (iiia): (substituted by 01/2018-CT(R))"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   }
+  ]
+ },
+ "end": {
+  "taxRates": [
+   "ctr11-2017-10-ii-r9",
+   "ctr11-2017-16---r9",
+   "ctr11-2017-23-ii-r9",
+   "ctr11-2017-25---r9",
+   "ctr11-2017-3-ix-r9@31-2017",
+   "ctr11-2017-32---r9",
+   "ctr11-2017-34-iii-r14"
+  ]
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "notification": "06/2024-CT(R)",
+ "issued": "2024-10-08",
+ "effectiveFrom": "2024-10-10",
+ "sourceFile": "data/CBIC/CTR-06-2024.pdf",
+ "verificationStatus": "primary_verified",
+ "treatment": "encoded",
+ "reason": "Inserts S.No. 8: metal scrap of Chapters 72 to 81 supplied by any unregistered person to any registered person.",
+ "add": {
+  "rcmCategories": [
+   {
+    "id": "rcm-metal_scrap",
+    "code": "metal_scrap",
+    "description": "Metal scrap (S.No. 8)",
+    "direction": "goods",
+    "codePrefixes": [
+     "72",
+     "73",
+     "74",
+     "75",
+     "76",
+     "78",
+     "79",
+     "80",
+     "81"
+    ],
+    "supplierMustBe": "unregistered",
+    "recipientMustBe": "registered"
+   }
+  ]
+ }
+}

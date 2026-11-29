@@ -54,7 +54,7 @@
           "id": "gstr9-v2026.11",
           "effectiveFrom": null,
           "effectiveTo": null,
-          "verification": "schema_checked_mapping_unverified",
+          "verification": "schema_checked_mapping_tool_checked",
           "schemaSnapshot": "2026-11",
           "validation": {
             "kind": "single",
@@ -63,7 +63,7 @@
           "serverPopulatedFields": [],
           "samples": "unavailable",
           "unsupportedSections": ["table8", "table10", "table14", "table15", "table16"],
-          "notes": "Official Save request schema, validated. Which key is which row is read from the form and the GSTR-9 Offline Tool v2.2, not confirmed by a sample file, so every export is a draft. Rows the engine does not compute are omitted (never zero) so the portal keeps what was entered. Table 8 is not written: the schema's descriptions of its keys are copied from other rows. 6A, 6A1, 6A2, 6J and 6O are computed by the portal; 6A1, 6A2 and 8H1 exist in the Offline Tool but not in this schema."
+          "notes": "Official Save request schema, validated. Which key is which row was read from the JSON import code of the GSTR-9 Offline Tool v2.2 and the signs from its formulas (29 Nov 2026); no tool- or portal-generated file has been compared, so every export is a draft. Rows the engine does not compute are omitted (never zero). Table 8 is not written: 8C, 8E, 8F, 8H1 are not tracked and 8G cannot be told from the credit availed. 6A and 8A are filled by the portal. 6A1 is itc_otr and 8H1 is iog_nxt_yr."
         }
       ]
     },

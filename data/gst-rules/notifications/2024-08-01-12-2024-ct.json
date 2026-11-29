@@ -1,0 +1,15 @@
+{
+ "notification": "12/2024-CT",
+ "issued": "2024-07-10",
+ "effectiveFrom": "2024-08-01",
+ "sourceFile": "docs/gst/notification/2024/central-tax-12-2024-11072024.pdf",
+ "verificationStatus": "primary_verified",
+ "treatment": "encoded",
+ "reason": "Rule 59(4): \"with effect from 1st day of August, 2024, for the words 'two and a half lakh rupees' wherever they occur, the words 'one lakh rupees' shall be substituted\". B2CL threshold becomes ₹1 lakh. (Other amendments in 12/2024 are not rate-set rules.)",
+ "add": {
+  "thresholds": [
+   {"id": "rule59-4-b2cl-1-lakh", "key": "b2cl_invoice_value", "value": 10000000}
+  ]
+ },
+ "end": {"thresholds": ["rule59-4-b2cl-2_5-lakh"]}
+}

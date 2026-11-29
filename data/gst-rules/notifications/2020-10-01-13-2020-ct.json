@@ -1,0 +1,18 @@
+{
+ "notification": "13/2020-CT as amended by 61/2020-CT",
+ "issued": "2020-03-21",
+ "effectiveFrom": "2020-10-01",
+ "sourceFile": "docs/gst/notification/2020/notfctn-13-central-tax-english-2020.pdf",
+ "verificationStatus": "primary_verified",
+ "treatment": "encoded",
+ "reason": "E-invoicing from 01.10.2020. Issued at ₹100 crore; 61/2020 raised it to ₹500 crore before commencement. 70/2020 (any preceding year from 2017-18; exports) and 23/2021 (excludes government departments and local authorities) change who, not the amount.",
+ "add": {
+  "thresholds": [
+   {
+    "id": "einvoice-aato-2020-10",
+    "key": "einvoice_aato",
+    "value": 500000000000
+   }
+  ]
+ }
+}

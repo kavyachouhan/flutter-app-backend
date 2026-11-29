@@ -22,7 +22,9 @@ import { env } from '../../config/env.js';
 import { withReadTransaction, withTransaction, type Tx } from '../../db/tx.js';
 import { periodOf } from '../../domain/gst/classify.js';
 import { requireAuthContext } from '../../lib/context.js';
-import { ConflictError, ErrorCode, NotFoundError, UnprocessableError } from '../../lib/errors.js';
+import { ConflictError, ErrorCode, ForbiddenError, NotFoundError, UnprocessableError } from '../../lib/errors.js';
+import { authRepository } from '../auth/auth.repository.js';
+import { verifyOtp } from '../auth/otp.js';
 import { buildPage, parsePage } from '../../lib/pagination.js';
 import { recordAudit } from '../audit/audit.js';
 import { businessEvents } from '../../observability/metrics.js';
@@ -58,6 +60,7 @@ import type {
   CreatePeriodBody,
   PreparePeriodBody,
   FilePeriodBody,
+  ReopenPeriodBody,
   ItcRegisterQuery,
   ListPeriodsQuery,
 } from './gst.schemas.js';
@@ -254,6 +257,8 @@ export function filePeriod(id: string, body: FilePeriodBody) {
     if (period.status === 'filed') return period;
 
     await gstRepository.markFiled(tx, id, auth.userId, body.arn ?? null, body.notes ?? null);
+    // The filed state joins the period's snapshot chain (0058); a reopen keeps it.
+    const snapshotId = await gstRepository.insertFiledSnapshot(tx, id, auth.userId);
     // GSTR-1 and GSTR-3B lock the period on the registration (GSTR-9 has no lock level):
     // documents dated in it can then only be corrected by notes or amendments.
     let locked = false;
@@ -297,10 +302,67 @@ export function filePeriod(id: string, body: FilePeriodBody) {
         totalTax: period.totalTax,
         periodLocked: locked,
         itcMovements: movements,
+        snapshotId,
       },
     });
     businessEvents.inc({ event: 'gst_return.filed' });
     return requirePeriod(tx, id);
+  });
+}
+
+/**
+ * Reopens a filed return: corrects BillBanao's record only, never the portal. Owners only, after a
+ * fresh one-time code to their own phone, with a reason. The database function refuses whenever a
+ * later or dependent filed return, a filed GSTR-9 or an active amendment relies on this one, keeps
+ * the filed state as a snapshot, voids the return's ITC movements and lowers the period lock with a
+ * 'reopen' event (0058). The period comes back as prepared, to be re-prepared and filed again.
+ */
+export async function reopenPeriod(id: string, body: ReopenPeriodBody) {
+  const auth = requireAuthContext();
+  if (auth.role !== 'owner') {
+    throw new ForbiddenError('Only an owner can reopen a filed return.', ErrorCode.INSUFFICIENT_ROLE);
+  }
+  const profile = await withReadTransaction((tx) => authRepository.findUserProfile(tx, auth.userId));
+  if (!profile) throw new NotFoundError('User');
+  // Throws on a wrong, expired or over-used code; attempts are counted.
+  await verifyOtp(profile.phone, body.code);
+
+  return withTransaction(async (tx) => {
+    await assertFeature(tx, 'gst_workings');
+    const period = await requirePeriod(tx, id, true);
+    if (period.status !== 'filed') {
+      throw new ConflictError('Only a filed return can be reopened.', ErrorCode.CONFLICT);
+    }
+    const snapshotId = await gstRepository.reopen(tx, id, auth.userId, body.reason);
+    await recordAudit(tx, {
+      action: 'gst_return.reopened',
+      entityType: 'gst_return_period',
+      entityId: id,
+      changes: { status: { from: 'filed', to: 'prepared' }, arn: { from: period.arn, to: null } },
+      metadata: {
+        gstin: period.gstin,
+        returnType: period.returnType,
+        period: `${period.periodYear}-${String(period.periodMonth).padStart(2, '0')}`,
+        reason: body.reason,
+        snapshotId,
+        otpVerified: true,
+      },
+    });
+    businessEvents.inc({ event: 'gst_return.reopened' });
+    return requirePeriod(tx, id);
+  });
+}
+
+/** The filed versions of a period, newest first (snapshot chain, 0058). */
+export function periodSnapshots(id: string) {
+  return withReadTransaction(async (tx) => {
+    await requirePeriod(tx, id);
+    const rows = await gstRepository.snapshots(tx, id);
+    return rows.map((r) => ({
+      ...r,
+      totalTaxable: r.totalTaxable === null ? null : Number(r.totalTaxable),
+      totalTax: r.totalTax === null ? null : Number(r.totalTax),
+    }));
   });
 }
 

@@ -13,6 +13,7 @@
  */
 import { STATE_NAMES } from '../../print/states.js';
 import { b2clThresholdPaise, type SupplyCategory, type SupplyType } from '../classify.js';
+import type { GstRuleSet } from '../rule-set.js';
 import {
   addHsnLine,
   hsnColumns,
@@ -102,6 +103,8 @@ export interface EngineDoc {
 export interface Gstr1Options {
   /** Leave IRN-registered invoices out of the portal model: the portal pulls them from the IRP. */
   readonly excludeEinvoiceFromPortal: boolean;
+  /** Published GST rule sets: thresholds (B2CL) are taken for each document's date. */
+  readonly ruleSets?: readonly GstRuleSet[];
 }
 
 export interface Gstr1Input {
@@ -464,7 +467,7 @@ export function buildGstr1(input: Gstr1Input): Gstr1Workings {
 
     // ---- Unregistered recipients ---------------------------------------------------------------
     if (!isNote) {
-      const large = isInter(d.supplyType) && d.grandTotal > b2clThresholdPaise(d.date);
+      const large = isInter(d.supplyType) && d.grandTotal > b2clThresholdPaise(d.date, input.options.ruleSets);
       if (large) {
         const inv = {
           number: d.number,
@@ -498,7 +501,7 @@ export function buildGstr1(input: Gstr1Input): Gstr1Workings {
       const originalWasLarge =
         original !== null &&
         isInter(original.supplyType) &&
-        original.grandTotal > b2clThresholdPaise(original.date);
+        original.grandTotal > b2clThresholdPaise(original.date, input.options.ruleSets);
       if (original === null) {
         issue({
           severity: 'warning',
@@ -549,7 +552,7 @@ export function buildGstr1(input: Gstr1Input): Gstr1Workings {
       severity: 'warning',
       code: 'uqc_missing',
       count: missingUqc,
-      message: `${missingUqc} line(s) have no unit quantity code; "OTH" is used in table 12.`,
+      message: `${missingUqc} line(s) have a unit that is not an official unit quantity code (UQC) and maps to none; "OTH" is used in table 12. Set the item's UQC, or use a unit such as pc, kg, l or box.`,
     });
   }
   if (einvoiceCount > 0) {

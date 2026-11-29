@@ -91,6 +91,11 @@ export interface SaleTotalsInput {
   billDiscount?: Discount | undefined;
   additionalCharges?: readonly AdditionalCharge[] | undefined;
   lines: readonly SaleLine[];
+  /**
+   * Rates allowed on the document's date, from the GST rule set (`allowedRatesForDate`). Omitted, the
+   * configured list applies (documents that are not tax invoices).
+   */
+  allowedGstRates?: ReadonlySet<number> | undefined;
 }
 
 /**
@@ -124,7 +129,7 @@ export function computeSaleTotals(input: SaleTotalsInput): TaxInvoiceResult {
           l.supplyCategory ?? items.itemFor(l.itemId)?.supplyCategory ?? ('taxable' as const),
       })),
     },
-    { allowedGstRates: env.GST_ALLOWED_RATES },
+    { allowedGstRates: input.allowedGstRates ?? env.GST_ALLOWED_RATES },
   );
 }
 

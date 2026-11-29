@@ -19,6 +19,8 @@ import { parseGstr2b } from '../../domain/gst/parse-2b.js';
 import {
   creditAtRisk,
   reconcile,
+  reconcileBillsOfEntry,
+  reconcileCreditNotes,
   summarise,
   type ReconcileRules,
 } from '../../domain/gst/reconcile.js';
@@ -277,8 +279,22 @@ export function reconcileImport(id: string) {
       const window = comparisonWindow(job);
       const portal = await reconciliationRepository.portalInvoices(tx, id);
       const books = await reconciliationRepository.bookInvoices(tx, job.gstin, window.from, window.to);
-
-      const results = reconcile(portal, books, RECONCILE_RULES);
+      // Each kind of 2B document is matched only against its own kind of book document: invoices with
+      // bills, bills of entry with import bills, suppliers' credit notes with our debit notes.
+      const invoiceResults = reconcile(portal, books, RECONCILE_RULES);
+      const boeResults = reconcileBillsOfEntry(
+        await reconciliationRepository.portalBillsOfEntry(tx, id),
+        await reconciliationRepository.bookBillsOfEntry(tx, job.gstin, window.from, window.to),
+        RECONCILE_RULES,
+      );
+      const noteResults = reconcileCreditNotes(
+        await reconciliationRepository.portalCreditNotes(tx, id),
+        await reconciliationRepository.bookDebitNotes(tx, job.gstin, window.from, window.to),
+        RECONCILE_RULES,
+      );
+      const results = [...invoiceResults, ...boeResults, ...noteResults];
+      // For a credit note the book side is a debit note, not a bill.
+      const noteSet = new Set(noteResults);
       await reconciliationRepository.replaceMatches(
         tx,
         id,
@@ -286,7 +302,8 @@ export function reconcileImport(id: string) {
           id: newId(),
           matchType: result.matchType,
           gstr2bInvoiceId: result.portalInvoiceId ?? null,
-          purchaseBillId: result.bookInvoiceId ?? null,
+          purchaseBillId: noteSet.has(result) ? null : (result.bookInvoiceId ?? null),
+          debitNoteId: noteSet.has(result) ? (result.bookInvoiceId ?? null) : null,
           differences: result.differences ?? null,
           taxDifference: result.taxDifference,
         })),
@@ -297,7 +314,8 @@ export function reconcileImport(id: string) {
       // claimed. A probable one is not: it needs a human, which is what the
       // accept endpoint is for.
       const period = `${job.periodYear}-${String(job.periodMonth).padStart(2, '0')}`;
-      for (const result of results) {
+      // Credit notes reverse credit rather than evidence it, so only invoices and imports mark a bill.
+      for (const result of [...invoiceResults, ...boeResults]) {
         if (result.matchType !== 'exact' || !result.bookInvoiceId || !result.portalInvoiceId) {
           continue;
         }
@@ -326,6 +344,9 @@ export function getImport(id: string) {
     return {
       ...progressOf(job),
       creditAtRisk: await reconciliationRepository.creditAtRisk(tx, id),
+      // Supplier debit notes and ISD distributions have no book document to match; they still count
+      // in the GSTR-2B credit figure.
+      withoutBookDocument: await reconciliationRepository.portalWithoutBookDocument(tx, id),
     };
   });
 }

@@ -1,5 +1,321 @@
 {
   "stateCodes": [],
-  "uqc": [],
-  "gstr1aAmendableFields": {}
+  "uqc": [
+    {
+      "code": "BAG",
+      "description": "BAGS",
+      "unitAliases": [
+        "bag",
+        "bags"
+      ]
+    },
+    {
+      "code": "BAL",
+      "description": "BALE",
+      "unitAliases": []
+    },
+    {
+      "code": "BDL",
+      "description": "BUNDLES",
+      "unitAliases": []
+    },
+    {
+      "code": "BKL",
+      "description": "BUCKLES",
+      "unitAliases": []
+    },
+    {
+      "code": "BOU",
+      "description": "BILLION OF UNITS",
+      "unitAliases": []
+    },
+    {
+      "code": "BOX",
+      "description": "BOX",
+      "unitAliases": [
+        "box",
+        "boxes"
+      ]
+    },
+    {
+      "code": "BTL",
+      "description": "BOTTLES",
+      "unitAliases": [
+        "bottle",
+        "bottles",
+        "btl"
+      ]
+    },
+    {
+      "code": "BUN",
+      "description": "BUNCHES",
+      "unitAliases": []
+    },
+    {
+      "code": "CAN",
+      "description": "CANS",
+      "unitAliases": []
+    },
+    {
+      "code": "CBM",
+      "description": "CUBIC METERS",
+      "unitAliases": []
+    },
+    {
+      "code": "CCM",
+      "description": "CUBIC CENTIMETERS",
+      "unitAliases": []
+    },
+    {
+      "code": "CMS",
+      "description": "CENTIMETERS",
+      "unitAliases": []
+    },
+    {
+      "code": "CTN",
+      "description": "CARTONS",
+      "unitAliases": [
+        "carton",
+        "cartons",
+        "ctn"
+      ]
+    },
+    {
+      "code": "DOZ",
+      "description": "DOZENS",
+      "unitAliases": [
+        "dozen",
+        "dozens",
+        "doz"
+      ]
+    },
+    {
+      "code": "DRM",
+      "description": "DRUMS",
+      "unitAliases": []
+    },
+    {
+      "code": "GGK",
+      "description": "GREAT GROSS",
+      "unitAliases": []
+    },
+    {
+      "code": "GMS",
+      "description": "GRAMMES",
+      "unitAliases": [
+        "g",
+        "gm",
+        "gms",
+        "gram",
+        "grams"
+      ]
+    },
+    {
+      "code": "GRS",
+      "description": "GROSS",
+      "unitAliases": []
+    },
+    {
+      "code": "GYD",
+      "description": "GROSS YARDS",
+      "unitAliases": []
+    },
+    {
+      "code": "KGS",
+      "description": "KILOGRAMS",
+      "unitAliases": [
+        "kg",
+        "kgs",
+        "kilogram",
+        "kilograms"
+      ]
+    },
+    {
+      "code": "KLR",
+      "description": "KILOLITRE",
+      "unitAliases": []
+    },
+    {
+      "code": "KME",
+      "description": "KILOMETRE",
+      "unitAliases": []
+    },
+    {
+      "code": "LTR",
+      "description": "LITRE",
+      "unitAliases": [
+        "l",
+        "ltr",
+        "litre",
+        "liter",
+        "litres",
+        "liters"
+      ]
+    },
+    {
+      "code": "MLT",
+      "description": "MILILITRE",
+      "unitAliases": [
+        "ml",
+        "millilitre",
+        "milliliter"
+      ]
+    },
+    {
+      "code": "MTR",
+      "description": "METERS",
+      "unitAliases": [
+        "m",
+        "mtr",
+        "metre",
+        "meter",
+        "metres",
+        "meters"
+      ]
+    },
+    {
+      "code": "MTS",
+      "description": "METRIC TON",
+      "unitAliases": []
+    },
+    {
+      "code": "NOS",
+      "description": "NUMBERS",
+      "unitAliases": [
+        "nos",
+        "no",
+        "number",
+        "numbers"
+      ]
+    },
+    {
+      "code": "PAC",
+      "description": "PACKS",
+      "unitAliases": [
+        "pack",
+        "packs",
+        "packet",
+        "packets"
+      ]
+    },
+    {
+      "code": "PCS",
+      "description": "PIECES",
+      "unitAliases": [
+        "pc",
+        "pcs",
+        "piece",
+        "pieces"
+      ]
+    },
+    {
+      "code": "PRS",
+      "description": "PAIRS",
+      "unitAliases": [
+        "pair",
+        "pairs"
+      ]
+    },
+    {
+      "code": "QTL",
+      "description": "QUINTAL",
+      "unitAliases": [
+        "quintal",
+        "quintals",
+        "qtl"
+      ]
+    },
+    {
+      "code": "ROL",
+      "description": "ROLLS",
+      "unitAliases": [
+        "roll",
+        "rolls"
+      ]
+    },
+    {
+      "code": "SET",
+      "description": "SETS",
+      "unitAliases": [
+        "set",
+        "sets"
+      ]
+    },
+    {
+      "code": "SQF",
+      "description": "SQUARE FEET",
+      "unitAliases": []
+    },
+    {
+      "code": "SQM",
+      "description": "SQUARE METERS",
+      "unitAliases": []
+    },
+    {
+      "code": "SQY",
+      "description": "SQUARE YARDS",
+      "unitAliases": []
+    },
+    {
+      "code": "TGM",
+      "description": "TEN GROSS",
+      "unitAliases": []
+    },
+    {
+      "code": "THD",
+      "description": "THOUSANDS",
+      "unitAliases": []
+    },
+    {
+      "code": "TON",
+      "description": "TONNES",
+      "unitAliases": [
+        "tonne",
+        "tonnes"
+      ]
+    },
+    {
+      "code": "TUB",
+      "description": "TUBES",
+      "unitAliases": []
+    },
+    {
+      "code": "UGS",
+      "description": "US GALLONS",
+      "unitAliases": []
+    },
+    {
+      "code": "UNT",
+      "description": "UNITS",
+      "unitAliases": [
+        "unit",
+        "units"
+      ]
+    },
+    {
+      "code": "YDS",
+      "description": "YARDS",
+      "unitAliases": []
+    },
+    {
+      "code": "OTH",
+      "description": "OTHERS",
+      "unitAliases": []
+    },
+    {
+      "code": "TBS",
+      "description": "TABLETS",
+      "unitAliases": [
+        "tablet",
+        "tablets"
+      ]
+    }
+  ],
+  "gstr1aAmendableFields": {},
+  "uqcSource": {
+    "sourceFile": "data/GSTR_9_Offline_Utility/GSTR-9 Offline Tool (v2.2).xlsm",
+    "sheet": "Master",
+    "crossCheck": "data/gst_returns_offline_tool/Section_wise_CSV_files/GSTR1/hsn.csv uses the same CODE-NAME form",
+    "note": "Codes and descriptions copied verbatim from the official tool. unitAliases are BillBanao's mapping of app units to codes, not law."
+  }
 }

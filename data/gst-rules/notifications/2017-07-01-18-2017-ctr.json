@@ -1,0 +1,100 @@
+{
+ "notification": "18/2017-CT(R)",
+ "issued": "2017-06-30",
+ "effectiveFrom": "2017-07-01",
+ "sourceFile": "data/CBIC/18-2017-CTR-eng.pdf",
+ "verificationStatus": "primary_verified",
+ "treatment": "encoded",
+ "reason": "Amends 1/2017-CT(R). 5 clause(s) applied (extracted from the text and checked).",
+ "clauses": [
+  "after S. No. 182 and the entries relating thereto, the following S. Nos. and entries shall be inserted, namely:-   “182A 3102 Mineral or chemical fertilisers, nitrogenous, other than those which are clearly not to be used as fertilizers 182B 3103 Mineral or ch",
+  "after S. No. 182 and the entries relating thereto, the following S. Nos. and entries shall be inserted, namely:-   “182A 3102 Mineral or chemical fertilisers, nitrogenous, other than those which are clearly not to be used as fertilizers 182B 3103 Mineral or ch",
+  "after S. No. 182 and the entries relating thereto, the following S. Nos. and entries shall be inserted, namely:-   “182A 3102 Mineral or chemical fertilisers, nitrogenous, other than those which are clearly not to be used as fertilizers 182B 3103 Mineral or ch",
+  "after S. No. 182 and the entries relating thereto, the following S. Nos. and entries shall be inserted, namely:-   “182A 3102 Mineral or chemical fertilisers, nitrogenous, other than those which are clearly not to be used as fertilizers 182B 3103 Mineral or ch",
+  "S. Nos. 66, 67, 68 and 69 and the entries relating thereto shall be omitted."
+ ],
+ "add": {
+  "taxRates": [
+   {
+    "id": "ctr1-2017-s1-182a",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "3102"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 5,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "Sch. I S.No. 182A: Mineral or chemical fertilisers, nitrogenous, other than those which are clearly not to be used as fertilizers"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr1-2017-s1-182b",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "3103"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 5,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "Sch. I S.No. 182B: Mineral or chemical fertilisers, phosphatic, other than those which are clearly not to be used as fertilizers"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr1-2017-s1-182c",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "3104"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 5,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "Sch. I S.No. 182C: Mineral or chemical fertilisers, potassic, other than those which are clearly not to be used as fertilizers"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr1-2017-s1-182d",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "3105"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 5,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "Sch. I S.No. 182D: Mineral or chemical fertilisers containing two or three of the fertilising elements nitrogen, phosphorus and potassium; other fertilisers; goods of this Chapter in tablets or similar forms or in packages of a gross weight not exceeding 10 kg; other than those which are clearly not to be used as fertilizers"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   }
+  ]
+ },
+ "end": {
+  "taxRates": [
+   "ctr1-2017-s2-66",
+   "ctr1-2017-s2-67",
+   "ctr1-2017-s2-68",
+   "ctr1-2017-s2-69"
+  ]
+ }
+}

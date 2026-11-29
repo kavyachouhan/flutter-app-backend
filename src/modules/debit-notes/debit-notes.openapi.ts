@@ -17,6 +17,7 @@ import {
   createDebitNoteBody,
   DEBIT_NOTE_REASONS,
   listDebitNotesQuery,
+  supplierNoteBody,
   voidDebitNoteBody,
 } from './debit-notes.schemas.js';
 
@@ -111,6 +112,24 @@ registry.registerPath({
   security: accessTokenSecurity,
   request: { params: z.object({ id: uuid }) },
   responses: { 200: jsonResponse('Note.', dataEnvelope(debitNote)), ...errorResponses() },
+});
+
+registry.registerPath({
+  method: 'patch',
+  path: '/v1/debit-notes/{id}/supplier-note',
+  tags: ['Debit notes'],
+  summary: 'Record the supplier’s credit note',
+  description:
+    'The number and date of the credit note the supplier issued against this debit note, so GSTR-2B can match it exactly. Send both as null to clear. Refused once the reversal is in a filed GSTR-3B.',
+  security: accessTokenSecurity,
+  request: {
+    params: z.object({ id: uuid }),
+    body: { content: { 'application/json': { schema: supplierNoteBody } } },
+  },
+  responses: {
+    200: jsonResponse('The debit note.', dataEnvelope(z.record(z.unknown()))),
+    ...errorResponses(404, 422),
+  },
 });
 
 registry.registerPath({

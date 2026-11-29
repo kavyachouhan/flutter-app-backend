@@ -1,0 +1,79 @@
+{
+ "notification": "12/2019-CT(R)",
+ "issued": "2019-07-31",
+ "effectiveFrom": "2019-08-01",
+ "sourceFile": "data/CBIC/12-2019-CTR-eng.pdf",
+ "verificationStatus": "primary_verified",
+ "treatment": "encoded",
+ "reason": "Amends 1/2017-CT(R). 4 clause(s) applied (extracted from the text and checked).",
+ "clauses": [
+  "after S. No. 234A and the entries relating thereto, the following S. No. and entries shall be inserted, namely: - “234B 8504 Charger or charging station for Electrically operated vehicles”;",
+  "after S. No. 242 and the entries relating thereto, the following S. No. and entries shall be inserted, namely: - “242A 87 Electrically operated vehicles, including two and three wheeled electric vehicles. Explanation .- For the purposes of this entry, “Electri",
+  "S. No. 206 and the entries relating thereto shall be omitted;",
+  "against S. No. 375, in the entry in column (3), after the word “inductors”, the words “, other than charger or charging station for Electrically operated vehicles” shall be inserted."
+ ],
+ "add": {
+  "taxRates": [
+   {
+    "id": "ctr1-2017-s1-234b",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "8504"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 5,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "Sch. I S.No. 234B: Charger or charging station for Electrically operated vehicles"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr1-2017-s1-242a",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "87"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 5,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "Sch. I S.No. 242A: Electrically operated vehicles, including two and three wheeled electric vehicles. Explanation .- For the purposes of this entry, Electrically operated vehicles means vehicles which are run solely on electrical energy derived from an external source or from one or more electrical batteries fitted to such road vehicles and shall include E- bicycles"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr1-2017-s3-375@12-2019",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "8504"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 18,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "Sch. III S.No. 375: Electrical transformers, static converters (for example, rectifiers) and inductors, other than charger or charging station for Electrically operated vehicles"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   }
+  ]
+ },
+ "end": {
+  "taxRates": [
+   "ctr1-2017-s2-206",
+   "ctr1-2017-s3-375@41-2017"
+  ]
+ }
+}
