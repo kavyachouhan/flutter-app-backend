@@ -1,0 +1,9 @@
+{
+ "notification": "15/2018-CT(R)",
+ "issued": "2018-07-26",
+ "effectiveFrom": "2018-07-27",
+ "sourceFile": "data/CBIC/15-2018-CTR-eng.pdf",
+ "verificationStatus": "primary_verified",
+ "treatment": "deferred",
+ "reason": "Reverse charge on services (13/2017-CT(R) chain). Its Table describes each category in words with the supplier and recipient (e.g. 'services supplied by a goods transport agency'), without SAC codes. A reverse-charge category in the rule set needs code prefixes, and choosing them would be inventing law, so this chain is not encoded; a description-based category type is needed first. First clause: \"(i) in the Table, after serial number 10 and the entries relating thereto, the following serial number and entries shall be inserted, namely: - (1) (2) (3) (4) “11 Services supplied by individual Direct Selling Agents (DSAs) other than a body corporate, partnership or limited liability partnership firm to bank or non-banking financial company (NBFCs). Individual Direct Selling Agents (DSAs) other than a body corporat\""
+}

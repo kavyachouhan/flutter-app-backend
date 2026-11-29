@@ -13,6 +13,7 @@
  * exactly the value they added rather than today's blended average.
  */
 import { env } from '../../config/env.js';
+import { allowedRatesForDate } from '../gst/rule-sets/rule-set-provider.js';
 import { withReadTransaction, withTransaction, type Tx } from '../../db/tx.js';
 import { reverseReceipt } from '../../domain/costing/moving-average.js';
 import { computeInvoice } from '../../domain/tax/engine.js';
@@ -35,7 +36,7 @@ import { stockRepository } from '../stock/stock.repository.js';
 import { suppliersRepository } from '../suppliers/suppliers.repository.js';
 import { tenantsRepository } from '../tenants/tenants.repository.js';
 import { debitNotesRepository, type DebitNoteLineInsert } from './debit-notes.repository.js';
-import type { CreateDebitNoteBody, ListDebitNotesQuery } from './debit-notes.schemas.js';
+import type { CreateDebitNoteBody, ListDebitNotesQuery, SupplierNoteBody } from './debit-notes.schemas.js';
 
 /**
  * The bill columns a return reads.
@@ -173,7 +174,17 @@ export async function createDebitNote(body: CreateDebitNoteBody) {
           };
         }),
       },
-      { allowedGstRates: env.GST_ALLOWED_RATES },
+      {
+        // A return reuses the bill's rates, so it is checked against the rules of the bill's date.
+        allowedGstRates: await allowedRatesForDate(
+          tx,
+          String(
+            (bill as unknown as { supplierInvoiceDate?: string | null; documentDate: string }).supplierInvoiceDate ??
+              (bill as unknown as { documentDate: string }).documentDate,
+          ).slice(0, 10),
+          env.GST_ALLOWED_RATES,
+        ),
+      },
     );
 
     const number = await numberForDocument(tx, {
@@ -368,6 +379,32 @@ export async function listDebitNotes(query: ListDebitNotesQuery) {
     ),
   );
   return buildPage(rows, page.limit, (row) => ({ k: row.documentDate, id: row.id }));
+}
+
+/**
+ * Records the supplier's credit note against our debit note, so GSTR-2B can match it exactly. Refused
+ * once the debit note's reversal is in a filed GSTR-3B.
+ */
+export function setSupplierNote(id: string, body: SupplierNoteBody) {
+  return withTransaction(async (tx) => {
+    const before = await debitNotesRepository.findHeader(tx, id, true);
+    if (!before) throw new NotFoundError('Debit note');
+    assertOutletAccess(before.outletId);
+    if (await gstr3bFiledForItc(tx, 'debit_note', id)) {
+      throw new UnprocessableError(
+        'The reversal on this debit note is already in a filed GSTR-3B.',
+        ErrorCode.CORRECTION_NOT_ALLOWED,
+      );
+    }
+    await debitNotesRepository.setSupplierNote(tx, id, body.supplierNoteNumber, body.supplierNoteDate);
+    await recordAudit(tx, {
+      action: 'debit_note.supplier_note_recorded',
+      entityType: 'debit_note',
+      entityId: id,
+      metadata: { ...body },
+    });
+    return loadNote(tx, id);
+  });
 }
 
 export async function voidDebitNote(id: string, reason: string) {

@@ -1,6 +1,8 @@
 import { z } from 'zod';
 import { clientId } from '../../lib/ids.js';
 import { pageQuery } from '../../lib/pagination.js';
+import { isOfficialUqc } from '../../domain/gst/uqc.js';
+import { uqcReference } from '../gst/uqc-reference.js';
 import {
   booleanQuery,
   gstRate,
@@ -34,6 +36,16 @@ const itemFields = {
   taxRatePercent: gstRate,
   cessRatePercent: z.number().nonnegative().optional(),
   unit: nonEmpty,
+  /**
+   * Unit Quantity Code for GST returns (GSTR-1 Table 12), from the official list in
+   * `data/gst-rules/base.json`. Null means "work it out from `unit`".
+   */
+  uqc: z
+    .string()
+    .transform((v) => v.trim().toUpperCase())
+    .refine((v) => isOfficialUqc(uqcReference(), v), { message: 'Not an official unit quantity code (UQC).' })
+    .nullable()
+    .optional(),
   mrp: paise.nullable().optional(),
   salePrice: paise,
   /** Object key from `/uploads/sign` with kind `item_image`; null removes the photo. */

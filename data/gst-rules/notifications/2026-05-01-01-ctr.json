@@ -1,0 +1,104 @@
+{
+ "notification": "01/2026-CT(R)",
+ "issued": "2026-04-30",
+ "effectiveFrom": "2026-05-01",
+ "sourceFile": "data/CBIC/CTR-E-updated.pdf",
+ "verificationStatus": "primary_verified",
+ "treatment": "encoded",
+ "reason": "Substitutes the tariff items in column (2) of Sch I S.No. 150, 151 and Sch III S.No. 2, 3 (beverages).",
+ "clauses": [
+  "(a)(i) Sch I S. No. 150, column (2): \"2202 99 21, 2202 99 29\"",
+  "(a)(ii) Sch I S. No. 151, column (2): \"22029931, 22029939\"",
+  "(b)(i) Sch III S. No. 2, column (2): \"2202 91 00, 2202 99 91, 2202 99 99\"",
+  "(b)(ii) Sch III S. No. 3, column (2): \"2202 99 91, 2202 99 99\""
+ ],
+ "add": {
+  "taxRates": [
+   {
+    "id": "ctr9-2025-s1-150@01-2026",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "22029921",
+      "22029929"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 5,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "Sch. I S.No. 150: Fruit pulp or fruit juice based drinks [other than Carbonated Beverages of Fruit Drink or Carbonated Beverages with Fruit Juice]"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr9-2025-s1-151@01-2026",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "22029931",
+      "22029939"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 5,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "Sch. I S.No. 151: Beverages containing milk"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr9-2025-s3-2@01-2026",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "22029100",
+      "22029991",
+      "22029999"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 40,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "Sch. III S.No. 2: Other non-alcoholic beverages [other than those specified in Schedule I of this notification]"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr9-2025-s3-3@01-2026",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "22029991",
+      "22029999"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 40,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "Sch. III S.No. 3: Caffeinated Beverages"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   }
+  ]
+ },
+ "end": {
+  "taxRates": [
+   "ctr9-2025-s1-150",
+   "ctr9-2025-s1-151",
+   "ctr9-2025-s3-2",
+   "ctr9-2025-s3-3"
+  ]
+ }
+}

@@ -1,0 +1,64 @@
+{
+ "notification": "06/2021-CT(R)",
+ "issued": "2021-09-30",
+ "effectiveFrom": "2021-10-01",
+ "sourceFile": "data/CBIC/06-2021-CTR-eng.pdf",
+ "verificationStatus": "primary_verified",
+ "treatment": "encoded",
+ "reason": "Amends 11/2017-CT(R). Rate effect at heading level: +2 / -3 candidates from 6 rate clause(s); 9 text-only clause fragment(s) (descriptions, conditions, Explanations) change no rate.",
+ "clauses": [
+  "item (i) and the entries relating thereto in columns (3), (4) and (5) shall be omitted",
+  "for item (ii) and the entries relating thereto in columns (3), (4) and (5), the following entries shall be substituted, namely:-   “(ii) Temporary or permanent transfer or permitting the use or enjoym",
+  "after item (ic) and the entries relating thereto in columns (3), (4) and (5), the following entries shall be inserted, namely:-   “(ica) Services by way of job work in relation to manufacture of alcoh",
+  "item (i) and the entries relating thereto in columns (3), (4) and (5) shall be omitted",
+  "for item (ii) and the entries relating thereto in columns (3), (4) and (5), the following entries shall be substituted, namely:-   “Other manufacturing services; publishing, printing and reproduction ",
+  "against serial number 34, for items (iii) and (iiia) and the entries relating thereto in columns (3), (4) and (5), following items and entries shall be substituted, namely:-   “(iii) Services by way o"
+ ],
+ "add": {
+  "taxRates": [
+   {
+    "id": "ctr11-2017-26---r9@06-2021",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9988"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 18.0,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "11/2017 S.No. 26 item (-): (inserted by 06/2021-CT(R))"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr11-2017-27---r9@06-2021",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9989"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 18.0,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "11/2017 S.No. 27 item (-): (substituted by 06/2021-CT(R))"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   }
+  ]
+ },
+ "end": {
+  "taxRates": [
+   "ctr11-2017-17-i-r6",
+   "ctr11-2017-27-i-r6@20-2017",
+   "ctr11-2017-27-ii-r9@20-2017"
+  ]
+ }
+}

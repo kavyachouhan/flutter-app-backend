@@ -3,6 +3,7 @@
  * their export in the IMS Offline Utility format, the ECRRS / RCM statement balances, and each
  * document's credit history.
  */
+import { imsWarnings } from '../../../domain/gst/ims-warnings.js';
 import { withReadTransaction, withTransaction, type Tx } from '../../../db/tx.js';
 import { requireAuthContext } from '../../../lib/context.js';
 import { ErrorCode, NotFoundError, UnprocessableError } from '../../../lib/errors.js';
@@ -223,7 +224,29 @@ export function recordImsActions(body: RecordImsActionsBody) {
       entityId: null,
       metadata: { gstin: body.gstin, count: body.actions.length },
     });
-    return { recorded: body.actions.length };
+    // Warnings from GSTN's IMS FAQs (never blocking). The record's GSTR-2B period decides which
+    // rules apply, so it is read from the import the row came from.
+    const rowIds = body.actions.flatMap((a) => (a.gstr2bInvoiceId ? [a.gstr2bInvoiceId] : []));
+    const periods = new Map(
+      (rowIds.length === 0
+        ? []
+        : await tx.many<{ id: string; period: string }>(
+            `SELECT i.id, m.period_year || '-' || lpad(m.period_month::text, 2, '0') AS period
+               FROM gstr2b_invoices i JOIN gstr2b_imports m ON m.id = i.import_id
+              WHERE i.id = ANY($1::uuid[])`,
+            [rowIds],
+          )
+      ).map((r) => [r.id, r.period]),
+    );
+    const warnings = imsWarnings(
+      body.actions.map((a) => ({
+        section: a.section,
+        action: a.action,
+        documentNumber: a.documentNumber,
+        twoBPeriod: a.gstr2bInvoiceId ? (periods.get(a.gstr2bInvoiceId) ?? null) : null,
+      })),
+    );
+    return { recorded: body.actions.length, warnings };
   });
 }
 

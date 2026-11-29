@@ -1,0 +1,40 @@
+{
+ "notification": "21/2021-CT(R)",
+ "issued": "2021-12-31",
+ "effectiveFrom": "2022-01-01",
+ "sourceFile": "data/CBIC/notfctn-21-2021-cgst-rate.pdf",
+ "verificationStatus": "primary_verified",
+ "treatment": "encoded",
+ "reason": "Amends 1/2017-CT(R). 2 clause(s) applied (extracted from the text and checked).",
+ "clauses": [
+  "S. No. 225 and the entries relating thereto shall be omitted; b.",
+  "after S. No. 171 and the entries relating thereto, the following S. No. and entries shall be inserted, namely: - “171A1 64 Footwear of sale value not exceeding Rs.1000 per pair.”"
+ ],
+ "add": {
+  "taxRates": [
+   {
+    "id": "ctr1-2017-s2-171a1",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "64"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 12,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "Sch. II S.No. 171A1: Footwear of sale value not exceeding Rs.1000 per pair"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   }
+  ]
+ },
+ "end": {
+  "taxRates": [
+   "ctr1-2017-s1-225@24-2018"
+  ]
+ }
+}

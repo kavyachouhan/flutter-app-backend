@@ -1,0 +1,9 @@
+{
+ "notification": "05/2019-CT(R)",
+ "issued": "2019-03-29",
+ "effectiveFrom": "2019-04-01",
+ "sourceFile": "data/CBIC/05-2019-CTR-eng.pdf",
+ "verificationStatus": "primary_verified",
+ "treatment": "deferred",
+ "reason": "Reverse charge on services (13/2017-CT(R) chain). Its Table describes each category in words with the supplier and recipient (e.g. 'services supplied by a goods transport agency'), without SAC codes. A reverse-charge category in the rule set needs code prefixes, and choosing them would be inventing law, so this chain is not encoded; a description-based category type is needed first. First clause: \"(i) in the Table, after serial number 5A and the entries relating thereto, the following serial number and entries shall be inserted, namely: - (1) (2) (3) (4) “5B Services supplied by any person by way of transfer of development rights or Floor Space Index (FSI) (including additional FSI) for construction of a project by a promoter. Any person Promoter. 5C Long term lease of land (30 years or more) by any person aga\""
+}

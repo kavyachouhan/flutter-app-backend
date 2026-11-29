@@ -21,9 +21,10 @@ import {
   type EntityFacts,
   type HsnRequirement,
 } from '../../domain/gst/entity.js';
-import { selectRuleSet, type GstRuleSet, type IsoDate } from '../../domain/gst/rule-set.js';
+import { selectRuleSet, type IsoDate } from '../../domain/gst/rule-set.js';
 import type { Tx } from '../../db/tx.js';
 import { ErrorCode, UnprocessableError } from '../../lib/errors.js';
+import { thresholdRuleSets } from '../gst/rule-sets/rule-set-provider.js';
 import { gstRepository } from '../gst/gst.repository.js';
 
 /** ₹5 crore, in paise: Notification 78/2020-CT. */
@@ -65,13 +66,12 @@ export async function hsnRequirementFor(
     turnover: await gstRepository.turnoverRecords(tx),
   };
   try {
-    const versions = await tx.many<GstRuleSet>(
-      `SELECT version, to_char(effective_from, 'YYYY-MM-DD') AS "effectiveFrom", revision,
-              supersedes, status, content
-         FROM gst_rule_sets WHERE status = 'published'`,
-    );
+    // Cached published versions (loading them per bill is tens of MB since the rates were encoded).
+    const versions = await thresholdRuleSets(tx);
     return hsnRequirement(entity, documentDate, buyerClass, selectRuleSet(documentDate, versions));
   } catch {
+    // The HSN-digit threshold (78/2020-CT) is not in the rule set yet, so evaluation fails and the
+    // notified ₹5 crore figure below applies; see GST_PENDING section 1.
     // No usable rule set: the notified threshold, same rule.
     const preceding = resolvedTurnover(entity, statutoryFyStartYear(documentDate) - 1);
     if (preceding !== null && preceding > HSN_6_DIGIT_TURNOVER_PAISE) {

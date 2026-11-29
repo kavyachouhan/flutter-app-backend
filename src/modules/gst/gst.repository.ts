@@ -182,6 +182,71 @@ export const gstRepository = {
     return true;
   },
 
+  /**
+   * Appends the period's current filed state to its snapshot chain. A GSTR-1A snapshot links to the
+   * filed GSTR-1 of the same period, so the chain shows the original and what changed it.
+   */
+  async insertFiledSnapshot(tx: Tx, periodId: string, userId: string): Promise<string> {
+    const row = await tx.one<{ id: string }>(
+      `WITH p AS (SELECT * FROM gst_return_periods WHERE id = $1),
+            prev AS (
+              SELECT s.id FROM gst_return_snapshots s, p
+               WHERE s.return_period_id = p.id
+               ORDER BY s.created_at DESC, s.id DESC LIMIT 1),
+            gstr1 AS (
+              SELECT s.id FROM gst_return_snapshots s
+                JOIN gst_return_periods q ON q.id = s.return_period_id, p
+               WHERE p.return_type = 'gstr1a' AND q.gstin = p.gstin AND q.return_type = 'gstr1'
+                 AND q.status = 'filed' AND q.period_from = p.period_from
+               ORDER BY s.created_at DESC, s.id DESC LIMIT 1)
+       INSERT INTO gst_return_snapshots (id, tenant_id, return_period_id, kind, gstin, return_type,
+                                         period_year, period_month, workings, total_taxable,
+                                         total_tax, arn, filed_at, filed_by, supersedes_id, created_by)
+       SELECT gen_random_uuid(), p.tenant_id, p.id,
+              CASE WHEN p.return_type = 'gstr1a' THEN 'gstr1a' ELSE 'filed' END,
+              p.gstin, p.return_type, p.period_year, p.period_month, p.workings, p.total_taxable,
+              p.total_tax, p.arn, p.filed_at, p.filed_by,
+              COALESCE((SELECT id FROM prev), (SELECT id FROM gstr1)), $2
+         FROM p
+       RETURNING id`,
+      [periodId, userId],
+    );
+    if (!row) throw new Error(`return period ${periodId} not found for its snapshot`);
+    return row.id;
+  },
+
+  /** Reopens a filed period (refusals and side effects are in app.reopen_gst_period, 0058). */
+  async reopen(tx: Tx, periodId: string, userId: string, reason: string): Promise<string> {
+    const row = await tx.one<{ id: string }>(`SELECT app.reopen_gst_period($1, $2, $3) AS id`, [
+      periodId,
+      userId,
+      reason,
+    ]);
+    if (!row) throw new Error('app.reopen_gst_period returned nothing');
+    return row.id;
+  },
+
+  /** The snapshot chain of a period, newest first. */
+  snapshots(tx: Tx, periodId: string) {
+    return tx.many<{
+      id: string;
+      kind: string;
+      arn: string | null;
+      totalTaxable: string | null;
+      totalTax: string | null;
+      filedAt: Date | null;
+      supersedesId: string | null;
+      reason: string | null;
+      createdAt: Date;
+    }>(
+      `SELECT id, kind, arn, total_taxable AS "totalTaxable", total_tax AS "totalTax",
+              filed_at AS "filedAt", supersedes_id AS "supersedesId", reason, created_at AS "createdAt"
+         FROM gst_return_snapshots WHERE return_period_id = $1
+        ORDER BY created_at DESC, id DESC`,
+      [periodId],
+    );
+  },
+
   async markFiled(
     tx: Tx,
     id: string,

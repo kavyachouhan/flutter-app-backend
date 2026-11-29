@@ -1,0 +1,9 @@
+{
+ "notification": "07/2025-CT(R)",
+ "issued": "2025-01-16",
+ "effectiveFrom": "2025-01-16",
+ "sourceFile": "data/CBIC/ctr07-2025.pdf",
+ "verificationStatus": "primary_verified",
+ "treatment": "deferred",
+ "reason": "Reverse charge on services (13/2017-CT(R) chain). Its Table describes each category in words with the supplier and recipient (e.g. 'services supplied by a goods transport agency'), without SAC codes. A reverse-charge category in the rule set needs code prefixes, and choosing them would be inventing law, so this chain is not encoded; a description-based category type is needed first. First clause: \"in the Table,- (A) against serial number 4, in column (3), after the words “Any person”, the words “other than a body corporate” shall be inserted. (B) against serial number 5AB, in column (4), after the words “Any registered person”, the words “other than a person who has opted to pay tax under composition levy” shall be inserted. [F.No. 190354/2/2025-TO (TRU-II)] (Md. Adil Ashraf) Under Secretary to the Government \" Date: no in-force clause: in force from the date of issue and publication."
+}

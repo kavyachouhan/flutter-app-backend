@@ -1,0 +1,9 @@
+{
+ "notification": "09/2024-CT(R)",
+ "issued": "2024-10-08",
+ "effectiveFrom": "2024-10-10",
+ "sourceFile": "data/CBIC/CTR-09-2024.pdf",
+ "verificationStatus": "primary_verified",
+ "treatment": "deferred",
+ "reason": "Reverse charge on services (13/2017-CT(R) chain). Its Table describes each category in words with the supplier and recipient (e.g. 'services supplied by a goods transport agency'), without SAC codes. A reverse-charge category in the rule set needs code prefixes, and choosing them would be inventing law, so this chain is not encoded; a description-based category type is needed first. First clause: \"in the Table, after serial number 5AA and the entries relating thereto, the following serial number and entries relating thereto in columns (2), (3) and (4) shall be inserted, namely: - (1) (2) (3) (4) “5AB Service by way of renting of any property other than residential dwelling. Any unregistered person Any registered person.” 2. This notification shall come into force with effect from the 10th day of October, 2024.\""
+}

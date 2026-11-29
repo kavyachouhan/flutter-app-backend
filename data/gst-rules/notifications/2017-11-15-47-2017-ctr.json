@@ -1,0 +1,40 @@
+{
+ "notification": "47/2017-CT(R)",
+ "issued": "2017-11-14",
+ "effectiveFrom": "2017-11-15",
+ "sourceFile": "data/CBIC/47-2017-CTR-eng.pdf",
+ "verificationStatus": "primary_verified",
+ "treatment": "encoded",
+ "reason": "Amends 12/2017-CT(R). Heading-level effect: +1 / -1 exempt candidates from 2 serial clause(s); other clauses edit descriptions or conditions only.",
+ "clauses": [
+  "the serial number 11B and the entries relating thereto, shall be omitted",
+  "after serial number 79 and the entries relating thereto, the following serial number and entries shall be inserted namely: - (1) (2)   “79A Heading 9996 Services by way of admission to a protected mon"
+ ],
+ "add": {
+  "taxRates": [
+   {
+    "id": "ctr12-2017-79a@47-2017",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9996"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "12/2017 S.No. 79A: (inserted by 47/2017-CT(R))"
+    },
+    "exemptionBasis": "S.No. 79A of the Table to 12/2017-CT(R) as amended by 47/2017-CT(R)",
+    "rcmCategoryCode": null
+   }
+  ]
+ },
+ "end": {
+  "taxRates": [
+   "ctr12-2017-11b@21-2017"
+  ]
+ }
+}

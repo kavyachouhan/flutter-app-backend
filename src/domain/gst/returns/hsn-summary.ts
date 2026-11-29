@@ -160,7 +160,7 @@ export function buildHsnSales(
       severity: 'warning',
       code: 'uqc_missing',
       count: missingUqc,
-      message: `${missingUqc} line(s) have no unit quantity code; "OTH" is used.`,
+      message: `${missingUqc} line(s) have a unit that is not an official unit quantity code (UQC) and maps to none; "OTH" is used. Set the item's UQC, or use a unit such as pc, kg, l or box.`,
     });
   }
 

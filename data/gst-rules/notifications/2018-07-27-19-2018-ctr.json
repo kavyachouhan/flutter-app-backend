@@ -1,0 +1,178 @@
+{
+ "notification": "19/2018-CT(R)",
+ "issued": "2018-07-26",
+ "effectiveFrom": "2018-07-27",
+ "sourceFile": "data/CBIC/19-2018-CTR-eng.pdf",
+ "verificationStatus": "primary_verified",
+ "treatment": "encoded",
+ "reason": "Amends 2/2017-CT(R). 9 clause(s) applied (extracted from the text and checked).",
+ "clauses": [
+  "after S. No. 92 and the entries relating thereto, the following S. No. and the entries shall be inserted, namely: - “92A 1401 Sal leaves, siali leaves, sisal leaves, sabai grass”;",
+  "after S. No. 93A and the entries relating thereto, the following S. No. and the entries shall be inserted, namely: - “93B 1404 90 90 Vegetable materials, for manufacture of jhadoo or broom sticks”;",
+  "for S. No. 102A and entries relating thereto, the following shall be substituted, namely: - “102A 2306 De-oiled rice bran Explanation: The exemption applies to de-oiled rice bran falling under heading 2306 with effect from 25th January, 2018”;",
+  "after S. No. 114 and the entries relating thereto, the following S. Nos. and the entries shall be inserted, namely: - “114A 44 or 68 Deities made of stone, marble or wood 114B 46 Khali Dona; Goods made of sal leaves, siali leaves, sisal leaves, sabai grass, in",
+  "after S. No. 114 and the entries relating thereto, the following S. Nos. and the entries shall be inserted, namely: - “114A 44 or 68 Deities made of stone, marble or wood 114B 46 Khali Dona; Goods made of sal leaves, siali leaves, sisal leaves, sabai grass, in",
+  "for S. No. 117 and the entries relating thereto, the following shall be substituted, namely:- “117 48 or 4907 or 71 Rupee notes or coins when sold to Reserve Bank of India or the Government of India”;",
+  "after S. No. 132 and the entries relating thereto, the following S. No. and the entries shall be inserted, namely: - “132A 53 Coir pith compost other than those put up in unit container and, - (a) bearing a registered brand name; or (b) bearing a brand name on",
+  "after S. No. 146 and the entries relating thereto, the following S. No. and the entries shall be inserted, namely: - “146A 9619 00 10 or 9619 00 20 Sanitary towels (pads) or sanitary napkins; tampons”;",
+  "after S. No. 151 and the entries relating thereto, the following S. No. and the entries shall be inserted, namely: - “152 Any Chapter except 71 Rakhi (other than those made of goods falling under Chapter 71)”. [no tariff code: not encoded]"
+ ],
+ "add": {
+  "taxRates": [
+   {
+    "id": "ctr2-2017-92a",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "1401"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 92A: Sal leaves, siali leaves, sisal leaves, sabai grass"
+    },
+    "exemptionBasis": "S.No. 92A, Schedule to Notif. 2/2017-CT(R) as amended by 19/2018-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-93b",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "14049090"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 93B: Vegetable materials, for manufacture of jhadoo or broom sticks"
+    },
+    "exemptionBasis": "S.No. 93B, Schedule to Notif. 2/2017-CT(R) as amended by 19/2018-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-102a@19-2018",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "2306"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 102A: De-oiled rice bran Explanation: The exemption applies to de-oiled rice bran falling under heading 2306 with effect from 25th January, 2018"
+    },
+    "exemptionBasis": "S.No. 102A, Schedule to Notif. 2/2017-CT(R) as amended by 19/2018-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-114a",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "44",
+      "68"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 114A: Deities made of stone, marble or wood"
+    },
+    "exemptionBasis": "S.No. 114A, Schedule to Notif. 2/2017-CT(R) as amended by 19/2018-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-114b",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "46"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 114B: Khali Dona; Goods made of sal leaves, siali leaves, sisal leaves, sabai grass, including sabai grass rope"
+    },
+    "exemptionBasis": "S.No. 114B, Schedule to Notif. 2/2017-CT(R) as amended by 19/2018-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-117@19-2018",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "48",
+      "4907",
+      "71"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 117: Rupee notes or coins when sold to Reserve Bank of India or the Government of India"
+    },
+    "exemptionBasis": "S.No. 117, Schedule to Notif. 2/2017-CT(R) as amended by 19/2018-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-132a",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "53"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 132A: Coir pith compost other than those put up in unit container and, - (a) bearing a registered brand name; or (b) bearing a brand name on which an actionable claim or enforceable right in a court of law is available [other than those where any actionable claim or enforceable right in respect of such brand name has been foregone voluntarily, subject to the conditions as in the ANNEXURE I]"
+    },
+    "exemptionBasis": "S.No. 132A, Schedule to Notif. 2/2017-CT(R) as amended by 19/2018-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-146a",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "96190010",
+      "96190020"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 146A: Sanitary towels (pads) or sanitary napkins; tampons"
+    },
+    "exemptionBasis": "S.No. 146A, Schedule to Notif. 2/2017-CT(R) as amended by 19/2018-CT(R)",
+    "rcmCategoryCode": null
+   }
+  ]
+ },
+ "end": {
+  "taxRates": [
+   "ctr2-2017-102a@07-2018",
+   "ctr2-2017-117"
+  ]
+ }
+}

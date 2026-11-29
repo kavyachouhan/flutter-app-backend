@@ -1,0 +1,34 @@
+{
+ "notification": "05/2020-CT(R)",
+ "issued": "2020-10-16",
+ "effectiveFrom": "2020-10-16",
+ "sourceFile": "data/CBIC/05-2020-CTR-eng.pdf",
+ "verificationStatus": "primary_verified",
+ "treatment": "encoded",
+ "reason": "Amends 12/2017-CT(R). Heading-level effect: +1 / -0 exempt candidates from 1 serial clause(s); other clauses edit descriptions or conditions only. Date: no in-force clause: in force from the date of issue and publication. 4/2020-CT(R) (30.09.2020), the amendment before this one, is held only as a scan without text: whatever it inserted or omitted is not applied.",
+ "clauses": [
+  "after serial number 19B: \"19C 9965 Satellite launch services ...\""
+ ],
+ "add": {
+  "taxRates": [
+   {
+    "id": "ctr12-2017-19c@05-2020",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9965"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "12/2017 S.No. 19C: Satellite launch services supplied by ISRO, Antrix Corporation Limited or NewSpace India Limited"
+    },
+    "exemptionBasis": "S.No. 19C of the Table to 12/2017-CT(R) as amended by 05/2020-CT(R)",
+    "rcmCategoryCode": null
+   }
+  ]
+ }
+}

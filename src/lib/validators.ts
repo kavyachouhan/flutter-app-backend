@@ -1,6 +1,5 @@
 /** Reusable Zod fields. Formats here are defined by GST law or ISO standards. */
 import { z } from 'zod';
-import { env } from '../config/env.js';
 import { isGstinValid } from '../domain/gst/gstin.js';
 
 export const nonEmpty = z.string().trim().min(1);
@@ -66,10 +65,17 @@ export const signedPaise = safeInt;
 export const quantity = safeInt.refine((v) => v > 0, 'must be positive');
 export const signedQuantity = safeInt.refine((v) => v !== 0, 'cannot be zero');
 
+/**
+ * The shape of a GST rate. Whether it is notified depends on the date: documents are checked by the
+ * tax engine against the rule set of their date (`allowedRatesForDate`), and catalogue items against
+ * every rate the rule set has ever allowed (`assertCatalogueRate`). With no rule set published, both
+ * use the configured GST_ALLOWED_RATES list.
+ */
 export const gstRate = z
   .number()
   .nonnegative()
-  .refine((v) => env.GST_ALLOWED_RATES.has(v), 'is not a notified GST rate');
+  .max(100)
+  .refine((v) => Number.isInteger(Math.round(v * 1000)) && Math.abs(v * 1000 - Math.round(v * 1000)) < 1e-6, 'has more than three decimals');
 
 export const isoDate = z
   .string()

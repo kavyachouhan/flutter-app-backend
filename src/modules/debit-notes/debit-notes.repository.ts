@@ -2,6 +2,7 @@ import type { Tx } from '../../db/tx.js';
 import { jsonParam } from '../../db/sql.js';
 import type { SupplyCategory, TaxInvoiceResult } from '../../domain/tax/types.js';
 import type { Cursor } from '../../lib/pagination.js';
+import { withUqc } from '../gst/uqc-reference.js';
 
 export interface DebitNoteHeaderInsert {
   /** Copied from the bill: a return reverses it as it was. */
@@ -86,6 +87,7 @@ export interface ReturnableLineRow {
 const HEADER_COLUMNS = `
   d.id, d.outlet_id AS "outletId", d.supplier_id AS "supplierId",
   d.purchase_bill_id AS "purchaseBillId", d.original_document_number AS "originalDocumentNumber",
+  d.supplier_note_number AS "supplierNoteNumber", d.supplier_note_date AS "supplierNoteDate",
   d.series_id AS "seriesId", d.sequence_no AS "sequenceNo", d.document_number AS "documentNumber",
   d.document_date AS "documentDate", d.fy_start_year AS "fyStartYear",
   d.supplier_gstin AS "supplierGstin", d.supplier_state_code AS "supplierStateCode",
@@ -208,6 +210,13 @@ export const debitNotesRepository = {
     );
   },
 
+  async setSupplierNote(tx: Tx, id: string, number: string | null, date: string | null): Promise<void> {
+    await tx.query(
+      `UPDATE debit_notes SET supplier_note_number = $2, supplier_note_date = $3, updated_at = now() WHERE id = $1`,
+      [id, number, date],
+    );
+  },
+
   async insertLines(
     tx: Tx,
     noteId: string,
@@ -219,19 +228,23 @@ export const debitNotesRepository = {
       `INSERT INTO debit_note_lines (id, tenant_id, debit_note_id, purchase_bill_line_id, outlet_id,
          document_date, line_no, item_id, item_name, hsn_code, unit, quantity, unit_price,
          gross_amount, line_discount, taxable_amount, tax_rate_percent, cess_rate_percent,
-         cgst, sgst, igst, cess, line_total, effective_unit_cost, supply_category)
+         cgst, sgst, igst, cess, line_total, effective_unit_cost, supply_category, uqc)
        SELECT l.id, app.current_tenant_id(), $1, l."purchaseBillLineId", $2, $3, l."lineNo",
               l."itemId", l."itemName", l."hsnCode", l.unit, l.quantity, l."unitPrice",
               l."grossAmount", l."lineDiscount", l."taxableAmount", l."taxRatePercent",
               l."cessRatePercent", l.cgst, l.sgst, l.igst, l.cess, l."lineTotal",
-              l."effectiveUnitCost", l."supplyCategory"
+              l."effectiveUnitCost", l."supplyCategory",
+              -- A note reports in the unit of the bill line it corrects.
+              COALESCE(ol.uqc, it.uqc, l.uqc)
        FROM jsonb_to_recordset($4::jsonb) AS l(
          id uuid, "purchaseBillLineId" uuid, "lineNo" int, "itemId" uuid, "itemName" text,
          "hsnCode" text, unit text, quantity bigint, "unitPrice" bigint, "grossAmount" bigint,
          "lineDiscount" bigint, "taxableAmount" bigint, "taxRatePercent" numeric,
          "cessRatePercent" numeric, cgst bigint, sgst bigint, igst bigint, cess bigint,
-         "lineTotal" bigint, "effectiveUnitCost" bigint, "supplyCategory" text)`,
-      [noteId, outletId, documentDate, JSON.stringify(lines)],
+         "lineTotal" bigint, "effectiveUnitCost" bigint, "supplyCategory" text, uqc text)
+       LEFT JOIN purchase_bill_lines ol ON ol.id = l."purchaseBillLineId"
+       LEFT JOIN items it ON it.id = l."itemId"`,
+      [noteId, outletId, documentDate, JSON.stringify(withUqc(lines))],
     );
   },
 

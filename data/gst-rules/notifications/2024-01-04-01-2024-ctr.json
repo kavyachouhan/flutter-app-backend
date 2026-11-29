@@ -1,0 +1,63 @@
+{
+ "notification": "01/2024-CT(R)",
+ "issued": "2024-01-03",
+ "effectiveFrom": "2024-01-04",
+ "sourceFile": "data/CBIC/01-2024-CTR-Eng.pdf",
+ "verificationStatus": "primary_verified",
+ "treatment": "encoded",
+ "reason": "Amends 1/2017-CT(R). 2 clause(s) applied (extracted from the text and checked).",
+ "clauses": [
+  "against S. No. 165, in column (2), for the entry, the entry “2711 12 00, 2711 13 00, 2711 19 10” shall be substituted;",
+  "against S. No. 165A, in column (2), for the entry, the entry “2711 12 00, 2711 13 00, 2711 19 10” shall be substituted;"
+ ],
+ "add": {
+  "taxRates": [
+   {
+    "id": "ctr1-2017-s1-165@01-2024",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "27111200",
+      "27111300",
+      "27111910"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 5,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "Sch. I S.No. 165: Liquefied Propane and Butane mixture, Liquefied Propane, Liquefied Butane and Liquefied Petroleum Gases (LPG) for supply to non-domestic exempted category (NDEC) customers by the Indian Oil Corporation Limited, Hindustan petroleum Corporation Limited or Bharat Petroleum Corporation Limited."
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr1-2017-s1-165a@01-2024",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "27111200",
+      "27111300",
+      "27111910"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 5,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "Sch. I S.No. 165A: Liquefied Propane and Butane mixture, Liquefied Propane, Liquefied Butane and Liquefied Petroleum Gases (LPG) for supply to household domestic consumers"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   }
+  ]
+ },
+ "end": {
+  "taxRates": [
+   "ctr1-2017-s1-165@06-2018",
+   "ctr1-2017-s1-165a"
+  ]
+ }
+}

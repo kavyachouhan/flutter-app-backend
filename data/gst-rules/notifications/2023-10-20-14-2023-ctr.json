@@ -1,0 +1,9 @@
+{
+ "notification": "14/2023-CT(R)",
+ "issued": "2023-10-19",
+ "effectiveFrom": "2023-10-20",
+ "sourceFile": "data/CBIC/14-2023-CTR-eng.pdf",
+ "verificationStatus": "primary_verified",
+ "treatment": "deferred",
+ "reason": "Reverse charge on services (13/2017-CT(R) chain). Its Table describes each category in words with the supplier and recipient (e.g. 'services supplied by a goods transport agency'), without SAC codes. A reverse-charge category in the rule set needs code prefixes, and choosing them would be inventing law, so this chain is not encoded; a description-based category type is needed first. First clause: \"in the Table, - (i) against serial number 5, in column (2), in item (2), in sub-item (i), after the words “Department of Posts”, the words and brackets “and the Ministry of Railways (Indian Railways)”shall be inserted; (ii) against serial number 5A, in column (2), after the words “Services supplied by the Central Government”, the words and brackets “[excluding the Ministry of Railways (Indian Railways)]” shall be ins\""
+}

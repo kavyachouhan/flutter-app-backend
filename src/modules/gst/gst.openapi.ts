@@ -16,6 +16,7 @@ import {
   createGstr2bImportBody,
   createPeriodBody,
   filePeriodBody,
+  reopenPeriodBody,
   ITC_CATEGORIES,
   ITC_STATES,
   itcRegisterQuery,
@@ -75,14 +76,28 @@ registry.registerPath({
   method: 'get',
   path: '/v1/gst/rule-sets',
   tags: ['GST'],
-  summary: 'Published GST rule sets',
+  summary: 'Published GST rule set versions',
   description:
-    'Dated, complete snapshots of the GST rules, including withdrawn ones so a device can drop them. Pass `since` (the latest `changedAt` held) to fetch only what changed. A device selects by date: latest effectiveFrom on or before it, then highest revision.',
+    'The dated versions of the GST rules, including withdrawn ones so a device can drop them, without their content (about 1 MB each). Pass `since` (the latest `changedAt` held) to fetch only what changed. A device selects by date: latest effectiveFrom on or before it, then highest revision, and reads that one from `/v1/gst/rule-sets/{version}`.',
   security: accessTokenSecurity,
   request: { query: z.object({ since: z.string().datetime({ offset: true }).optional() }) },
   responses: {
     200: jsonResponse('Rule set versions.', dataEnvelope(z.array(z.record(z.unknown())))),
     ...errorResponses(401),
+  },
+});
+
+registry.registerPath({
+  method: 'get',
+  path: '/v1/gst/rule-sets/{version}',
+  tags: ['GST'],
+  summary: 'One GST rule set version in full',
+  description: 'A published or withdrawn version with its content. Versions never change, so keep it.',
+  security: accessTokenSecurity,
+  request: { params: z.object({ version: z.string() }) },
+  responses: {
+    200: jsonResponse('The version.', dataEnvelope(z.record(z.unknown()))),
+    ...errorResponses(401, 404),
   },
 });
 
@@ -208,6 +223,8 @@ const match = registry.register(
     matchType: z.enum(MATCH_TYPES),
     gstr2bInvoiceId: uuid.nullable(),
     purchaseBillId: uuid.nullable(),
+    debitNoteId: uuid.nullable().openapi({ description: 'Our debit note a supplier credit note matched.' }),
+    portalDocumentType: z.string().nullable(),
     differences: z.record(z.unknown()).nullable(),
     taxDifference: paise.openapi({
       description: 'Signed. Positive means the portal shows more tax than the books do.',
@@ -436,8 +453,8 @@ registry.registerPath({
     '',
     '**Nothing here files anything on the shop’s behalf.** The figures are the shop’s own',
     'declaration, so this step is always an explicit action by a person: it requires',
-    '`confirm: true`, refuses a period that has not been prepared and reviewed, and cannot be',
-    'undone.',
+    '`confirm: true` and refuses a period that has not been prepared and reviewed. The filed state',
+    'is kept as a snapshot. Only an owner can reopen it (`/reopen`).',
   ].join('\n'),
   security: accessTokenSecurity,
   request: {
@@ -447,6 +464,64 @@ registry.registerPath({
   responses: {
     200: jsonResponse('Filed.', dataEnvelope(returnPeriod)),
     ...errorResponses(409),
+  },
+});
+
+registry.registerPath({
+  method: 'post',
+  path: '/v1/gst/periods/{id}/reopen',
+  tags: ['GST'],
+  summary: 'Reopen a filed return (owner only)',
+  description: [
+    'Corrects BillBanao’s record of a filed return, for example a wrong ARN or a return marked',
+    'filed by mistake. **It does not revise anything on the GST portal**: a return filed there is',
+    'corrected through GSTR-1A or amendment tables in a later return.',
+    '',
+    'Owner only, with a fresh one-time code sent to the owner’s own phone',
+    '(`POST /v1/auth/otp/request`) and a reason of 10-500 characters. Refused (409) while a later',
+    'return of the same type, the GSTR-3B or GSTR-1A of the same period (for a GSTR-1), a filed',
+    'GSTR-9 covering it, or an active amendment depends on it. The filed state is kept as a',
+    'snapshot, the return’s ITC movements stop counting, the period lock is lowered with an',
+    'audited reopen event, and the period comes back as prepared.',
+  ].join('\n'),
+  security: accessTokenSecurity,
+  request: {
+    params: z.object({ id: uuid }),
+    body: { content: { 'application/json': { schema: reopenPeriodBody } } },
+  },
+  responses: {
+    200: jsonResponse('Reopened; the period is prepared again.', dataEnvelope(returnPeriod)),
+    ...errorResponses(403, 409, 422),
+  },
+});
+
+registry.registerPath({
+  method: 'get',
+  path: '/v1/gst/periods/{id}/snapshots',
+  tags: ['GST'],
+  summary: 'Filed versions of a return',
+  description: 'Every filed state of the period, newest first: filed, reopened (with the reason) and GSTR-1A.',
+  security: accessTokenSecurity,
+  request: { params: z.object({ id: uuid }) },
+  responses: {
+    200: jsonResponse(
+      'Snapshot chain.',
+      dataEnvelope(
+        z.array(
+          z.object({
+            id: uuid,
+            kind: z.enum(['filed', 'reopened', 'gstr1a']),
+            arn: z.string().nullable(),
+            totalTaxable: z.number().int().nullable(),
+            totalTax: z.number().int().nullable(),
+            filedAt: z.string().nullable(),
+            supersedesId: uuid.nullable(),
+            reason: z.string().nullable(),
+            createdAt: z.string(),
+          }),
+        ),
+      ),
+    ),
   },
 });
 
@@ -583,7 +658,12 @@ registry.registerPath({
   responses: {
     200: jsonResponse(
       'Progress, with the credit at risk.',
-      dataEnvelope(importProgress.extend({ creditAtRisk: paise })),
+      dataEnvelope(
+        importProgress.extend({
+          creditAtRisk: paise,
+          withoutBookDocument: z.object({ debitNotes: z.number().int(), isd: z.number().int() }),
+        }),
+      ),
     ),
     ...errorResponses(),
   },

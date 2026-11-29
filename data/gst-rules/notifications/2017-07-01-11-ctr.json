@@ -1,0 +1,1233 @@
+{
+ "notification": "11/2017-CT(R)",
+ "issued": "2017-06-28",
+ "effectiveFrom": "2017-07-01",
+ "sourceFile": "data/CBIC/11-2017-CTR-eng.pdf",
+ "verificationStatus": "primary_verified",
+ "treatment": "encoded",
+ "reason": "Service rates (Table, columns (2)-(4)) at heading level: each serial/item/rate is a manual_selection candidate under the serial's heading, group or section (section headings from the official Classification Scheme for Services); rates are CGST + SGST (doubled). Descriptions and conditions are carried as text, not evaluated. 37 serials, 78 items parsed with serial continuity checked.",
+ "add": {
+  "taxRates": [
+   {
+    "id": "ctr11-2017-10-i-r2_5",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9966"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 5.0,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "11/2017 S.No. 10 item (i): Renting of motorcab where the cost of fuel is included in the consideration charged from the service recipient."
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr11-2017-10-ii-r9",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9966"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 18.0,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "11/2017 S.No. 10 item (ii): Rental services of transport vehicles with or without operators, other than (i) above."
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr11-2017-11-i-r2_5",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9967"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 5.0,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "11/2017 S.No. 11 item (i): Services of goods transport agency (GTA) in relation to transportation of goods (including used household goods for personal use). Explanation.- “goods transport agency” means any person who provides service in relation to transport of goods by road and issues consignment note, by whatever name call"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr11-2017-11-ii-r9",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9967"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 18.0,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "11/2017 S.No. 11 item (ii): Supporting services in transport other than (i) above."
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr11-2017-12---r9",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9968"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 18.0,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "11/2017 S.No. 12 item (-): Postal and courier services."
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr11-2017-13---r9",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9969"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 18.0,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "11/2017 S.No. 13 item (-): Electricity, gas, water and other distribution services."
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr11-2017-15-i-r6",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9971"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 12.0,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "11/2017 S.No. 15 item (i): Services provided by a foreman of a chit fund in relation to chit."
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr11-2017-15-iv-r2_5",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9971"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 5.0,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "11/2017 S.No. 15 item (iv): Leasing of aircrafts by an operator for operating scheduled air transport service or scheduled air cargo service by way of transaction covered by clause (f) paragraph 5 of Schedule II of the Central Goods and Services Act, 2017. Explanation.- (a) “operator” means a person, organisation or enterprise"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr11-2017-15-v-r9",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9971"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 18.0,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "11/2017 S.No. 15 item (v): Financial and related services other than (i), (ii), (iii), and (iv) above."
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr11-2017-16---r9",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9972"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 18.0,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "11/2017 S.No. 16 item (-): Real estate services."
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr11-2017-17-i-r6",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9973"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 12.0,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "11/2017 S.No. 17 item (i): Temporary or permanent transfer or permitting the use or enjoyment of Intellectual Property (IP) right in respect of goods other than Information Technology software."
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr11-2017-17-ii-r9",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9973"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 18.0,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "11/2017 S.No. 17 item (ii): Temporary or permanent transfer or permitting the use or enjoyment of Intellectual Property (IP) right in respect of Information Technology software. [Please refer to Explanation no. (v)]"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr11-2017-17-v-r2_5",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9973"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 5.0,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "11/2017 S.No. 17 item (v): Leasing of aircrafts by an operator for operating scheduled air transport service or scheduled air cargo service by way of transaction covered by clause (f) paragraph 5 of Schedule II of the Central Goods and Services Act, 2017. Explanation.- (a) “operator” means a person, organisation"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr11-2017-19---r9",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9981"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 18.0,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "11/2017 S.No. 19 item (-): Research and development services."
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr11-2017-20---r9",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9982"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 18.0,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "11/2017 S.No. 20 item (-): Legal and accounting services."
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr11-2017-21-i-r2_5",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9983"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 5.0,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "11/2017 S.No. 21 item (i): Selling of space for advertisement in print media."
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr11-2017-21-ii-r9",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9983"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 18.0,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "11/2017 S.No. 21 item (ii): Other professional, technical and business services other than (i) above."
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr11-2017-22---r9",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9984"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 18.0,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "11/2017 S.No. 22 item (-): Telecommunications, broadcasting and information supply services."
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr11-2017-23-i-r2_5",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9985"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 5.0,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "11/2017 S.No. 23 item (i): Supply of tour operators services. Explanation.- \"tour operator\" means any person engaged in the business of planning, scheduling, organizing, arranging tours (which may include arrangements for accommodation, sightseeing or other similar services) by any mode of transport, and includes any person e"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr11-2017-23-ii-r9",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9985"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 18.0,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "11/2017 S.No. 23 item (ii): Support services other than (i) above"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr11-2017-24-i-rnil",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9986"
+     ]
+    },
+    "taxability": "nil_rated",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "11/2017 S.No. 24 item (i): Support services to agriculture, forestry, fishing, animal husbandry. Explanation. – “Support services to agriculture, forestry, fishing, animal husbandry” mean - (i) Services relating to cultivation of plants and rearing of all life forms of animals, except the rearing of horses, for food, fibre, f"
+    },
+    "exemptionBasis": "S.No. 24 item (i) of the Table to 11/2017-CT(R): rate Nil",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr11-2017-24-iii-r9",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9986"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 18.0,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "11/2017 S.No. 24 item (iii): Carrying out an intermediate production process as job work in relation to cultivation of plants and rearing of all life forms of animals, except the rearing of horses, for food, fibre, fuel, raw material or other similar products or agricultural produce. (ii) Support services to mining, electricity"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr11-2017-25---r9",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9987"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 18.0,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "11/2017 S.No. 25 item (-): Maintenance, repair and installation (except construction) services."
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr11-2017-26-i-r2_5",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9988"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 5.0,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "11/2017 S.No. 26 item (i): Services by way of job work in relation to- (a) Printing of newspapers; (b) Textile yarns (other than of man-made fibres) and textile fabrics; (c) Cut and polished diamonds; precious and semi-precious stones; or plain and studded jewellery of gold and other precious metals, falling under Chapter 71"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr11-2017-26-ii-r9",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9988"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 18.0,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "11/2017 S.No. 26 item (ii): Manufacturing services on physical inputs (goods) owned by others, other than (i) above."
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr11-2017-27---r9",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9989"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 18.0,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "11/2017 S.No. 27 item (-): Other manufacturing services; publishing, printing and reproduction services; materials recovery services."
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr11-2017-29---r9",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9991"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 18.0,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "11/2017 S.No. 29 item (-): Public administration and other services provided to the community as a whole; compulsory social security services."
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr11-2017-3-i-r9",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9954"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 18.0,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "11/2017 S.No. 3 item (i): Construction of a complex, building, civil structure or a part thereof, including a complex or building intended for sale to a buyer, wholly or partly, except where the entire consideration has been received after issuance of completion certificate, where required, by the competent authority or afte"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr11-2017-3-ii-r9",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9954"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 18.0,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "11/2017 S.No. 3 item (ii): composite supply of works contract as defined in clause 119 of section 2 of Central Goods and Services Tax Act, 2017."
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr11-2017-3-iii-r9",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9954"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 18.0,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "11/2017 S.No. 3 item (iii): construction services other than (i) and (ii) above."
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr11-2017-30---r9",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9992"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 18.0,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "11/2017 S.No. 30 item (-): Education services."
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr11-2017-31---r9",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9993"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 18.0,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "11/2017 S.No. 31 item (-): Human health and social care services."
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr11-2017-32---r9",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9994"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 18.0,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "11/2017 S.No. 32 item (-): Sewage and waste collection, treatment and disposal and other environmental protection services."
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr11-2017-33---r9",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9995"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 18.0,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "11/2017 S.No. 33 item (-): Services of membership organisations."
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr11-2017-34-i-r9",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9996"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 18.0,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "11/2017 S.No. 34 item (i): Services by way of admission or access to circus, Indian classical dance including folk dance, theatrical performance, drama."
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr11-2017-34-ii-r9",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9996"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 18.0,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "11/2017 S.No. 34 item (ii): Services by way of admission exhibition of cinematograph films where price of admission ticket is one hundred rupees or less."
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr11-2017-34-iii-r14",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9996"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 28.0,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "11/2017 S.No. 34 item (iii): Services by way of admission to entertainment events or access to amusement facilities including exhibition of cinematograph films, theme parks, water parks, joy rides, merry-go rounds, go-carting, casinos, race-course, ballet, any sporting event such as Indian Premier League and the like."
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr11-2017-34-iv-r14",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9996"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 28.0,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "11/2017 S.No. 34 item (iv): Services provided by a race club by way of totalisator or a license to bookmaker in such club."
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr11-2017-34-v-r14",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9996"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 28.0,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "11/2017 S.No. 34 item (v): Gambling."
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr11-2017-34-vi-r9",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9996"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 18.0,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "11/2017 S.No. 34 item (vi): Recreational, cultural and sporting services other than (i), (ii), (iii), (iv) and (v)"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr11-2017-35---r9",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9997"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 18.0,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "11/2017 S.No. 35 item (-): Other services (washing, cleaning and dyeing services; beauty and physical well-being services; and other miscellaneous services including services nowhere else classified)."
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr11-2017-36---r9",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9998"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 18.0,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "11/2017 S.No. 36 item (-): Domestic services."
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr11-2017-37---r9",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9999"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 18.0,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "11/2017 S.No. 37 item (-): Services provided by extraterritorial organisations and bodies."
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr11-2017-5---r9",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9961"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 18.0,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "11/2017 S.No. 5 item (-): Services in wholesale trade. Explanation-This service does not include sale or purchase of goods but includes: – Services of commission agents, commodity brokers, and auctioneers and all other traders who negotiate whole sale commercial transactions between buyers and sellers, for a fee or commissio"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr11-2017-6---r9",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9962"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 18.0,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "11/2017 S.No. 6 item (-): Services in retail trade. Explanation- This service does not include sale or purchase of goods"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr11-2017-7-i-r6",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9963"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 12.0,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "11/2017 S.No. 7 item (i): Supply, by way of or as part of any service or in any other manner whatsoever, of goods, being food or any other article for human consumption or drink, where such supply or service is for cash, deferred payment or other valuable consideration, provided by a restaurant, eating joint including mess,"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr11-2017-7-ii-r6",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9963"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 12.0,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "11/2017 S.No. 7 item (ii): Accommodation in hotels, inns, guest houses, clubs, campsites or other commercial places meant for residential or lodging purposes having declared tariff of a unit of accommodation of one thousand rupees and above but less than two thousand five hundred rupees per unit per day or equivalent. Explana"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr11-2017-7-iii-r9",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9963"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 18.0,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "11/2017 S.No. 7 item (iii): Supply, by way of or as part of any service or in any other manner whatsoever, of goods, being food or any other article for human consumption or any drink, where such supply or service is for cash, deferred payment or other valuable consideration, provided by a restaurant, eating joint including me"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr11-2017-7-iv-r9",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9963"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 18.0,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "11/2017 S.No. 7 item (iv): Supply, by way of or as part of any service or in any other manner whatsoever, of goods, being food or any other article for human consumption or any drink, where such supply or service is for cash, deferred payment or other valuable consideration, provided by a restaurant, eating joint including me"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr11-2017-7-ix-r9",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9963"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 18.0,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "11/2017 S.No. 7 item (ix): Accommodation, food and beverage services other than (i), (ii), (iii), (iv), (v), (vi), (vii) and (viii) above."
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr11-2017-7-v-r9",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9963"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 18.0,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "11/2017 S.No. 7 item (v): Supply, by way of or as part of any service or in any other manner whatsoever in outdoor catering wherein goods, being food or any other article for human consumption or any drink (whether or not alcoholic liquor for human consumption), as a part of such outdoor catering and such supply or service i"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr11-2017-7-vi-r9",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9963"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 18.0,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "11/2017 S.No. 7 item (vi): Accommodation in hotels, inns, guest houses, clubs, campsites or other commercial places meant for residential or lodging purposes having declared tariff of a unit of accommodation of two thousand five hundred rupees and above but less than seven thousand five hundred rupees per unit per day or equi"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr11-2017-7-vii-r9",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9963"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 18.0,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "11/2017 S.No. 7 item (vii): Supply, by way of or as part of any service or in any other manner whatsoever, of goods, including but not limited to food or any other article for human consumption or any drink (whether or not alcoholic liquor for human consumption), where such supply or service is for cash, deferred payment or ot"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr11-2017-7-viii-r14",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9963"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 28.0,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "11/2017 S.No. 7 item (viii): Accommodation in hotels including five"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr11-2017-8-i-r2_5",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9964"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 5.0,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "11/2017 S.No. 8 item (i): Transport of passengers, with or without accompanied belongings, by rail in first class or air conditioned coach."
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr11-2017-8-ii-r2_5",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9964"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 5.0,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "11/2017 S.No. 8 item (ii): Transport of passengers, with or without accompanied belongings by- (a) air conditioned contract carriage other than motorcab; (b) air conditioned stage carriage; (c) radio taxi. Explanation.- (a) “contract carriage” has the meaning assigned to it in clause (7) of section 2 of the Motor Vehicles Act"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr11-2017-8-iii-r2_5",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9964"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 5.0,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "11/2017 S.No. 8 item (iii): Transport of passengers, with or without accompanied belongings, by air in economy class."
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr11-2017-8-iv-r2_5",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9964"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 5.0,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "11/2017 S.No. 8 item (iv): Transport of passengers, with or without accompanied belongings, by air, embarking from or terminating in a Regional Connectivity Scheme Airport, as notified by the Ministry of Civil Aviation."
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr11-2017-8-v-r6",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9964"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 12.0,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "11/2017 S.No. 8 item (v): Transport of passengers by air, with or without accompanied belongings, in other than economy class."
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr11-2017-8-vi-r2_5",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9964"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 5.0,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "11/2017 S.No. 8 item (vi): Transport of passengers by motorcab where the cost of fuel is included in the consideration charged from the service recipient."
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr11-2017-8-vii-r9",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9964"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 18.0,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "11/2017 S.No. 8 item (vii): Passenger transport services other than (i), (ii) (iii), (iv), (v) and (vi) above."
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr11-2017-9-i-r2_5",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9965"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 5.0,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "11/2017 S.No. 9 item (i): Transport of goods by rail (other than services specified at item no. (iv))."
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr11-2017-9-ii-r2_5",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9965"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 5.0,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "11/2017 S.No. 9 item (ii): Transport of goods in a vessel."
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr11-2017-9-iii-r2_5",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9965"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 5.0,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "11/2017 S.No. 9 item (iii): Services of goods transport agency (GTA) in relation to transportation of goods (including used household goods for personal use). Explanation.- “goods transport agency” means any person who provides service in relation to transport of goods by road and issues consignment note, by whatever name call"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr11-2017-9-iv-r6",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9965"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 12.0,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "11/2017 S.No. 9 item (iv): Transport of goods in containers by rail by any person other than Indian Railways."
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr11-2017-9-v-r9",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9965"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 18.0,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "11/2017 S.No. 9 item (v): Goods transport services other than (i), (ii), (iii) and (iv) above."
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   }
+  ]
+ },
+ "notEncoded": [
+  {
+   "sno": "15",
+   "item": "ii",
+   "reason": "rate is 'same rate of central tax as on supply of like goods': no fixed rate"
+  },
+  {
+   "sno": "15",
+   "item": "iii",
+   "reason": "rate is 'same rate of central tax as on supply of like goods': no fixed rate"
+  },
+  {
+   "sno": "17",
+   "item": "iii",
+   "reason": "rate is 'same rate of central tax as on supply of like goods': no fixed rate"
+  },
+  {
+   "sno": "17",
+   "item": "iv",
+   "reason": "rate is 'same rate of central tax as on supply of like goods': no fixed rate"
+  },
+  {
+   "sno": "17",
+   "item": "vi",
+   "reason": "rate is 'same rate of central tax as on supply of like goods': no fixed rate"
+  },
+  {
+   "sno": "24",
+   "item": "ii",
+   "reason": "no rate printed in the extracted text for this item; not guessed"
+  }
+ ]
+}

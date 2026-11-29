@@ -115,8 +115,12 @@ const SUPPLIER_BLOCKS: Readonly<Record<string, string>> = {
   impgsez: 'import_goods_sez',
 };
 
-/** Blocks in the schema that are not read yet; reported so they are never mistaken for empty. */
-const UNREAD_BLOCKS = ['itcrev'] as const;
+/**
+ * Blocks that are not read; reported so they are never mistaken for empty. `impga` / `impgasez` are the
+ * bill-of-entry amendment tables the IMS FAQs describe from October 2025: the held 2B schema defines
+ * no records for them, so their layout is not guessed.
+ */
+const UNREAD_BLOCKS = ['itcrev', 'impga', 'impgasez'] as const;
 
 const IMS_STATUS: Readonly<Record<string, string>> = { A: 'accepted', R: 'rejected', N: 'pending' };
 

@@ -51,6 +51,10 @@ function content(variant: 'base' | 'gst2' | 'nov26' | 'nov26fix'): GstRuleSetCon
       { id: 'hsn-8432', scope: { kind: 'hsn', codePrefixes: ['8432'] }, taxability: 'taxable', ratePercent: gst2 ? 5 : 12, condition: null, exemptionBasis: null, rcmCategoryCode: null, ...span('2017-07-01'), ...ref },
       { id: 'hsn-2106-a', scope: { kind: 'hsn', codePrefixes: ['2106'] }, taxability: 'taxable', ratePercent: 5, condition: { key: 'manual_selection', value: null, description: 'Choose by product description' }, exemptionBasis: null, rcmCategoryCode: null, ...span('2017-07-01'), ...ref },
       { id: 'hsn-2106-b', scope: { kind: 'hsn', codePrefixes: ['2106'] }, taxability: 'taxable', ratePercent: 18, condition: { key: 'manual_selection', value: null, description: 'Choose by product description' }, exemptionBasis: null, rcmCategoryCode: null, ...span('2017-07-01'), ...ref },
+      // A chapter-wide residual row: candidates come from every prefix level (description-bound schedules).
+      { id: 'hsn-21-residual', scope: { kind: 'hsn', codePrefixes: ['21'] }, taxability: 'taxable', ratePercent: 12, condition: { key: 'manual_selection', value: null, description: 'Goods not specified elsewhere' }, exemptionBasis: null, rcmCategoryCode: null, ...span('2017-07-01'), ...ref },
+      // A service rate set by a Table entry, not by any slab.
+      { id: 'sac-9954-housing', scope: { kind: 'sac', codePrefixes: ['9954'] }, taxability: 'taxable', ratePercent: 7.5, condition: { key: 'manual_selection', value: null, description: 'Residential apartments (new scheme)' }, exemptionBasis: null, rcmCategoryCode: null, ...span('2019-04-01'), ...ref },
       { id: 'hsn-8703-old', scope: { kind: 'hsn', codePrefixes: ['8703'] }, taxability: 'taxable', ratePercent: 28, condition: null, exemptionBasis: null, rcmCategoryCode: null, ...span('2017-07-01', '2025-09-22'), ...ref },
       ...(gst2
         ? [{ id: 'hsn-8703-new', scope: { kind: 'hsn' as const, codePrefixes: ['8703'] }, taxability: 'taxable' as const, ratePercent: 40, condition: null, exemptionBasis: null, rcmCategoryCode: null, ...span('2025-09-22'), ...ref }]
@@ -141,6 +145,8 @@ export const RULE_SETS: readonly GstRuleSet[] = [
   version('2026-11-01', 1, 'published', 'nov26'),
   version('2026-11-01', 2, 'published', 'nov26fix', '2026-11-01.1'),
   version('2026-12-01', 1, 'draft', 'nov26fix'),
+  // A draft with no cess rule encoded (never selected; evaluated by name only).
+  { ...version('2027-03-01', 1, 'draft', 'nov26fix'), content: { ...content('nov26fix'), cess: null } },
 ];
 
 // --- GSTIN -----------------------------------------------------------------
@@ -239,6 +245,11 @@ export function ruleSetCases(): RuleSetCase[] {
     { name: 'rate 0.25 allowed', op: 'isRateAllowed', input: { version: V, ratePercent: 0.25, date: '2025-10-01' } },
     { name: 'cess allowed on its last day', op: 'isCessAllowed', input: { version: V, date: '2026-01-31' } },
     { name: 'cess not allowed after', op: 'isCessAllowed', input: { version: V, date: '2026-02-01' } },
+    { name: 'cess not validated when no cess rule is encoded', op: 'isCessAllowed', input: { version: '2027-03-01.1', date: '2027-03-02' } },
+    { name: 'rate 7.5 allowed through a service rate entry, not a slab', op: 'isRateAllowed', input: { version: V, ratePercent: 7.5, date: '2025-10-01' } },
+    { name: 'rate 7.5 not allowed before its entry starts', op: 'isRateAllowed', input: { version: V, ratePercent: 7.5, date: '2019-03-31' } },
+    { name: 'ratesFor: candidates at every prefix level (heading and chapter)', op: 'ratesFor', input: { version: V, kind: 'hsn', code: '21069099', date: '2025-10-01' } },
+    { name: 'check: the chapter residual rate matches', op: 'checkLineRate', input: { version: V, line: line('21069099', 'taxable', 12), date: '2025-10-01' } },
     { name: 'validation rule switched on as warn', op: 'validationEnforcement', input: { version: V, id: 'hsn_rate_mismatch', date: '2025-10-01' } },
     { name: 'validation rule not yet in force', op: 'validationEnforcement', input: { version: V, id: 'ecrrs_reclaim_limit', date: '2025-12-01' } },
     { name: 'validation rule flipped to block by a later version', op: 'validationEnforcement', input: { version: '2026-11-01.2', id: 'ecrrs_reclaim_limit', date: '2026-11-02' } },

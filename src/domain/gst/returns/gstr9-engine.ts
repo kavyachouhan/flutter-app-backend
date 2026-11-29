@@ -426,7 +426,7 @@ export function buildGstr9(input: Gstr9Input): Gstr9Workings {
   if (input.twoB.monthsImported < input.twoB.monthsExpected) {
     issue({ severity: 'warning', code: 'gstr2b_months_missing', count: input.twoB.monthsExpected - input.twoB.monthsImported, message: `GSTR-2B was imported for ${input.twoB.monthsImported} of ${input.twoB.monthsExpected} months, so 8A is incomplete.` });
   }
-  issue({ severity: 'info', code: 'table8_partial', message: '8A is the credit marked available in imported GSTR-2B statements (reverse-charge rows excluded). 8C, 8E, 8F and 8H1 are not tracked; table 8 is not written to the JSON because the Save schema does not say which of its keys is which row.' });
+  issue({ severity: 'info', code: 'table8_partial', message: '8A is the credit marked available in imported GSTR-2B statements (reverse-charge rows excluded). 8C, 8E, 8F and 8H1 are not tracked, so table 8 is not written to the JSON; complete it on the portal.' });
   if (HEADS.some((h) => diff6[h] !== 0)) {
     issue({ severity: 'warning', code: 'itc_register_differs_from_3b', ref: '6J', message: `Credit per the register for the year differs from the credit declared in GSTR-3B by ${total(diff6)} paise in total (6J). A bill was added or changed after a return was prepared, or a reverse-charge purchase sits in a different month.` });
   }

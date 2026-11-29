@@ -1,0 +1,27 @@
+{
+ "notification": "Corrigendum of 30.06.2017 to 1/2017-CT(R)",
+ "issued": "2017-06-30",
+ "effectiveFrom": "2017-07-01",
+ "sourceFile": "data/CBIC/corrigndm-ntfctn-1-cgst-rate.pdf",
+ "verificationStatus": "primary_verified",
+ "treatment": "encoded",
+ "reason": "All three items applied. (ii) is located by the page reference and by the footnote of ICAI's consolidated copy of 1/2017 (unofficial), and matches S.Nos. 43-45.",
+ "clauses": [
+  "(i) at page 247, line 7, for \"30\" read \"30 or any Chapter\" (Sch. I S.No. 180)",
+  "(ii) at page 272, line 10, omit the words \"other than those\" (Sch. III S.No. 42)",
+  "(iii) at page 290, line 11, omit \"goggles and the like, corrective, protective or other\" (Sch. III S.No. 411)"
+ ],
+ "correct": {
+  "taxRates": {
+   "ctr1-2017-s1-180": {
+    "description": "Sch. I S.No. 180: [30 or any Chapter] Drugs or medicines including their salts and esters and diagnostic test kits, specified in List 1 appended to this Schedule"
+   },
+   "ctr1-2017-s3-411": {
+    "description": "Sch. III S.No. 411: Spectacles [other than corrective]; "
+   },
+   "ctr1-2017-s3-42": {
+    "description": "Sch. III S.No. 42: Mineral or chemical fertilisers, nitrogenous, which are clearly not to be used as fertilizers"
+   }
+  }
+ }
+}

@@ -77,6 +77,21 @@ describe('billing', () => {
     expect(invoice.status).toBe('issued');
   });
 
+  // Compensation cess ended on 31.01.2026; the published rule set says so.
+  it('refuses compensation cess on an invoice dated today', async () => {
+    const item = await createItem(t);
+    const payload = invoicePayload(t, {
+      seriesId: series.id,
+      sequenceNo: await sequence(),
+      lines: [{ itemId: item.id, quantity: 1000, unitPrice: 10_000, taxRatePercent: 18 }],
+      totalsOverride: { grandTotal: 13_000, totalTax: 3_000, taxableAmount: 10_000 },
+      payments: [{ id: randomUUID(), mode: 'cash', amount: 13_000 }],
+    });
+    const withCess = { ...payload, lines: payload.lines.map((l) => ({ ...l, cessRatePercent: 12 })) };
+    const res = await t.post('/v1/invoices').send(withCess).expect(400);
+    expect(error(res).message).toContain('Compensation cess has ended');
+  });
+
   it('rejects totals that disagree with the server', async () => {
     const item = await createItem(t);
     const payload = invoicePayload(t, {

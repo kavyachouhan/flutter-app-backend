@@ -1,0 +1,17 @@
+{
+ "notification": "12/2023-CT(R)",
+ "issued": "2023-10-19",
+ "effectiveFrom": "2023-10-20",
+ "sourceFile": "data/CBIC/12-2023-CTR-eng.pdf",
+ "verificationStatus": "primary_verified",
+ "treatment": "encoded",
+ "reason": "Amends 11/2017-CT(R). Rate effect at heading level: +0 / -1 candidates from 1 rate clause(s); 3 text-only clause fragment(s) (descriptions, conditions, Explanations) change no rate. Also inserts provisos to the conditions in column (5) for 8(vi) and 10(i): no rate change. Also omits serials 696 and 698 of the annexed Scheme of Classification: no rate change.",
+ "clauses": [
+  "in column (3), item (v) and the entries relating thereto shall be omitted"
+ ],
+ "end": {
+  "taxRates": [
+   "ctr11-2017-34-v-r14"
+  ]
+ }
+}

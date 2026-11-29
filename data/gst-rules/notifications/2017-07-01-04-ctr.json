@@ -1,0 +1,59 @@
+{
+ "notification": "4/2017-CT(R)",
+ "issued": "2017-06-28",
+ "effectiveFrom": "2017-07-01",
+ "sourceFile": "data/CBIC/04-2017-CTR-eng.pdf",
+ "verificationStatus": "primary_verified",
+ "treatment": "encoded",
+ "reason": "Reverse charge on goods (s.9(3)): the Table's rows 1-4 as categories. Row 5 (supply of lottery, column (2) '-') has no tariff code and is not encoded.",
+ "add": {
+  "rcmCategories": [
+   {
+    "id": "rcm-cashew_nuts_unshelled",
+    "code": "cashew_nuts_unshelled",
+    "description": "Cashew nuts, not shelled or peeled (S.No. 1)",
+    "direction": "goods",
+    "codePrefixes": [
+     "0801"
+    ],
+    "supplierMustBe": "agriculturist",
+    "recipientMustBe": "any registered person"
+   },
+   {
+    "id": "rcm-bidi_wrapper_leaves",
+    "code": "bidi_wrapper_leaves",
+    "description": "Bidi wrapper leaves (tendu) (S.No. 2)",
+    "direction": "goods",
+    "codePrefixes": [
+     "14049010"
+    ],
+    "supplierMustBe": "agriculturist",
+    "recipientMustBe": "any registered person"
+   },
+   {
+    "id": "rcm-tobacco_leaves",
+    "code": "tobacco_leaves",
+    "description": "Tobacco leaves (S.No. 3)",
+    "direction": "goods",
+    "codePrefixes": [
+     "2401"
+    ],
+    "supplierMustBe": "agriculturist",
+    "recipientMustBe": "any registered person"
+   },
+   {
+    "id": "rcm-silk_yarn",
+    "code": "silk_yarn",
+    "description": "Silk yarn (S.No. 4; 5004 to 5006)",
+    "direction": "goods",
+    "codePrefixes": [
+     "5004",
+     "5005",
+     "5006"
+    ],
+    "supplierMustBe": "any person who manufactures silk yarn from raw silk or silk worm cocoons for supply of silk yarn",
+    "recipientMustBe": "any registered person"
+   }
+  ]
+ }
+}

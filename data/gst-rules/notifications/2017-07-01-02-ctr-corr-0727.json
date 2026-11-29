@@ -1,0 +1,35 @@
+{
+ "notification": "Corrigendum of 27.07.2017 to 2/2017-CT(R)",
+ "issued": "2017-07-27",
+ "effectiveFrom": "2017-07-01",
+ "sourceFile": "data/CBIC/corrigendum-2-CGST-2017-English.pdf",
+ "verificationStatus": "primary_verified",
+ "treatment": "encoded",
+ "reason": "Applied.",
+ "clauses": [
+  "S.No. 59 column (2): \"7, 9 or 10\"",
+  "S.No. 102 column (2): \"2301, 2302\""
+ ],
+ "correct": {
+  "taxRates": {
+   "ctr2-2017-59": {
+    "codePrefixes": [
+     "07",
+     "09",
+     "10"
+    ]
+   },
+   "ctr2-2017-102": {
+    "codePrefixes": [
+     "2302",
+     "2304",
+     "2305",
+     "2306",
+     "2308",
+     "2309",
+     "2301"
+    ]
+   }
+  }
+ }
+}

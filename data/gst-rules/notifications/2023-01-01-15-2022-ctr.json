@@ -1,0 +1,17 @@
+{
+ "notification": "15/2022-CT(R)",
+ "issued": "2022-12-30",
+ "effectiveFrom": "2023-01-01",
+ "sourceFile": "data/CBIC/15_2022-ctr-eng.pdf",
+ "verificationStatus": "primary_verified",
+ "treatment": "encoded",
+ "reason": "Amends 12/2017-CT(R). Heading-level effect: +0 / -1 exempt candidates from 1 serial clause(s); other clauses edit descriptions or conditions only.",
+ "clauses": [
+  "serial number 23A and the entries relating thereto, shall be omitted."
+ ],
+ "end": {
+  "taxRates": [
+   "ctr12-2017-23a@32-2017"
+  ]
+ }
+}

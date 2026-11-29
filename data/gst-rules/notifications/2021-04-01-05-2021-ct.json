@@ -1,0 +1,23 @@
+{
+ "notification": "05/2021-CT",
+ "issued": "2021-03-08",
+ "effectiveFrom": "2021-04-01",
+ "sourceFile": "docs/gst/notification/2021/notfctn-05-central-tax-english-2021.pdf",
+ "verificationStatus": "primary_verified",
+ "treatment": "encoded",
+ "reason": "E-invoice turnover threshold becomes ₹50 crore (amends 13/2020-CT).",
+ "add": {
+  "thresholds": [
+   {
+    "id": "einvoice-aato-2021-04",
+    "key": "einvoice_aato",
+    "value": 50000000000
+   }
+  ]
+ },
+ "end": {
+  "thresholds": [
+   "einvoice-aato-2021-01"
+  ]
+ }
+}

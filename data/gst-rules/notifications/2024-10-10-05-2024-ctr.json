@@ -1,0 +1,101 @@
+{
+ "notification": "05/2024-CT(R)",
+ "issued": "2024-10-08",
+ "effectiveFrom": "2024-10-10",
+ "sourceFile": "data/CBIC/CTR-05-2024.pdf",
+ "verificationStatus": "primary_verified",
+ "treatment": "encoded",
+ "reason": "Amends 1/2017-CT(R). 4 clause(s) applied (extracted from the text and checked).",
+ "clauses": [
+  "after S. No. 32B and the entries relating thereto, the following S. No. and entries shall be inserted, namely: - “32C 1905 90 30 Extruded or expanded products, savoury or salted (other than un-fried or un- cooked snack pellets, by whatever name called, manufac",
+  "against S. No. 16, in column (3), for the words “un-fried or un-cooked snack pellets, by whatever name called, manufactured through process of extrusion”, the words “un-fried or un-cooked snack pellets, by whatever name called, manufactured through process of ",
+  "for S. No. 435A and the entries relating thereto, the following S. No. and entries shall be substituted, namely: - “435A 9401 [other than 9401 10 00 or 9401 20 00] Seats (other than those of heading 9402), whether or not convertible into beds and parts thereof",
+  "after S. No. 210 and the entries relating thereto, the following S. No. and entries shall be inserted, namely: - “210A 9401 20 00 Seats of a kind used for motor vehicles”."
+ ],
+ "add": {
+  "taxRates": [
+   {
+    "id": "ctr1-2017-s2-32c",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "19059030"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 12,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "Sch. II S.No. 32C: Extruded or expanded products, savoury or salted (other than un-fried or un- cooked snack pellets, by whatever name called, manufactured through process of extrusion)"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr1-2017-s3-16@05-2024",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "1905"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 18,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "Sch. III S.No. 16: Pastry, cakes, biscuits and other bakers’ wares, whether or not containing cocoa; communion wafers, empty cachets of a kind suitable for pharmaceutical use, sealing wafers, rice paper and similar products[other than pizza bread, khakhra, plain chapatti or roti, bread, rusks, toasted bread and similar toasted products, un- fried or un-cooked snack pellets, by whatever name called, manufactured thro"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr1-2017-s3-435a@05-2024",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "9401"
+     ],
+     "excludePrefixes": [
+      "94011000",
+      "94012000"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 18,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "Sch. III S.No. 435A: Seats (other than those of heading 9402), whether or not convertible into beds and parts thereof other than seats of a kind used in aircraft or seats of a kind used for motor vehicles"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr1-2017-s4-210a",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "94012000"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 28,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "Sch. IV S.No. 210A: Seats of a kind used for motor vehicles"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   }
+  ]
+ },
+ "end": {
+  "taxRates": [
+   "ctr1-2017-s3-16@09-2023",
+   "ctr1-2017-s3-435a"
+  ]
+ }
+}

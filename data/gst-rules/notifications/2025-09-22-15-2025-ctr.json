@@ -1,0 +1,595 @@
+{
+ "notification": "15/2025-CT(R)",
+ "issued": "2025-09-17",
+ "effectiveFrom": "2025-09-22",
+ "sourceFile": "data/CBIC/15-2025-CTR-eng.pdf",
+ "verificationStatus": "primary_verified",
+ "treatment": "encoded",
+ "reason": "Amends 11/2017-CT(R). Rate effect at heading level: +29 / -31 candidates from 23 rate clause(s); 19 text-only clause fragment(s) (descriptions, conditions, Explanations) change no rate. Paragraph (1) (Table) is in force from 22.09.2025; paragraph (2) (Explanation, from 01.04.2025) changes no rate.",
+ "clauses": [
+  "against item (vii), for the entry in column (4), the entry “9” shall be substituted",
+  "against item (viii), for the entry in column (4), the entry “9” shall be substituted",
+  "against item (x), for the entry in column (4), the entry “9” shall be substituted",
+  "for the entry in column (4), the entry “2.5” shall be substituted",
+  "against item (v), for the entry in column (4), the entry “9” shall be substituted",
+  "against item (vi), in column (4), for the figure “6”, the figure “9” shall be substituted",
+  "in column (3), against sub-item (b) of item (iii) in column (4), for the figure “6”, the figure “9” shall be substituted",
+  "for item (iv) in column (3) and the corresponding entries relating thereto in columns (4) and (5), the following shall be substituted: -   “(iv) Transport of goods in containers by rail by any person ",
+  "in column (3), against item (v), in the entry in column (4), for the figure “6”, the figure “9” shall be substituted",
+  "for item (vi) in column (3) and the entries corresponding relating thereto in columns (4) and (5), the following shall be substituted: -   “(vi) Multimodal transportation of goods where at least two d",
+  "in column (3), against item (i), in the entry in column (4), for the figure “6”, the figure “9” shall be substituted",
+  "for item (ia) in column (3) and the corresponding entries relating thereto in columns (4) and (5), the following shall be substituted: -   “(ia) Renting of goods carriage where the cost of fuel is inc",
+  "for serial number 12 and the entries relating thereto, the following shall be substituted:- (1) (2)   “12 Heading 9968 (i) Postal services 9 - (ii) Courier services 9 - (iii) Local delivery services a",
+  "against serial number 15, in column (3), against item (vi), for the entry in column (4), the entry “2.5” shall be substituted",
+  "for item (ii), the following item shall be substituted:- “(ii) Other professional, technical and business services other than (i) above and serial number 38 below”",
+  "against serial number 24, in column (3), against item (ii), for the entry in column (4), the entry “9” shall be substituted",
+  "for serial number 26 and the entries relating thereto, the following shall be substituted:- (1) (2)   “26 Heading 9988 (Manufacturing services on physical inputs (goods) owned by others) (i) Services ",
+  "against item (i), for the entry in column (4), the entry “2.5” shall be substituted",
+  "against item (ia), for the entry in column (4), the entry “2.5” shall be substituted",
+  "against item (ii), for the entry in column (4), the entry “2.5” shall be substituted",
+  "against item (iiia), for the entry in column (4), the entry “20” shall be substituted",
+  "against item (iv), for the entry in column (4), the entry “20” shall be substituted",
+  "for serial number 35 and the entries relating thereto, the following shall be substituted:- (1) (2)   “35 Heading 9997 (i) Beauty and physical well-being services falling under Group 99972. 2.5 Provid"
+ ],
+ "add": {
+  "taxRates": [
+   {
+    "id": "ctr11-2017-10-i-r9@15-2025",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9966"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 18.0,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "11/2017 S.No. 10 item (i): (substituted by 31/2017-CT(R))"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr11-2017-10-ia-r2_5@15-2025",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9966"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 5.0,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "11/2017 S.No. 10 item (ia): (substituted by 15/2025-CT(R))"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr11-2017-10-ia-r9@15-2025",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9966"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 18.0,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "11/2017 S.No. 10 item (ia): (substituted by 15/2025-CT(R))"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr11-2017-12-i-r9@15-2025",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9968"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 18.0,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "11/2017 S.No. 12 item (i): (substituted by 15/2025-CT(R))"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr11-2017-12-ii-r9@15-2025",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9968"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 18.0,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "11/2017 S.No. 12 item (ii): (substituted by 15/2025-CT(R))"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr11-2017-12-iii-r9@15-2025",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9968"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 18.0,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "11/2017 S.No. 12 item (iii): (substituted by 15/2025-CT(R))"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr11-2017-12-iv-r9@15-2025",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9968"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 18.0,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "11/2017 S.No. 12 item (iv): (substituted by 15/2025-CT(R))"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr11-2017-15-vi-r2_5@15-2025",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9971"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 5.0,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "11/2017 S.No. 15 item (vi): (substituted by 27/2018-CT(R))"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr11-2017-24-ii-r9@15-2025",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9986"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 18.0,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "11/2017 S.No. 24 item (ii): Service of exploration, mining or drilling of petroleum crude or natural gas or both"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr11-2017-26-i-r0_75@15-2025",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9988"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 1.5,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "11/2017 S.No. 26 item (i): (substituted by 15/2025-CT(R))"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr11-2017-3-vii-r9@15-2025",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9954"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 18.0,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "11/2017 S.No. 3 item (vii): Composite supply of works contract involving predominantly earth work (more than 75% of the value), supplied to the Government, a local authority or a Governmental authority"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr11-2017-3-viii-r9@15-2025",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9954"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 18.0,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "11/2017 S.No. 3 item (viii): Composite supply of works contract (specified works) supplied by a sub-contractor to the main contractor"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr11-2017-3-x-r9@15-2025",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9954"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 18.0,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "11/2017 S.No. 3 item (x): Composite supply of works contract where services are supplied to the Government etc., predominantly earth work (as substituted by 1/2018)"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr11-2017-32-i-r2_5@15-2025",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9994"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 5.0,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "11/2017 S.No. 32 item (i): (substituted by 01/2018-CT(R))"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr11-2017-32-ia-r2_5@15-2025",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9994"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 5.0,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "11/2017 S.No. 32 item (ia): (inserted by 03/2022-CT(R))"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr11-2017-34-ii-r2_5@15-2025",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9996"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 5.0,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "11/2017 S.No. 34 item (ii): Services by way of admission exhibition of cinematograph films where price of admission ticket is one hundred rupees or less."
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr11-2017-34-iiia-r20@15-2025",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9996"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 40.0,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "11/2017 S.No. 34 item (iiia): (substituted by 06/2021-CT(R))"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr11-2017-34-iv-r20@15-2025",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9996"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 40.0,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "11/2017 S.No. 34 item (iv): Services provided by a race club by way of totalisator or a license to bookmaker in such club."
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr11-2017-35-i-r2_5@15-2025",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9997"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 5.0,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "11/2017 S.No. 35 item (i): (substituted by 15/2025-CT(R))"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr11-2017-35-ii-r9@15-2025",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9997"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 18.0,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "11/2017 S.No. 35 item (ii): (substituted by 15/2025-CT(R))"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr11-2017-7-i-r2_5@15-2025",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9963"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 5.0,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "11/2017 S.No. 7 item (i): (substituted by 20/2019-CT(R))"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr11-2017-8-v-r9@15-2025",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9964"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 18.0,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "11/2017 S.No. 8 item (v): Transport of passengers by air, with or without accompanied belongings, in other than economy class."
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr11-2017-8-vi-r9@15-2025",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9964"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 18.0,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "11/2017 S.No. 8 item (vi): (substituted by 31/2017-CT(R))"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr11-2017-9-iii-r9@15-2025",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9965"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 18.0,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "11/2017 S.No. 9 item (iii): Services of GTA: (a) GTA not opting to pay GST itself 2.5; (b) GTA opting to pay GST itself 2.5 (no ITC) or 6"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr11-2017-9-iv-r2_5@15-2025",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9965"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 5.0,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "11/2017 S.No. 9 item (iv): (substituted by 15/2025-CT(R))"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr11-2017-9-iv-r9@15-2025",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9965"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 18.0,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "11/2017 S.No. 9 item (iv): (substituted by 15/2025-CT(R))"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr11-2017-9-v-r9@15-2025",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9965"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 18.0,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "11/2017 S.No. 9 item (v): (substituted by 31/2017-CT(R))"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr11-2017-9-vi-r2_5@15-2025",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9965"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 5.0,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "11/2017 S.No. 9 item (vi): (substituted by 15/2025-CT(R))"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr11-2017-9-vi-r9@15-2025",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9965"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 18.0,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "11/2017 S.No. 9 item (vi): (substituted by 15/2025-CT(R))"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   }
+  ]
+ },
+ "end": {
+  "taxRates": [
+   "ctr11-2017-10-i-r6@20-2017",
+   "ctr11-2017-10-ia-r6@03-2022",
+   "ctr11-2017-12---r9",
+   "ctr11-2017-15-vi-r6@27-2018",
+   "ctr11-2017-21-ii-r9",
+   "ctr11-2017-24-ii-r6@01-2018",
+   "ctr11-2017-26---r9@06-2021",
+   "ctr11-2017-26-i-r2_5",
+   "ctr11-2017-26-ia-r6@31-2017",
+   "ctr11-2017-26-ib-r0_75@20-2019",
+   "ctr11-2017-26-ic-r9@20-2019",
+   "ctr11-2017-26-id-r6@20-2019",
+   "ctr11-2017-26-ii-r2_5@20-2017",
+   "ctr11-2017-26-iia-r6@31-2017",
+   "ctr11-2017-26-iii-r9@20-2017",
+   "ctr11-2017-3-vii-r6@03-2022",
+   "ctr11-2017-3-viii-r6@31-2017",
+   "ctr11-2017-3-x-r6@03-2022",
+   "ctr11-2017-32-i-r6@01-2018",
+   "ctr11-2017-32-ia-r6@03-2022",
+   "ctr11-2017-34-ii-r6@27-2018",
+   "ctr11-2017-34-iiia-r14@01-2018",
+   "ctr11-2017-34-iv-r14",
+   "ctr11-2017-35---r9",
+   "ctr11-2017-7-i-r6@20-2019",
+   "ctr11-2017-8-v-r6",
+   "ctr11-2017-8-vi-r6@20-2017",
+   "ctr11-2017-9-iii-r6@20-2017",
+   "ctr11-2017-9-iv-r6",
+   "ctr11-2017-9-v-r6@31-2017",
+   "ctr11-2017-9-vi-r6@13-2018"
+  ]
+ }
+}

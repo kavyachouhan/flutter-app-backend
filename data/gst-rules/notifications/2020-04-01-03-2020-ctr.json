@@ -1,0 +1,65 @@
+{
+ "notification": "03/2020-CT(R)",
+ "issued": "2020-03-25",
+ "effectiveFrom": "2020-04-01",
+ "sourceFile": "data/CBIC/03-2020-CTR-eng.pdf",
+ "verificationStatus": "primary_verified",
+ "treatment": "encoded",
+ "reason": "Amends 1/2017-CT(R). 5 clause(s) applied (extracted from the text and checked).",
+ "clauses": [
+  "S. No. 187 and the entries relating thereto shall be omitted;",
+  "after S. No. 75 and the entries relating thereto, the following S. No. and entries shall be inserted, namely :- “75A. 3605 00 10 All goods”;",
+  "S. Nos. 202 and 203 and the entries relating thereto shall be omitted;",
+  "S. No. 73 and the entries relating thereto shall be omitted;",
+  "in S. No. 379, for the entry in column (3), the entry “All goods” shall be substituted;"
+ ],
+ "add": {
+  "taxRates": [
+   {
+    "id": "ctr1-2017-s2-75a",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "36050010"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 12,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "Sch. II S.No. 75A: All goods"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr1-2017-s3-379@03-2020",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "8517"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 18,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "Sch. III S.No. 379: All goods"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   }
+  ]
+ },
+ "end": {
+  "taxRates": [
+   "ctr1-2017-s1-187",
+   "ctr1-2017-s2-202",
+   "ctr1-2017-s2-203",
+   "ctr1-2017-s3-73",
+   "ctr1-2017-s3-379@41-2017"
+  ]
+ }
+}

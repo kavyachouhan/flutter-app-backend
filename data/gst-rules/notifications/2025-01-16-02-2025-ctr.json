@@ -1,0 +1,34 @@
+{
+ "notification": "02/2025-CT(R)",
+ "issued": "2025-01-16",
+ "effectiveFrom": "2025-01-16",
+ "sourceFile": "data/CBIC/ctr02-2025.pdf",
+ "verificationStatus": "primary_verified",
+ "treatment": "encoded",
+ "reason": "Amends 2/2017-CT(R). 1 clause(s) applied (extracted from the text and checked). Date: comes into force with immediate effect: from the date of issue. Also substitutes Explanation clause (ii) ('pre-packaged and labelled'); no code or rate change.",
+ "clauses": [
+  "(a) after S. No. 105: \"105A. 30 Gene Therapy\" (row printed apart from its clause)"
+ ],
+ "add": {
+  "taxRates": [
+   {
+    "id": "ctr2-2017-105a",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "30"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 105A: Gene Therapy"
+    },
+    "exemptionBasis": "S.No. 105A, Schedule to Notif. 2/2017-CT(R) as amended by 02/2025-CT(R)",
+    "rcmCategoryCode": null
+   }
+  ]
+ }
+}

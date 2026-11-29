@@ -7,6 +7,8 @@ import type {
   TaxInvoiceResult,
 } from '../../domain/tax/types.js';
 import type { Cursor } from '../../lib/pagination.js';
+import { withUqc } from '../gst/uqc-reference.js';
+import type { TaxPointStamp } from '../gst/rule-sets/tax-point-stamp.js';
 import type { TermsSnapshot } from '../terms/terms.schemas.js';
 
 export interface InvoiceItemRow {
@@ -16,9 +18,12 @@ export interface InvoiceItemRow {
   unit: string;
   trackStock: boolean;
   supplyCategory: SupplyCategory;
+  itemType: 'goods' | 'service';
 }
 
 export interface InvoiceHeaderInsert {
+  /** Tax point and rule-set version (tax invoices only). */
+  taxPoint: TaxPointStamp | null;
   id: string;
   outletId: string;
   counterId: string | null;
@@ -212,7 +217,7 @@ export const invoicesRepository = {
     if (ids.length === 0) return Promise.resolve([]);
     return tx.many<InvoiceItemRow>(
       `SELECT id, name, hsn_code AS "hsnCode", unit, track_stock AS "trackStock",
-              supply_category AS "supplyCategory"
+              supply_category AS "supplyCategory", item_type AS "itemType"
        FROM items WHERE id = ANY($1::uuid[])`,
       [[...ids]],
     );
@@ -232,7 +237,8 @@ export const invoicesRepository = {
          amends_invoice_id, bill_discount_reason, estimate_id, attachments, proforma_invoice_id,
          supply_scenario, pos_provision, pos_override, sez_authorised_operations, lut_reference,
          buyer_gst_treatment, customer_uin, seller_snapshot, buyer_snapshot, ship_to_snapshot,
-         dispatch_from_snapshot, document_type, sales_channel, eco_gstin, eco_liability)
+         dispatch_from_snapshot, document_type, sales_channel, eco_gstin, eco_liability,
+         tax_point_date, tax_point_facts, tax_point_provision, rule_set_version)
        VALUES (
          $1, app.current_tenant_id(), $2, $3, $4, $5, $6, $7, $8,
          $9, $10, $11, $12, $13, $14,
@@ -241,7 +247,8 @@ export const invoicesRepository = {
          $25, $26, $27, $28, $29, $30, $31,
          $32, $33, $34, $35, $36, $37, $38, 'issued',
          $39, $40, $41, $42, $43, $44, $45, $46, $47, $48, $49::jsonb, $50,
-         $51, $52, $53, $54, $55, $56, $57, $58, $59, $60, $61, $62, $63, $64, $65)`,
+         $51, $52, $53, $54, $55, $56, $57, $58, $59, $60, $61, $62, $63, $64, $65,
+         $66, $67::jsonb, $68, $69)`,
       [
         h.id,
         h.outletId,
@@ -308,6 +315,10 @@ export const invoicesRepository = {
         h.salesChannel,
         h.ecoGstin,
         h.ecoLiability,
+        h.taxPoint?.date ?? null,
+        h.taxPoint ? JSON.stringify(h.taxPoint.facts) : null,
+        h.taxPoint?.provision ?? null,
+        h.taxPoint?.ruleSetVersion ?? null,
       ],
     );
   },
@@ -329,19 +340,21 @@ export const invoicesRepository = {
       `INSERT INTO invoice_lines (id, tenant_id, invoice_id, outlet_id, document_date, line_no, item_id, item_name,
          hsn_code, unit, quantity, unit_price, discount, gross_amount, line_discount, bill_discount_share,
          taxable_amount, tax_rate_percent, cess_rate_percent, cgst, sgst, igst, cess, line_total, cogs_amount,
-         supply_category, price_list_id, price_source, sales_order_line_id, delivery_challan_line_id)
+         supply_category, price_list_id, price_source, sales_order_line_id, delivery_challan_line_id, uqc)
        SELECT l.id, app.current_tenant_id(), $1, $2, $3, l."lineNo", l."itemId", l."itemName",
               l."hsnCode", l.unit, l.quantity, l."unitPrice", l.discount, l."grossAmount", l."lineDiscount",
               l."billDiscountShare", l."taxableAmount", l."taxRatePercent", l."cessRatePercent", l.cgst, l.sgst,
               l.igst, l.cess, l."lineTotal", l."cogsAmount", l."supplyCategory",
-              l."priceListId", l."priceSource", l."salesOrderLineId", l."deliveryChallanLineId"
+              l."priceListId", l."priceSource", l."salesOrderLineId", l."deliveryChallanLineId",
+              COALESCE(it.uqc, l.uqc)
        FROM jsonb_to_recordset($4::jsonb) AS l(
          id uuid, "lineNo" int, "itemId" uuid, "itemName" text, "hsnCode" text, unit text, quantity bigint,
          "unitPrice" bigint, discount jsonb, "grossAmount" bigint, "lineDiscount" bigint, "billDiscountShare" bigint,
          "taxableAmount" bigint, "taxRatePercent" numeric, "cessRatePercent" numeric, cgst bigint, sgst bigint,
          igst bigint, cess bigint, "lineTotal" bigint, "cogsAmount" bigint, "supplyCategory" text,
-         "priceListId" uuid, "priceSource" text, "salesOrderLineId" uuid, "deliveryChallanLineId" uuid)`,
-      [invoiceId, outletId, documentDate, JSON.stringify(lines)],
+         "priceListId" uuid, "priceSource" text, "salesOrderLineId" uuid, "deliveryChallanLineId" uuid, uqc text)
+       LEFT JOIN items it ON it.id = l."itemId"`,
+      [invoiceId, outletId, documentDate, JSON.stringify(withUqc(lines))],
     );
   },
 

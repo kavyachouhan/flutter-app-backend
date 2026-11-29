@@ -1,0 +1,28 @@
+{
+ "notification": "10/2021-CT(R)",
+ "issued": "2021-09-30",
+ "effectiveFrom": "2021-10-01",
+ "sourceFile": "data/CBIC/10-2021-CTR-eng.pdf",
+ "verificationStatus": "primary_verified",
+ "treatment": "encoded",
+ "reason": "Inserts S.No. 3A: essential oils of mint other than citrus (3301 24 00, 3301 25 10/20/30/40) supplied by any unregistered person to any registered person (row printed apart from its clause).",
+ "add": {
+  "rcmCategories": [
+   {
+    "id": "rcm-mentha_oils",
+    "code": "mentha_oils",
+    "description": "Essential oils of peppermint and other mints (S.No. 3A)",
+    "direction": "goods",
+    "codePrefixes": [
+     "33012400",
+     "33012510",
+     "33012520",
+     "33012530",
+     "33012540"
+    ],
+    "supplierMustBe": "unregistered",
+    "recipientMustBe": "registered"
+   }
+  ]
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "notification": "43/2017-CT(R)",
+ "issued": "2017-11-14",
+ "effectiveFrom": "2017-11-15",
+ "sourceFile": "data/CBIC/43-2017-CTR-eng.pdf",
+ "verificationStatus": "primary_verified",
+ "treatment": "encoded",
+ "reason": "Inserts S.No. 4A: raw cotton (5201) supplied by an agriculturist to any registered person.",
+ "add": {
+  "rcmCategories": [
+   {
+    "id": "rcm-raw_cotton",
+    "code": "raw_cotton",
+    "description": "Raw cotton (S.No. 4A)",
+    "direction": "goods",
+    "codePrefixes": [
+     "5201"
+    ],
+    "supplierMustBe": "agriculturist",
+    "recipientMustBe": "any registered person"
+   }
+  ]
+ }
+}

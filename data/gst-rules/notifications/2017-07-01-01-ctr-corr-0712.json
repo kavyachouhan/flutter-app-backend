@@ -1,0 +1,147 @@
+{
+ "notification": "Corrigendum of 12.07.2017 to 1/2017-CT(R)",
+ "issued": "2017-07-12",
+ "effectiveFrom": "2017-07-01",
+ "sourceFile": "data/CBIC/corrigendum-01-cgst.pdf",
+ "verificationStatus": "primary_verified",
+ "treatment": "encoded",
+ "reason": "All items applied; the page references were resolved against our copy of 1/2017.",
+ "clauses": [
+  "Sch. I S.No. 35: \"Coffee roasted, whether or not decaffeinated\"",
+  "insert Sch. I S.No. 103A, 2302 bran",
+  "2710 19 00 read 2711 19 00 (Sch. I S.No. 165)",
+  "\"84 or 85\" read \"84, 85 or 94\" (Sch. I S.No. 234)",
+  "insert Sch. II S.No. 16A, 0805 citrus fruit, dried",
+  "2202 90 10/20/90/30 read 2202 99 10/20/90/30 (Sch. II S.Nos. 47-50)",
+  "2202 90 90 read 2202 99 90 (Sch. IV S.No. 11)",
+  "insert Sch. IV S.No. 163A, 8701 road tractors"
+ ],
+ "add": {
+  "taxRates": [
+   {
+    "id": "ctr1-2017-s1-103a",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "2302"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 5,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "Sch. I S.No. 103A: Bran, sharps and other residues, whether or not in the form of pellets, derived from the sifting, milling or other working of cereals or of leguminous plants [other than aquatic feed including shrimp feed and prawn feed, poultry feed and cattle feed, including grass, hay and straw, supplement and husk of pulses, concentrates and additives, wheat bran and de-oiled cake]"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr1-2017-s2-16a",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "0805"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 12,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "Sch. II S.No. 16A: Citrus fruit, such as Oranges, Mandarins (including tangerines and satsumas); clementines, wilkings and similar citrus hybrids, Grapefruit, including pomelos, Lemons (Citrus limon, Citrus limonum) and limes (Citrus aurantifolia, Citrus latifolia), dried"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr1-2017-s4-163a",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "8701"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 28,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "Sch. IV S.No. 163A: Road tractors for semi-trailers of engine capacity more than 1800 cc"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   }
+  ]
+ },
+ "correct": {
+  "taxRates": {
+   "ctr1-2017-s1-35": {
+    "description": "Sch. I S.No. 35: Coffee roasted, whether or not decaffeinated; coffee husks and skins; coffee substitutes containing coffee in any proportion [other than coffee beans not roasted]"
+   },
+   "ctr1-2017-s1-165": {
+    "codePrefixes": [
+     "27111200",
+     "27111300",
+     "27111900"
+    ]
+   },
+   "ctr1-2017-s1-165@06-2018": {
+    "codePrefixes": [
+     "27111200",
+     "27111300",
+     "27111900"
+    ]
+   },
+   "ctr1-2017-s1-234": {
+    "codePrefixes": [
+     "84",
+     "85",
+     "94"
+    ]
+   },
+   "ctr1-2017-s1-234@24-2018": {
+    "codePrefixes": [
+     "84",
+     "85",
+     "94"
+    ]
+   },
+   "ctr1-2017-s2-47": {
+    "codePrefixes": [
+     "22029910"
+    ]
+   },
+   "ctr1-2017-s2-48": {
+    "codePrefixes": [
+     "22029920"
+    ]
+   },
+   "ctr1-2017-s2-48@12-2022": {
+    "codePrefixes": [
+     "22029920"
+    ]
+   },
+   "ctr1-2017-s2-49": {
+    "codePrefixes": [
+     "22029990"
+    ]
+   },
+   "ctr1-2017-s2-49@27-2017": {
+    "codePrefixes": [
+     "22029990"
+    ]
+   },
+   "ctr1-2017-s2-50": {
+    "codePrefixes": [
+     "22029930"
+    ]
+   },
+   "ctr1-2017-s4-11": {
+    "codePrefixes": [
+     "22029990"
+    ]
+   }
+  }
+ }
+}

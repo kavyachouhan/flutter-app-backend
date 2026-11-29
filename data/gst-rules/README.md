@@ -2,7 +2,8 @@
 
 GST law changes by notification, so the rules are data here, written the way the law is:
 one small file per notification. Almost every change is a new file and one command, with no code
-change and no app release. Devices download published versions.
+change and no app release. Devices list published versions (`GET /v1/gst/rule-sets`) and download the
+ones they need (`/rule-sets/{version}`); the app takes its GST rates by bill date from them.
 
 | Path | What it is |
 |---|---|
@@ -10,12 +11,24 @@ change and no app release. Devices download published versions.
 | `data/gst-rules/notifications/*.json` | One file per notification: what it adds and what it ends |
 | `data/gst-rules/base.json` | Reference data that is not dated law: state codes, UQC, GSTR-1A field lists |
 
-## Current state: nothing can be published yet
+## Current state (29 Nov 2026)
 
-This folder holds only what was read from a CBIC PDF in `data/CBIC`: Notifs. 02–10/2026-CT(R).
-There is no verified foundation yet, so `base.json` is empty and these are missing: state codes, UQC,
-allowed rates, thresholds, the cess rule, and the rate schedules (9/2025, 10/2025 and their amendments).
-`check` reports `No cess rule in force` and `publish` refuses until the cess rule is added from its source.
+Encoded from the PDFs in `data/CBIC`: goods rates and exemptions from 01.07.2017 (1/2017, 2/2017, 9/2025,
+10/2025 with their amendments), service rates and exemptions at heading level (11/2017, 12/2017),
+reverse charge on goods (4/2017), the B2CL, e-invoice and HSN-digit thresholds, the date compensation cess ended,
+and the UQC list. Published on TEST only. `check` passes; it lists what is `deferred` and why, and `unresolved`
+marks a clause that could not be applied. What is still needed is in `docs/gst/GST_PENDING.md` section 1.
+
+A **corrigendum**, or a moved sunset date, changes an entry rather than replacing it. Use
+`"correct": { "taxRates": { "<id>": { "codePrefixes": [...], "description": "...", "effectiveTo": "..." } } }`:
+the entry keeps its id, so later notifications that end it still do. Check later entries that repeat the same
+words and correct them too.
+
+Rate rows are description-bound, so every row naming a code (and the residual row) is a candidate;
+a check warns only when a rate fits none of them. Service entries are per SAC heading.
+
+A version is stored without entries that ended before its date, and is about 1 MB: the server reads
+only what it needs from it, and never loads all versions.
 
 ## When a new notification arrives
 

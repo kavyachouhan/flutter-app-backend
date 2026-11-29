@@ -1,0 +1,12 @@
+{
+ "notification": "04/2020-CT(R)",
+ "issued": "2020-09-30",
+ "effectiveFrom": "2020-10-01",
+ "sourceFile": "data/CBIC/04-2020-CTR-scan.pdf",
+ "verificationStatus": "primary_verified",
+ "treatment": "no_rule_impact",
+ "reason": "Moves the sunset of 12/2017 S.Nos. 19A and 19B from 30.09.2020 to 30.09.2021. 07/2021 moved it again to 30.09.2022; that final date is encoded there. Read from page images (the PDF has no text).",
+ "clauses": [
+  "against serial numbers 19A and 19B, in column (5), for the figures \"2020\", the figures \"2021\" shall be substituted"
+ ]
+}

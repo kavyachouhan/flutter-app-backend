@@ -1,0 +1,225 @@
+{
+ "notification": "02/2024-CT(R)",
+ "issued": "2024-07-12",
+ "effectiveFrom": "2024-07-15",
+ "sourceFile": "data/CBIC/02_2024_ctr_Eng.pdf",
+ "verificationStatus": "primary_verified",
+ "treatment": "encoded",
+ "reason": "Amends 1/2017-CT(R). 10 clause(s) applied (extracted from the text and checked).",
+ "clauses": [
+  "after S. No. 121 and the entries relating thereto, the following S. No. and entries shall be inserted, namely:- “121A 4819 10, 4819 20 Cartons, boxes and cases of, – (a) corrugated paper or paper board; or (b) non-corrugated paper or paper board”;",
+  "after S. No. 180 and the entries relating thereto, the following S. No. and entries shall be inserted, namely: - “180A 7310, 7323, 7612, or 7615 Milk cans made of Iron, Steel, or Aluminium”;",
+  "after S. No. 183 and the entries relating thereto, the following S. No. and entries shall be inserted, namely: - “183A 7321 or 8516 Solar cookers”;",
+  "against S. No. 199, in column (3), after the word “brooders”, the words and symbol “; parts thereof” shall be inserted;",
+  "for S. No. 153A and the entries relating thereto, the following S. No. and entries shall be substituted, namely: - “153A 4819 (except 4819 10, 4819 20) All Goods (other than Cartons, boxes and cases of, – (a) corrugated paper or paper board;or (b) non-corrugat",
+  "against S. No. 224, after the word “equipment”, the words and symbols “; other than Milk cans made of Iron, or Steel ” shall be inserted;",
+  "against S. No. 235, in column (3), at the end, for the words, “and wood burning stoves of iron or steel”, the words, “ ,wood burning stoves of iron or steel, and solar cookers” shall be substituted;",
+  "against S. No. 273, after the words “boxes, etc.”, the words and symbols “; other than Milk cans made of Aluminium” shall be inserted;",
+  "against S. No. 275A, after the words “Utensils”, the words and symbol “; Milk cans made of Aluminium” shall be inserted;",
+  "against S. No. 378A, in column (3), for the words and symbol “domestic purposes;” , the words, symbol and brackets “domestic purposes [other than solar cookers];” shall be substituted; (C) after the Schedule VII, in the Explanation, in clause (ii), after the e"
+ ],
+ "add": {
+  "taxRates": [
+   {
+    "id": "ctr1-2017-s2-121a",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "481910",
+      "481920"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 12,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "Sch. II S.No. 121A: Cartons, boxes and cases of, – (a) corrugated paper or paper board; or (b) non-corrugated paper or paper board"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr1-2017-s2-180a",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "7310",
+      "7323",
+      "7612",
+      "7615"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 12,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "Sch. II S.No. 180A: Milk cans made of Iron, Steel, or Aluminium"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr1-2017-s2-183a",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "7321",
+      "8516"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 12,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "Sch. II S.No. 183A: Solar cookers"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr1-2017-s2-199@02-2024",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "8436"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 12,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "Sch. II S.No. 199: Other agricultural, horticultural, forestry, poultry-keeping or bee- keeping machinery, including germination plant fitted with mechanical or thermal equipment; poultry incubators and brooders; parts thereof"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr1-2017-s3-153a@02-2024",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "4819"
+     ],
+     "excludePrefixes": [
+      "481910",
+      "481920"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 18,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "Sch. III S.No. 153A: All Goods (other than Cartons, boxes and cases of, – (a) corrugated paper or paper board;or (b) non-corrugated paper or paper board)"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr1-2017-s3-224@02-2024",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "7310"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 18,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "Sch. III S.No. 224: Tanks, casks, drums, cans, boxes and similar containers, for any material (other than compressed or liquefied gas), of iron or steel, of a capacity not exceeding 300 l, whether or not lined or heat-insulated, but not fitted with mechanical or thermal equipment; other than Milk cans made of Iron, or Steel"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr1-2017-s3-235@02-2024",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "7321"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 18,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "Sch. III S.No. 235: Stoves, ranges, grates, cookers (including those with subsidiary boilers for central heating), barbecues, braziers, gas-rings, plate warmers and similar non-electric domestic appliances, and parts thereof, of iron or steel [other than Kerosene burners, kerosene stoves ,wood burning stoves of iron or steel, and solar cookers]"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr1-2017-s3-273@02-2024",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "7612"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 18,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "Sch. III S.No. 273: Aluminium casks, drums, cans, boxes, etc.; other than Milk cans made of Aluminium"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr1-2017-s3-275a@02-2024",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "7615"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 18,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "Sch. III S.No. 275A: All goods [other than table, kitchen or other household articles, of aluminium; Utensils; Milk cans made of Aluminium]"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr1-2017-s3-378a@02-2024",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "8516"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 18,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "Sch. III S.No. 378A: Electric instantaneous or storage water heaters and immersion heaters; electric space heating apparatus and soil heating apparatus; electro thermic hair- dressing apparatus (for example, hair dryers, hair curlers, curling tong heaters) and hand dryers; electric smoothing irons; other electro-thermic appliances of a kind used for domestic purposes [other than solar cookers]; electric heating resist"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   }
+  ]
+ },
+ "end": {
+  "taxRates": [
+   "ctr1-2017-s2-199",
+   "ctr1-2017-s3-153a@08-2021",
+   "ctr1-2017-s3-224",
+   "ctr1-2017-s3-235@41-2017",
+   "ctr1-2017-s3-273",
+   "ctr1-2017-s3-275a",
+   "ctr1-2017-s3-378a"
+  ]
+ }
+}

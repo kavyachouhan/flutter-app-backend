@@ -6,6 +6,7 @@ import * as service from './debit-notes.service.js';
 import {
   createDebitNoteBody,
   listDebitNotesQuery,
+  supplierNoteBody,
   voidDebitNoteBody,
 } from './debit-notes.schemas.js';
 
@@ -42,6 +43,17 @@ debitNotesRouter.get(
   async (req, res) => {
     const { params } = validated<typeof byId>(req);
     res.json({ data: await service.getDebitNote(params.id) });
+  },
+);
+
+const supplierNote = { params: idParams, body: supplierNoteBody };
+debitNotesRouter.patch(
+  '/:id/supplier-note',
+  requirePermission('debit_notes:create'),
+  validate(supplierNote),
+  async (req, res) => {
+    const { params, body } = validated<typeof supplierNote>(req);
+    res.json({ data: await service.setSupplierNote(params.id, body) });
   },
 );
 

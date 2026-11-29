@@ -1,0 +1,100 @@
+{
+ "notification": "28/2018-CT(R)",
+ "issued": "2018-12-31",
+ "effectiveFrom": "2019-01-01",
+ "sourceFile": "data/CBIC/28-2018-CTR-eng.pdf",
+ "verificationStatus": "primary_verified",
+ "treatment": "encoded",
+ "reason": "Amends 12/2017-CT(R). Heading-level effect: +4 / -2 exempt candidates from 5 serial clause(s); other clauses edit descriptions or conditions only.",
+ "clauses": [
+  "after serial number 21A and the entries relating thereto, the following serial number and entries shall be inserted, namely: - (1) (2)   “21B Heading 9965 or Heading 9967 Services provided by a goods ",
+  "after serial number 27 and the entries relating thereto, the following serial number and entries shall be inserted, namely: - (1) (2)   “27A Heading 9971 Services provided by a banking company to Basi",
+  "serial number 67 and the entries relating thereto, shall be omitted",
+  "after serial number 74 and the entries relating thereto, the following serial number and entries shall be inserted, namely: - (1) (2)   “74A Heading 9993 Services provided by rehabilitation profession",
+  "against serial number 66, for the entry in column (2): \"Heading 9992 or Heading 9963\""
+ ],
+ "add": {
+  "taxRates": [
+   {
+    "id": "ctr12-2017-21b@28-2018",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9965",
+      "9967"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "12/2017 S.No. 21B: (inserted by 28/2018-CT(R))"
+    },
+    "exemptionBasis": "S.No. 21B of the Table to 12/2017-CT(R) as amended by 28/2018-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr12-2017-27a@28-2018",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9971"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "12/2017 S.No. 27A: (inserted by 28/2018-CT(R))"
+    },
+    "exemptionBasis": "S.No. 27A of the Table to 12/2017-CT(R) as amended by 28/2018-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr12-2017-66@28-2018",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9992",
+      "9963"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "12/2017 S.No. 66: transportation of students, faculty and staff;"
+    },
+    "exemptionBasis": "S.No. 66 of the Table to 12/2017-CT(R) as amended by 28/2018-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr12-2017-74a@28-2018",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9993"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "12/2017 S.No. 74A: (inserted by 28/2018-CT(R))"
+    },
+    "exemptionBasis": "S.No. 74A of the Table to 12/2017-CT(R) as amended by 28/2018-CT(R)",
+    "rcmCategoryCode": null
+   }
+  ]
+ },
+ "end": {
+  "taxRates": [
+   "ctr12-2017-66",
+   "ctr12-2017-67"
+  ]
+ }
+}

@@ -16,6 +16,7 @@ import pg from 'pg';
 import {
   composeRuleSet,
   normaliseHsnMaster,
+  pruneForVersion,
   unverifiedRates,
   versionDates,
   type HsnRow,
@@ -81,7 +82,8 @@ async function publish(asDraft: boolean): Promise<void> {
 
   await withClient(async (client) => {
     for (const date of dates) {
-      const content = composeRuleSet(files.base, files.notifications, date);
+      // Stored without entries that ended before this version's date (they can never apply to it).
+      const content = pruneForVersion(composeRuleSet(files.base, files.notifications, date), date);
       const json = JSON.stringify(content);
       const latest = await client.query<{ version: string; revision: number; same: boolean; status: string }>(
         `SELECT version, revision, status, content = $2::jsonb AS same FROM gst_rule_sets

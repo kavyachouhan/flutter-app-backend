@@ -1,4 +1,6 @@
 import { env } from '../../config/env.js';
+import { allowedRatesForDate, assertCessChargeable } from '../gst/rule-sets/rule-set-provider.js';
+import { taxPointStamp } from '../gst/rule-sets/tax-point-stamp.js';
 import { recordDocumentMoney, voidDocumentMoney } from '../accounts/accounts.service.js';
 import { withReadTransaction, withTransaction, type Tx } from '../../db/tx.js';
 import { financialYearOf, formatDocumentNumber } from '../../domain/numbering/series.js';
@@ -257,8 +259,11 @@ export async function createInvoice(body: CreateInvoiceBody) {
       billDiscount: body.billDiscount,
       additionalCharges: body.additionalCharges,
       lines: body.lines,
+      // The rates in force on the invoice date, from the published GST rule set.
+      allowedGstRates: await allowedRatesForDate(tx, body.documentDate, env.GST_ALLOWED_RATES),
     });
     assertTotalsMatch(totals, body.expectedTotals, 'Invoice');
+    await assertCessChargeable(tx, body.documentDate, totals.lines);
     // Under s.9(5) the operator pays the tax, so the supplier's invoice carries none.
     if (body.ecoLiability === 's9_5' && totals.totalTax > 0) {
       throw new UnprocessableError(
@@ -417,7 +422,14 @@ export async function createInvoice(body: CreateInvoiceBody) {
       body.documentDate,
     );
 
+    // What this invoice is judged by, written with it: documents are immutable afterwards.
+    const goods = body.lines.some((l) => itemFor(l.itemId)?.itemType !== 'service');
+    const taxPoint =
+      mode === 'gst' && !body.isReverseCharge
+        ? await taxPointStamp(tx, { date: body.documentDate, provision: goods ? 'cgst_12_2' : 'cgst_13_2' })
+        : null;
     await invoicesRepository.insertHeader(tx, {
+      taxPoint,
       id: body.id,
       outletId: body.outletId,
       counterId,

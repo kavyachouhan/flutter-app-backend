@@ -1,0 +1,35 @@
+{
+ "notification": "06/2025-CT(R)",
+ "issued": "2025-01-16",
+ "effectiveFrom": "2025-01-16",
+ "sourceFile": "data/CBIC/ctr06-2025.pdf",
+ "verificationStatus": "primary_verified",
+ "treatment": "encoded",
+ "reason": "Amends 12/2017-CT(R). Heading-level effect: +1 / -0 exempt candidates from 1 serial clause(s); other clauses edit descriptions or conditions only. Date: no in-force clause: in force from the date of issue and publication.",
+ "clauses": [
+  "after serial number 36A and the entries relating thereto, the following serial numbers and entries shall be inserted, namely: - (1) (2)   “36B Heading 9971 or Heading 9991 Services of insurance provid"
+ ],
+ "add": {
+  "taxRates": [
+   {
+    "id": "ctr12-2017-36b@06-2025",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9971",
+      "9991"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "12/2017 S.No. 36B: (inserted by 06/2025-CT(R))"
+    },
+    "exemptionBasis": "S.No. 36B of the Table to 12/2017-CT(R) as amended by 06/2025-CT(R)",
+    "rcmCategoryCode": null
+   }
+  ]
+ }
+}

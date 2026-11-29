@@ -1,0 +1,34 @@
+{
+ "notification": "30/2017-CT(R)",
+ "issued": "2017-09-29",
+ "effectiveFrom": "2017-09-29",
+ "sourceFile": "data/CBIC/30-2017-CTR-eng.pdf",
+ "verificationStatus": "primary_verified",
+ "treatment": "encoded",
+ "reason": "Amends 12/2017-CT(R). Heading-level effect: +1 / -0 exempt candidates from 1 serial clause(s); other clauses edit descriptions or conditions only. Date: no in-force clause: in force from the date of issue and publication.",
+ "clauses": [
+  "after serial number 9A: \"9B Chapter 99 ...\""
+ ],
+ "add": {
+  "taxRates": [
+   {
+    "id": "ctr12-2017-9b@30-2017",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "99"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "12/2017 S.No. 9B: Supply of services associated with transit cargo to Nepal and Bhutan (landlocked countries)"
+    },
+    "exemptionBasis": "S.No. 9B of the Table to 12/2017-CT(R) as amended by 30/2017-CT(R)",
+    "rcmCategoryCode": null
+   }
+  ]
+ }
+}

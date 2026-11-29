@@ -1,0 +1,126 @@
+{
+ "notification": "19/2021-CT(R)",
+ "issued": "2021-12-28",
+ "effectiveFrom": "2022-01-01",
+ "sourceFile": "data/CBIC/notfctn-19-2021-cgst-rate.pdf",
+ "verificationStatus": "primary_verified",
+ "treatment": "encoded",
+ "reason": "Amends 2/2017-CT(R). 6 clause(s) applied (extracted from the text and checked).",
+ "clauses": [
+  "against S. No. 22, for the entry in column (2), the entry “0303, 0304, 0305, 0306, 0307, 0308, 0309” shall be substituted;",
+  "against S. No. 43B, in column (3), for the entry, the entry “Vegetables provisionally preserved, but unsuitable in that state for immediate consumption” shall be substituted;",
+  "against S. No. 49, in column (3), for the entry, the entry “Other nuts, fresh such as Almonds, Hazelnuts or filberts (Corylus spp.), walnuts, Chestnuts (Castanea spp.), Pistachios, Macadamia nuts, Kola nuts (Cola spp.), Areca nuts, Pine nuts, fresh, whether or",
+  "after S. No. 97 and entries relating thereto, the following S. No. and entries shall be inserted, namely: - “97A 2009 89 Tender coconut water other than those put up in unit container and, - (a) bearing a registered brand name; or (b) bearing a brand name on w",
+  "S. No. 101 and the entries relating thereto shall be omitted;",
+  "against S. No. 141, for the entry in column (2), the entry “8807” shall be substituted;"
+ ],
+ "add": {
+  "taxRates": [
+   {
+    "id": "ctr2-2017-22@19-2021",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "0303",
+      "0304",
+      "0305",
+      "0306",
+      "0307",
+      "0308",
+      "0309"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 22: All goods [other than fresh or chilled] and other than those put up in unit container and, - (a) bearing a registered brand name; or (b) bearing a brand name on which an actionable claim or enforceable right in a court of law is available [other than those where any actionable claim or enforceable right in respect of such brand name has been foregone voluntarily], subject to the conditions as in t"
+    },
+    "exemptionBasis": "S.No. 22, Schedule to Notif. 2/2017-CT(R) as amended by 19/2021-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-43b@19-2021",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "0711"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 43B: Vegetables provisionally preserved (for example, by sulphur dioxide gas, in brine, in sulphur water or in other preservative solutions), but unsuitable in that state for immediate consumption [column (3) amended: against S. No. 43B, in column (3), for the entry, the entry “Vegetables provisionally preserved, but unsuitable in that state for immediate consumption” shall be substituted;]"
+    },
+    "exemptionBasis": "S.No. 43B, Schedule to Notif. 2/2017-CT(R) as amended by 19/2021-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-49@19-2021",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "0802"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 49: Other nuts, Other nuts, fresh such as Almonds, Hazelnuts or filberts (Coryius spp.), walnuts, Chestnuts (Castanea spp.), Pistachios, Macadamia nuts, Kola nuts (Cola spp.), Areca nuts, fresh, whether or not shelled or peeled [column (3) amended: against S. No. 49, in column (3), for the entry, the entry “Other nuts, fresh such as Almonds, Hazelnuts or filberts (Corylus spp.), walnuts, Chestnuts (Ca"
+    },
+    "exemptionBasis": "S.No. 49, Schedule to Notif. 2/2017-CT(R) as amended by 19/2021-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-97a",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "200989"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 97A: Tender coconut water other than those put up in unit container and, - (a) bearing a registered brand name; or (b) bearing a brand name on which an actionable claim or enforceable right in a court of law is available [other than those where any such actionable claim or enforceable right in respect of such brand name has been voluntarily foregone, subject to the conditions as specified in the ANNEXU"
+    },
+    "exemptionBasis": "S.No. 97A, Schedule to Notif. 2/2017-CT(R) as amended by 19/2021-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-141@19-2021",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "8807"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 141: Parts of goods of heading 8801"
+    },
+    "exemptionBasis": "S.No. 141, Schedule to Notif. 2/2017-CT(R) as amended by 19/2021-CT(R)",
+    "rcmCategoryCode": null
+   }
+  ]
+ },
+ "end": {
+  "taxRates": [
+   "ctr2-2017-22@42-2017",
+   "ctr2-2017-43b",
+   "ctr2-2017-49",
+   "ctr2-2017-101@28-2017",
+   "ctr2-2017-141"
+  ]
+ }
+}

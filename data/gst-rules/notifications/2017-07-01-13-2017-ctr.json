@@ -1,0 +1,9 @@
+{
+ "notification": "13/2017-CT(R)",
+ "issued": "2017-06-28",
+ "effectiveFrom": "2017-07-01",
+ "sourceFile": "data/CBIC/13-2017-CTR-eng.pdf",
+ "verificationStatus": "primary_verified",
+ "treatment": "deferred",
+ "reason": "Principal 13/2017-CT(R): reverse charge on services; categories are described in words with supplier and recipient, without SAC codes, so they are not encoded as code-prefix categories (choosing codes would be inventing law)."
+}

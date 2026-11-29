@@ -1,0 +1,155 @@
+{
+ "notification": "27/2018-CT(R)",
+ "issued": "2018-12-31",
+ "effectiveFrom": "2019-01-01",
+ "sourceFile": "data/CBIC/27-2018-CTR-eng.pdf",
+ "verificationStatus": "primary_verified",
+ "treatment": "encoded",
+ "reason": "Amends 11/2017-CT(R). Rate effect at heading level: +7 / -2 candidates from 6 rate clause(s); 11 text-only clause fragment(s) (descriptions, conditions, Explanations) change no rate.",
+ "clauses": [
+  "after item (iv) in column (3) and the entries relating thereto in columns (3), (4) and (5), the following shall be inserted, namely: -   “(iva) Transportation of passengers, with or without accompanie",
+  "against serial number 15, for item (vi) in column (3) and the entries relating thereto in columns (3), (4) and (5), the following shall be substituted, namely: -   “(vi) Service of third party insuran",
+  "against serial number 17, for item (viii) in column (3) and the entries relating thereto in columns (3), (4) and (5), the following shall be substituted, namely: -   “(viia) Leasing or renting of good",
+  "against item (ii) in column (3), for the entry in column (4), the entry “6” shall be substituted",
+  "after item (ii) in column (3) and the entries relating thereto in columns (3), (4) and (5), the following shall be inserted, namely: -   “(iia) Services by way of admission to exhibition of cinematogr",
+  "(i) after serial number 37: \"38. 9954 or 9983 or 9987 Service by way of construction or engineering or installation ... 9 -\""
+ ],
+ "add": {
+  "taxRates": [
+   {
+    "id": "ctr11-2017-15-vi-r6@27-2018",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9971"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 12.0,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "11/2017 S.No. 15 item (vi): (substituted by 27/2018-CT(R))"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr11-2017-15-vii-r9@27-2018",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9971"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 18.0,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "11/2017 S.No. 15 item (vii): (substituted by 27/2018-CT(R))"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr11-2017-17-viii-r9@27-2018",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9973"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 18.0,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "11/2017 S.No. 17 item (viii): (substituted by 27/2018-CT(R))"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr11-2017-34-ii-r6@27-2018",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9996"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 12.0,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "11/2017 S.No. 34 item (ii): Services by way of admission exhibition of cinematograph films where price of admission ticket is one hundred rupees or less."
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr11-2017-34-iia-r9@27-2018",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9996"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 18.0,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "11/2017 S.No. 34 item (iia): (inserted by 27/2018-CT(R))"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr11-2017-38---r9@27-2018",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9954",
+      "9983",
+      "9987"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 18.0,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "11/2017 S.No. 38 item (-): Construction, engineering, installation or other technical services in relation to setting up bio-gas, solar, wind, waste-to-energy and ocean energy plants/devices (read with S.No. 234 of Sch I of 1/2017)"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr11-2017-8-iva-r2_5@27-2018",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9964"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 5.0,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "11/2017 S.No. 8 item (iva): (inserted by 27/2018-CT(R))"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   }
+  ]
+ },
+ "end": {
+  "taxRates": [
+   "ctr11-2017-15-vi-r9@31-2017",
+   "ctr11-2017-34-ii-r9"
+  ]
+ }
+}

@@ -7,6 +7,7 @@ import type {
   TaxInvoiceResult,
 } from '../../domain/tax/types.js';
 import type { Cursor } from '../../lib/pagination.js';
+import { withUqc } from '../gst/uqc-reference.js';
 
 export interface CreditNoteHeaderInsert {
   correctionReason: string;
@@ -318,17 +319,21 @@ export const creditNotesRepository = {
       `INSERT INTO credit_note_lines (id, tenant_id, credit_note_id, invoice_line_id, outlet_id, document_date, line_no,
          item_id, item_name, hsn_code, unit, quantity, unit_price, discount, gross_amount, line_discount,
          taxable_amount, tax_rate_percent, cess_rate_percent, cgst, sgst, igst, cess, line_total,
-         supply_category, adjustment_kind)
+         supply_category, adjustment_kind, uqc)
        SELECT l.id, app.current_tenant_id(), $1, l."invoiceLineId", $2, $3, l."lineNo",
               l."itemId", l."itemName", l."hsnCode", l.unit, l.quantity, l."unitPrice", l.discount, l."grossAmount",
               l."lineDiscount", l."taxableAmount", l."taxRatePercent", l."cessRatePercent", l.cgst, l.sgst, l.igst,
-              l.cess, l."lineTotal", l."supplyCategory", l."adjustmentKind"
+              l.cess, l."lineTotal", l."supplyCategory", l."adjustmentKind",
+              -- A note reports in the unit of the line it corrects.
+              COALESCE(ol.uqc, it.uqc, l.uqc)
        FROM jsonb_to_recordset($4::jsonb) AS l(
          id uuid, "invoiceLineId" uuid, "lineNo" int, "itemId" uuid, "itemName" text, "hsnCode" text, unit text,
          quantity bigint, "unitPrice" bigint, discount jsonb, "grossAmount" bigint, "lineDiscount" bigint,
          "taxableAmount" bigint, "taxRatePercent" numeric, "cessRatePercent" numeric, cgst bigint, sgst bigint,
-         igst bigint, cess bigint, "lineTotal" bigint, "supplyCategory" text, "adjustmentKind" text)`,
-      [creditNoteId, outletId, documentDate, JSON.stringify(lines)],
+         igst bigint, cess bigint, "lineTotal" bigint, "supplyCategory" text, "adjustmentKind" text, uqc text)
+       LEFT JOIN invoice_lines ol ON ol.id = l."invoiceLineId"
+       LEFT JOIN items it ON it.id = l."itemId"`,
+      [creditNoteId, outletId, documentDate, JSON.stringify(withUqc(lines))],
     );
   },
 

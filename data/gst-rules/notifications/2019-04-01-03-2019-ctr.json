@@ -1,0 +1,187 @@
+{
+ "notification": "03/2019-CT(R)",
+ "issued": "2019-03-29",
+ "effectiveFrom": "2019-04-01",
+ "sourceFile": "data/CBIC/03-2019-CTR-eng.pdf",
+ "verificationStatus": "primary_verified",
+ "treatment": "encoded",
+ "reason": "Amends 11/2017-CT(R). Rate effect at heading level: +9 / -2 candidates from 4 rate clause(s); 9 text-only clause fragment(s) (descriptions, conditions, Explanations) change no rate. Also inserts Explanation clauses (xiii)-(xviii) and amends paragraph 2: no rate change.",
+ "clauses": [
+  "(ii)(a) against serial number 3, for item (i) ... substituted: items (i) 0.75, (ia) 3.75, (ib) 3.75, (ic) 0.75, (id) 3.75, (ie) 6, (if) 9 (read by hand: the item conditions cross-refer to (ie)/(if))",
+  "(ii)(b)a. item (ii) and the entries relating thereto in columns (3), (4) and (5) shall be omitted",
+  "(ii)(b)d. after item (v): \"(va) Composite supply of works contract ... 6\"",
+  "(d) after serial number 38: \"39. Chapter 99 Supply of services other than ... 9 -\""
+ ],
+ "add": {
+  "taxRates": [
+   {
+    "id": "ctr11-2017-3-i-r0_75@03-2019",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9954"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 1.5,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "11/2017 S.No. 3 item (i): Construction of affordable residential apartments by a promoter in a Residential Real Estate Project (RREP) commencing on or after 01.04.2019 or an ongoing RREP opting for the new rates"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr11-2017-3-ia-r3_75@03-2019",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9954"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 7.5,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "11/2017 S.No. 3 item (ia): Construction of residential apartments other than affordable by a promoter in an RREP commencing on or after 01.04.2019 or an ongoing RREP opting for the new rates"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr11-2017-3-ib-r3_75@03-2019",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9954"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 7.5,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "11/2017 S.No. 3 item (ib): Construction of commercial apartments by a promoter in a Residential Real Estate Project, new or ongoing as specified"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr11-2017-3-ic-r0_75@03-2019",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9954"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 1.5,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "11/2017 S.No. 3 item (ic): Construction of affordable residential apartments in a Real Estate Project (REP) other than RREP, new or ongoing as specified"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr11-2017-3-id-r3_75@03-2019",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9954"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 7.5,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "11/2017 S.No. 3 item (id): Construction of residential apartments other than affordable in an REP other than RREP, new or ongoing as specified"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr11-2017-3-ie-r6@03-2019",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9954"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 12.0,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "11/2017 S.No. 3 item (ie): Construction of an apartment in an ongoing project under the old works-contract rate items, where the promoter has not exercised the option for the new rates"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr11-2017-3-if-r9@03-2019",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9954"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 18.0,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "11/2017 S.No. 3 item (if): Construction of a complex, building, civil structure in an ongoing project (commercial or residential) where the promoter has not exercised the option, other than items (i) to (ie)"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr11-2017-3-va-r6@03-2019",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9954"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 12.0,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "11/2017 S.No. 3 item (va): Composite supply of works contract (specified civil works other than items (i)-(if)) inserted after item (v)"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr11-2017-39---r9@03-2019",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "99"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 18.0,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "11/2017 S.No. 39 item (-): Supply of services other than grant of development rights, long term lease of land or FSI by an unregistered person to a promoter, tax payable by the recipient under s.9(4) (7/2019-CT(R)); applies even where a more specific heading exists"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   }
+  ]
+ },
+ "end": {
+  "taxRates": [
+   "ctr11-2017-3-i-r9",
+   "ctr11-2017-3-ii-r9"
+  ]
+ }
+}

@@ -1,0 +1,9 @@
+{
+ "notification": "19/2023-CT(R)",
+ "issued": "2023-10-19",
+ "effectiveFrom": "2023-10-20",
+ "sourceFile": "data/CBIC/19-2023-CTR-eng.pdf",
+ "verificationStatus": "primary_verified",
+ "treatment": "no_rule_impact",
+ "reason": "Changes the supplier in S.No. 6 ('Any Chapter' used goods etc.) to exclude the Ministry of Railways; that row has no tariff code and is not encoded."
+}

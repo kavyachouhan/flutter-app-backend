@@ -399,7 +399,7 @@ describe('GSTR-9 portal file', () => {
     expect(out.issues.filter((i) => i.severity === 'error')).toEqual([]);
     expect(out.portalReady).toBe(false);
     expect(out.status).toBe('draft');
-    expect(out.verification).toBe('schema_checked_mapping_unverified');
+    expect(out.verification).toBe('schema_checked_mapping_tool_checked');
   });
 
   it('writes the period as the financial year', () => {

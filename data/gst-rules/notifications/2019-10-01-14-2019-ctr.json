@@ -1,0 +1,417 @@
+{
+ "notification": "14/2019-CT(R)",
+ "issued": "2019-09-30",
+ "effectiveFrom": "2019-10-01",
+ "sourceFile": "data/CBIC/14-2019-CTR-eng.pdf",
+ "verificationStatus": "primary_verified",
+ "treatment": "encoded",
+ "reason": "Amends 1/2017-CT(R). 27 clause(s) applied (extracted from the text and checked).",
+ "clauses": [
+  "S. No. 33A and the entries relating thereto shall be omitted;",
+  "against S. No. 164, in the entry in column (3), after item ii, the following item shall be inserted, namely: - “iii. Marine Fuel 0.5% (FO)”;",
+  "after S. No. 234B and the entries relating thereto, the following S. No. and entries shall be inserted, namely: - “234C 8509 Wet grinder consisting of stone as grinder”;",
+  "S. Nos. 235 to 242 and the entries relating thereto, shall be omitted; B.",
+  "after S. No. 80A and entries relating thereto, the following S. No. and entries shall be inserted namely: - “80AA 3923 or Woven and non-woven bags and sacks of polyethylene or polypropylene strips or the like, whether or not laminated, 6305 of a kind used for ",
+  "S. No. 201A and the entries relating thereto shall be omitted;",
+  "after S. No. 205 and the entries relating thereto, the following S. Nos. and entries shall be inserted, namely: - “205A 8601 Rail locomotives powered from an external source of electricity or by electric accumulators 205B 8602 Other rail locomotives; locomotiv",
+  "after S. No. 205 and the entries relating thereto, the following S. Nos. and entries shall be inserted, namely: - “205A 8601 Rail locomotives powered from an external source of electricity or by electric accumulators 205B 8602 Other rail locomotives; locomotiv",
+  "after S. No. 205 and the entries relating thereto, the following S. Nos. and entries shall be inserted, namely: - “205A 8601 Rail locomotives powered from an external source of electricity or by electric accumulators 205B 8602 Other rail locomotives; locomotiv",
+  "after S. No. 205 and the entries relating thereto, the following S. Nos. and entries shall be inserted, namely: - “205A 8601 Rail locomotives powered from an external source of electricity or by electric accumulators 205B 8602 Other rail locomotives; locomotiv",
+  "after S. No. 205 and the entries relating thereto, the following S. Nos. and entries shall be inserted, namely: - “205A 8601 Rail locomotives powered from an external source of electricity or by electric accumulators 205B 8602 Other rail locomotives; locomotiv",
+  "after S. No. 205 and the entries relating thereto, the following S. Nos. and entries shall be inserted, namely: - “205A 8601 Rail locomotives powered from an external source of electricity or by electric accumulators 205B 8602 Other rail locomotives; locomotiv",
+  "after S. No. 205 and the entries relating thereto, the following S. Nos. and entries shall be inserted, namely: - “205A 8601 Rail locomotives powered from an external source of electricity or by electric accumulators 205B 8602 Other rail locomotives; locomotiv",
+  "after S. No. 205 and the entries relating thereto, the following S. Nos. and entries shall be inserted, namely: - “205A 8601 Rail locomotives powered from an external source of electricity or by electric accumulators 205B 8602 Other rail locomotives; locomotiv",
+  "against S. No. 231B, in column (3), after the words “Slide fasteners”, the words “and parts thereof”, shall be inserted; C.",
+  "against S. No. 24A, in column (3), after the words “coconut water”, the words “and caffeinated beverages” shall be inserted;",
+  "against S. No. 108, in column (3), after the words “other closures, of plastics”, the brackets, words, letters and figures “(except the items covered in S. No. 80AA in Schedule II]), shall be inserted;",
+  "in S. No. 400, for the entry in column (3), the entry, “Following motor vehicles of length not exceeding 4000 mm, namely: - (a) Petrol, Liquefied petroleum gases (LPG) or compressed natural gas (CNG) driven vehicles of engine capacity not exceeding 1200cc; and",
+  "S. No. 446 and the entries relating thereto shall be omitted; D.",
+  "after S. No. 12 and the entries relating thereto, the following S. No. and the entries shall be inserted, namely: - “12A. 22029990 Caffeinated Beverages”; E.",
+  "S. No. 3 and the entries relating thereto shall be omitted;",
+  "S. No. 4 and the entries relating thereto shall be omitted; F.",
+  "in S. No. 2, for the entry in column (3), the entry, “precious stones (other than diamonds) and semi-precious stones, whether or not worked or graded but not strung, mounted or set; ungraded precious stones (other than diamonds) and semi-precious stones, tempo",
+  "S. No. 2A and the entries relating thereto shall be omitted;",
+  "in S. No. 3, for the entry in column (3), the entry, “Synthetic or reconstructed precious or semiprecious stones, whether or not worked or graded but not strung, mounted or set; ungraded synthetic or reconstructed precious or semiprecious stones, temporarily s",
+  "S. No. 4 and the entries relating thereto, shall be omitted;",
+  "A(iii) against S. No. 224, column (2): \"63 [other than 6305 32 00, 6305 33 00, 6309]\" (closing quote missing)"
+ ],
+ "add": {
+  "taxRates": [
+   {
+    "id": "ctr1-2017-s1-164@14-2019",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "2710"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 5,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "Sch. I S.No. 164: (a) kerosene oil PDS, (b) The following bunker fuels for use in ships or vessels, namely, i. IFO 180 CST ii. IFO 380 CST [column (3) amended: against S. No. 164, in the entry in column (3), after item ii, the following item shall be inserted, namely: - “iii. Marine Fuel 0.5% (FO)”;]"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr1-2017-s1-234c",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "8509"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 5,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "Sch. I S.No. 234C: Wet grinder consisting of stone as grinder"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr1-2017-s2-80aa",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "3923"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 12,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "Sch. II S.No. 80AA: Woven and non-woven bags and sacks of polyethylene or polypropylene strips or the like, whether or not laminated, 6305 of a kind used for packing of goods"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr1-2017-s2-205a",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "8601"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 12,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "Sch. II S.No. 205A: Rail locomotives powered from an external source of electricity or by electric accumulators"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr1-2017-s2-205b",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "8602"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 12,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "Sch. II S.No. 205B: Other rail locomotives; locomotive tenders; such as Diesel- electric locomotives, Steam locomotives and tenders thereof"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr1-2017-s2-205c",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "8603"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 12,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "Sch. II S.No. 205C: Self-propelled railway or tramway coaches, vans and trucks, other than those of heading 8604"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr1-2017-s2-205d",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "8604"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 12,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "Sch. II S.No. 205D: Railway or tramway maintenance or service vehicles, whether or not self-propelled (for example, workshops, cranes, ballast tampers, track liners, testing coaches and track inspection vehicles)"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr1-2017-s2-205e",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "8605"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 12,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "Sch. II S.No. 205E: Railway or tramway passenger coaches, not self-propelled; luggage vans, post office coaches and other special purpose railway or tramway coaches, not self-propelled (excluding those of heading 8604)"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr1-2017-s2-205f",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "8606"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 12,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "Sch. II S.No. 205F: Railway or tramway goods vans and wagons, not self- propelled"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr1-2017-s2-205g",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "8607"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 12,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "Sch. II S.No. 205G: Parts of railway or tramway locomotives or rolling-stock; such as Bogies, bissel-bogies, axles and wheels, and parts thereof"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr1-2017-s2-205h",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "8608"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 12,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "Sch. II S.No. 205H: Railway or tramway track fixtures and fittings; mechanical (including electro-mechanical) signalling, safety or traffic control equipment for railways, tramways, roads, inland waterways, parking facilities, port installations or airfields; parts of the foregoing"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr1-2017-s2-231b@14-2019",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "9607"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 12,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "Sch. II S.No. 231B: Slide fastenersand parts thereof"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr1-2017-s3-24a@14-2019",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "22029100",
+      "22029990"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 18,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "Sch. III S.No. 24A: Other non-alcoholic beverages [other than tender coconut waterand caffeinated beverages]"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr1-2017-s3-108@14-2019",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "3923"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 18,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "Sch. III S.No. 108: Articles for the conveyance or packing of goods, of plastics; stoppers, lids, caps and other closures, of plastics [column (3) amended: against S. No. 108, in column (3), after the words “other closures, of plastics”, the brackets, words, letters and figures “(except the items covered in S. No. 80AA in Schedule II]), shall be inserted;]"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr1-2017-s3-400@14-2019",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "8703"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 18,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "Sch. III S.No. 400: Following motor vehicles of length not exceeding 4000 mm, namely: - (a) Petrol, Liquefied petroleum gases (LPG) or compressed natural gas (CNG) driven vehicles of engine capacity not exceeding 1200cc; and (b) Diesel driven vehicles of engine capacity not exceeding 1500 cc for persons with orthopedic physical disability, subject to the condition that an officer not below the rank of Deputy Secretar"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr1-2017-s4-12a",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "22029990"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 28,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "Sch. IV S.No. 12A: Caffeinated Beverages"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr1-2017-s6-2@14-2019",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "7103"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 0.25,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "Sch. VI S.No. 2: precious stones (other than diamonds) and semi-precious stones, whether or not worked or graded but not strung, mounted or set; ungraded precious stones (other than diamonds) and semi-precious stones, temporarily strung for convenience of transport"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr1-2017-s6-3@14-2019",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "7104"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 0.25,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "Sch. VI S.No. 3: Synthetic or reconstructed precious or semiprecious stones, whether or not worked or graded but not strung, mounted or set; ungraded synthetic or reconstructed precious or semiprecious stones, temporarily strung for convenience of transport"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr1-2017-s1-224@14-2019",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "63"
+     ],
+     "excludePrefixes": [
+      "63053200",
+      "63053300",
+      "6309"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 5,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "Sch. I S.No. 224: Other made up textile articles, sets, of sale value not exceeding Rs. 1000 per piece"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   }
+  ]
+ },
+ "end": {
+  "taxRates": [
+   "ctr1-2017-s1-33a",
+   "ctr1-2017-s1-164@34-2017",
+   "ctr1-2017-s1-235",
+   "ctr1-2017-s1-236",
+   "ctr1-2017-s1-237",
+   "ctr1-2017-s1-238",
+   "ctr1-2017-s1-239",
+   "ctr1-2017-s1-240",
+   "ctr1-2017-s1-241",
+   "ctr1-2017-s1-242",
+   "ctr1-2017-s2-201a",
+   "ctr1-2017-s2-231b",
+   "ctr1-2017-s3-24a",
+   "ctr1-2017-s3-108",
+   "ctr1-2017-s3-400",
+   "ctr1-2017-s3-446@18-2018",
+   "ctr1-2017-s5-3@06-2018",
+   "ctr1-2017-s5-4@06-2018",
+   "ctr1-2017-s6-2@06-2018",
+   "ctr1-2017-s6-2a",
+   "ctr1-2017-s6-3@06-2018",
+   "ctr1-2017-s6-4",
+   "ctr1-2017-s1-224@24-2018"
+  ]
+ }
+}

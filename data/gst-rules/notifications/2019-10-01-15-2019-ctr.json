@@ -1,0 +1,53 @@
+{
+ "notification": "15/2019-CT(R)",
+ "issued": "2019-09-30",
+ "effectiveFrom": "2019-10-01",
+ "sourceFile": "data/CBIC/15-2019-CTR-eng.pdf",
+ "verificationStatus": "primary_verified",
+ "treatment": "encoded",
+ "reason": "Amends 2/2017-CT(R). 2 clause(s) applied (extracted from the text and checked).",
+ "clauses": [
+  "after S. No. 57 and the entries relating thereto, the following S. No. and the entries shall be inserted, namely: - “57A 0813 Tamarind dried”;",
+  "after S. No. 114B and the entries relating thereto, the following S. No. and the entries shall be inserted, namely: - “114C 46 Plates and cups made up of all kinds of leaves/ flowers/bark”;"
+ ],
+ "add": {
+  "taxRates": [
+   {
+    "id": "ctr2-2017-57a",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "0813"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 57A: Tamarind dried"
+    },
+    "exemptionBasis": "S.No. 57A, Schedule to Notif. 2/2017-CT(R) as amended by 15/2019-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr2-2017-114c",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "46"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 114C: Plates and cups made up of all kinds of leaves/ flowers/bark"
+    },
+    "exemptionBasis": "S.No. 114C, Schedule to Notif. 2/2017-CT(R) as amended by 15/2019-CT(R)",
+    "rcmCategoryCode": null
+   }
+  ]
+ }
+}

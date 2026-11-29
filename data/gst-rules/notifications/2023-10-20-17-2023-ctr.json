@@ -1,0 +1,101 @@
+{
+ "notification": "17/2023-CT(R)",
+ "issued": "2023-10-19",
+ "effectiveFrom": "2023-10-20",
+ "sourceFile": "data/CBIC/17-2023-CTR-eng.pdf",
+ "verificationStatus": "primary_verified",
+ "treatment": "encoded",
+ "reason": "Amends 1/2017-CT(R). 5 clause(s) applied (extracted from the text and checked).",
+ "clauses": [
+  "after S. No. 92 and the entries relating thereto, the following S. No. and entries shall be inserted, namely: -   “92A. 1703 Molasses”;",
+  "after S. No. 96 and the entries relating thereto, the following S. No. and entries shall be inserted, namely: -   “96A. 1901 Food preparation of millet flour, in powder form, containing at least 70% millets by weight, pre-packaged and labelled”;",
+  "against S. No. 13, in column (3), for the words and figures “of heading 1905”, the words and figures “of heading 1905; food preparation of millet flour, in powder form, containing at least 70% millets by weight, pre-packaged and labelled ” shall be substituted",
+  "after S. No. 25 and the entries relating thereto, the following S. No. and entries shall be inserted, namely: -   “25A. 2207 10 Spirits for industrial use”;",
+  "S. No. 1 and the entries relating thereto shall be omitted."
+ ],
+ "add": {
+  "taxRates": [
+   {
+    "id": "ctr1-2017-s1-92a",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "1703"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 5,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "Sch. I S.No. 92A: Molasses"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr1-2017-s1-96a",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "1901"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 5,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "Sch. I S.No. 96A: Food preparation of millet flour, in powder form, containing at least 70% millets by weight, pre-packaged and labelled"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr1-2017-s3-13@17-2023",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "1901"
+     ],
+     "excludePrefixes": [
+      "19012000"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 18,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "Sch. III S.No. 13: Malt extract, food preparations of flour, groats, meal, starch or malt extract, not containing cocoa or containing less than 40% by weight of cocoa calculated on a totally defatted basis, not elsewhere specified or included; food preparations of goods of heading 0401 to 0404, not containing cocoa or containing less than 5% by weight of cocoa calculated on a totally defatted basis not elsewhere spe"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr1-2017-s3-25a",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "220710"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 18,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "Sch. III S.No. 25A: Spirits for industrial use"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   }
+  ]
+ },
+ "end": {
+  "taxRates": [
+   "ctr1-2017-s3-13@41-2017",
+   "ctr1-2017-s4-1"
+  ]
+ }
+}

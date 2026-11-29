@@ -1,0 +1,668 @@
+{
+ "notification": "08/2021-CT(R)",
+ "issued": "2021-09-30",
+ "effectiveFrom": "2021-10-01",
+ "sourceFile": "data/CBIC/notfctn-08-2021-cgst-rate.pdf",
+ "verificationStatus": "primary_verified",
+ "treatment": "encoded",
+ "reason": "Amends 1/2017-CT(R). 39 clause(s) applied (extracted from the text and checked). Also inserts items in Lists 1 and 3 appended to Schedule I (descriptive lists; no code or rate change).",
+ "clauses": [
+  "after S. No. 71 and the entries relating thereto, the following S. No. and entries shall be inserted, namely: - “71A 1209 Tamarind seeds meant for any use other than sowing”;",
+  "S. Nos. 138 to 148 and the entries relating thereto shall be omitted;",
+  "after S. No. 186 and the entries relating thereto, the following S. No. and entries shall be inserted, namely: - “186A 3826 Bio-diesel supplied to Oil Marketing Companies for blending with High Speed Diesel”;",
+  "S. No. 187A and the entries relating thereto shall be omitted;",
+  "S. No. 234 and the entries relating thereto shall be omitted;",
+  "against S. No. 80A, in column (3), for the entry, the following entry shall be substituted, namely: - “Bio-diesel (other than bio-diesel supplied to Oil Marketing Companies for blending with High Speed Diesel)”;",
+  "S. No. 122 and the entries relating thereto shall be omitted;",
+  "S. Nos. 127 to 132 and the entries relating thereto shall be omitted;",
+  "after S. No. 201 and the entries relating thereto, the following S. No. and entries shall be inserted, namely: - “201A 84, 85 or 94 Following renewable energy devices and parts for their manufacture:- (a) Bio-gas plant; (b) Solar power based devices; (c) Solar",
+  "S. Nos. 205A to 205H and the entries relating thereto shall be omitted;",
+  "S. No. 232 and the entries relating thereto shall be omitted;",
+  "after S. No. 26B and the entries relating thereto, the following S. No. and entries shall be inserted, namely: - “26C 2601 Iron ores and concentrates, including roasted iron pyrites. 26D 2602 Manganese ores and concentrates, including ferruginous manganese ore",
+  "after S. No. 26B and the entries relating thereto, the following S. No. and entries shall be inserted, namely: - “26C 2601 Iron ores and concentrates, including roasted iron pyrites. 26D 2602 Manganese ores and concentrates, including ferruginous manganese ore",
+  "after S. No. 26B and the entries relating thereto, the following S. No. and entries shall be inserted, namely: - “26C 2601 Iron ores and concentrates, including roasted iron pyrites. 26D 2602 Manganese ores and concentrates, including ferruginous manganese ore",
+  "after S. No. 26B and the entries relating thereto, the following S. No. and entries shall be inserted, namely: - “26C 2601 Iron ores and concentrates, including roasted iron pyrites. 26D 2602 Manganese ores and concentrates, including ferruginous manganese ore",
+  "after S. No. 26B and the entries relating thereto, the following S. No. and entries shall be inserted, namely: - “26C 2601 Iron ores and concentrates, including roasted iron pyrites. 26D 2602 Manganese ores and concentrates, including ferruginous manganese ore",
+  "after S. No. 26B and the entries relating thereto, the following S. No. and entries shall be inserted, namely: - “26C 2601 Iron ores and concentrates, including roasted iron pyrites. 26D 2602 Manganese ores and concentrates, including ferruginous manganese ore",
+  "after S. No. 26B and the entries relating thereto, the following S. No. and entries shall be inserted, namely: - “26C 2601 Iron ores and concentrates, including roasted iron pyrites. 26D 2602 Manganese ores and concentrates, including ferruginous manganese ore",
+  "after S. No. 26B and the entries relating thereto, the following S. No. and entries shall be inserted, namely: - “26C 2601 Iron ores and concentrates, including roasted iron pyrites. 26D 2602 Manganese ores and concentrates, including ferruginous manganese ore",
+  "after S. No. 26B and the entries relating thereto, the following S. No. and entries shall be inserted, namely: - “26C 2601 Iron ores and concentrates, including roasted iron pyrites. 26D 2602 Manganese ores and concentrates, including ferruginous manganese ore",
+  "after S. No. 26B and the entries relating thereto, the following S. No. and entries shall be inserted, namely: - “26C 2601 Iron ores and concentrates, including roasted iron pyrites. 26D 2602 Manganese ores and concentrates, including ferruginous manganese ore",
+  "after S. No. 101 and the entries relating thereto, the following S. No. and entries shall be inserted, namely: - “101A 3915 Waste, Parings and Scrap, of Plastics.”;",
+  "for S. No. 153A and the entries relating thereto, the following S. No. and the entries shall be substituted, namely: - “153A. 4819 Cartons, boxes, cases, bags and other packing containers, of paper, paperboard, cellulose wadding or webs of cellulose fibres; bo",
+  "after S. No. 157 and the entries relating thereto, the following S. No. and entries shall be inserted, namely: - “157A. 4906 00 00 Plans and drawings for architectural, engineering, industrial, commercial, topographical or similar purposes, being originals dra",
+  "after S. No. 157 and the entries relating thereto, the following S. No. and entries shall be inserted, namely: - “157A. 4906 00 00 Plans and drawings for architectural, engineering, industrial, commercial, topographical or similar purposes, being originals dra",
+  "after S. No. 157 and the entries relating thereto, the following S. No. and entries shall be inserted, namely: - “157A. 4906 00 00 Plans and drawings for architectural, engineering, industrial, commercial, topographical or similar purposes, being originals dra",
+  "after S. No. 157 and the entries relating thereto, the following S. No. and entries shall be inserted, namely: - “157A. 4906 00 00 Plans and drawings for architectural, engineering, industrial, commercial, topographical or similar purposes, being originals dra",
+  "after S. No. 157 and the entries relating thereto, the following S. No. and entries shall be inserted, namely: - “157A. 4906 00 00 Plans and drawings for architectural, engineering, industrial, commercial, topographical or similar purposes, being originals dra",
+  "after S. No. 157 and the entries relating thereto, the following S. No. and entries shall be inserted, namely: - “157A. 4906 00 00 Plans and drawings for architectural, engineering, industrial, commercial, topographical or similar purposes, being originals dra",
+  "after S. No. 398 and the entries relating thereto, the following S. No. and entries shall be inserted, namely: - “398A 8601 Rail locomotives powered from an external source of electricity or by electric accumulators. 398B 8602 Other rail locomotives; locomotiv",
+  "after S. No. 398 and the entries relating thereto, the following S. No. and entries shall be inserted, namely: - “398A 8601 Rail locomotives powered from an external source of electricity or by electric accumulators. 398B 8602 Other rail locomotives; locomotiv",
+  "after S. No. 398 and the entries relating thereto, the following S. No. and entries shall be inserted, namely: - “398A 8601 Rail locomotives powered from an external source of electricity or by electric accumulators. 398B 8602 Other rail locomotives; locomotiv",
+  "after S. No. 398 and the entries relating thereto, the following S. No. and entries shall be inserted, namely: - “398A 8601 Rail locomotives powered from an external source of electricity or by electric accumulators. 398B 8602 Other rail locomotives; locomotiv",
+  "after S. No. 398 and the entries relating thereto, the following S. No. and entries shall be inserted, namely: - “398A 8601 Rail locomotives powered from an external source of electricity or by electric accumulators. 398B 8602 Other rail locomotives; locomotiv",
+  "after S. No. 398 and the entries relating thereto, the following S. No. and entries shall be inserted, namely: - “398A 8601 Rail locomotives powered from an external source of electricity or by electric accumulators. 398B 8602 Other rail locomotives; locomotiv",
+  "after S. No. 398 and the entries relating thereto, the following S. No. and entries shall be inserted, namely: - “398A 8601 Rail locomotives powered from an external source of electricity or by electric accumulators. 398B 8602 Other rail locomotives; locomotiv",
+  "after S. No. 398 and the entries relating thereto, the following S. No. and entries shall be inserted, namely: - “398A 8601 Rail locomotives powered from an external source of electricity or by electric accumulators. 398B 8602 Other rail locomotives; locomotiv",
+  "against S. No. 447, in column (3), for the entry, the entry “Ball point pens; felt tipped and other porous-tipped pens and markers; fountain pens; stylograph pens and other pens; duplicating stylos; pen holders, pencil holders and similar holders; parts (inclu",
+  "after S. No. 12A and the entries relating thereto, the following S. No. and entries shall be inserted, namely: - “12B 2202 Carbonated Beverages of Fruit Drink or Carbonated Beverages with Fruit Juice.”;"
+ ],
+ "add": {
+  "taxRates": [
+   {
+    "id": "ctr1-2017-s1-71a",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "1209"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 5,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "Sch. I S.No. 71A: Tamarind seeds meant for any use other than sowing"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr1-2017-s1-186a",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "3826"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 5,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "Sch. I S.No. 186A: Bio-diesel supplied to Oil Marketing Companies for blending with High Speed Diesel"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr1-2017-s2-80a@08-2021",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "3826"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 12,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "Sch. II S.No. 80A: Bio-diesel [column (3) amended: against S. No. 80A, in column (3), for the entry, the following entry shall be substituted, namely: - “Bio-diesel (other than bio-diesel supplied to Oil Marketing Companies for blending with High Speed Diesel)”;]"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr1-2017-s2-201a~2",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "84",
+      "85",
+      "94"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 12,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "Sch. II S.No. 201A: Following renewable energy devices and parts for their manufacture:- (a) Bio-gas plant; (b) Solar power based devices; (c) Solar power generator; (d) Wind mills, Wind Operated Electricity Generator (WOEG); (e) Waste to energy plants / devices; (f) Solar lantern / solar lamp; (g) Ocean waves/tidal waves energy devices/plants; (h) Photo voltaic cells, whether or not assembled in modules or made up i"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr1-2017-s3-26c",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "2601"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 18,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "Sch. III S.No. 26C: Iron ores and concentrates, including roasted iron pyrites"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr1-2017-s3-26d",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "2602"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 18,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "Sch. III S.No. 26D: Manganese ores and concentrates, including ferruginous manganese ores and concentrates with a manganese content of 20% or more, calculated on the dry weight"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr1-2017-s3-26e",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "2603"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 18,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "Sch. III S.No. 26E: Copper ores and concentrates"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr1-2017-s3-26f",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "2604"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 18,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "Sch. III S.No. 26F: Nickel ores and concentrates"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr1-2017-s3-26g",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "2605"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 18,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "Sch. III S.No. 26G: Cobalt ores and concentrates"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr1-2017-s3-26h",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "2606"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 18,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "Sch. III S.No. 26H: Aluminium ores and concentrates"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr1-2017-s3-26i",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "2607"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 18,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "Sch. III S.No. 26I: Lead ores and concentrates"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr1-2017-s3-26j",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "2608"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 18,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "Sch. III S.No. 26J: Zinc ores and concentrates"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr1-2017-s3-26k",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "2609"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 18,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "Sch. III S.No. 26K: Tin ores and concentrates"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr1-2017-s3-26l",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "2610"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 18,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "Sch. III S.No. 26L: Chromium ores and concentrates"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr1-2017-s3-101a",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "3915"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 18,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "Sch. III S.No. 101A: Waste, Parings and Scrap, of Plastics"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr1-2017-s3-153a@08-2021",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "4819"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 18,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "Sch. III S.No. 153A: Cartons, boxes, cases, bags and other packing containers, of paper, paperboard, cellulose wadding or webs of cellulose fibres; box files, letter trays, and similar articles, of paper or paperboard of a kind used in offices, shops or the like"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr1-2017-s3-157a",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "49060000"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 18,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "Sch. III S.No. 157A: Plans and drawings for architectural, engineering, industrial, commercial, topographical or similar purposes, being originals drawn by hand; hand-written texts; photographic reproductions on sensitised paper and carbon copies of the foregoing"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr1-2017-s3-157b",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "4907"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 18,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "Sch. III S.No. 157B: Unused postage, revenue or similar stamps of current or new issue in the country in which they have, or will have, a recognised face value; stamp-impressed paper; banknotes; cheque forms; stock, share or bond certificates and similar documents of title (other than Duty Credit Scrips)"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr1-2017-s3-157c",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "4908"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 18,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "Sch. III S.No. 157C: Transfers (decalcomanias)"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr1-2017-s3-157d",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "4909"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 18,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "Sch. III S.No. 157D: Printed or illustrated postcards; printed cards bearing personal greetings, messages or announcements, whether or not illustrated, with or without envelopes or trimmings"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr1-2017-s3-157e",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "4910"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 18,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "Sch. III S.No. 157E: Calendars of any kind, printed, including calendar blocks"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr1-2017-s3-157f",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "4911"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 18,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "Sch. III S.No. 157F: Other printed matter, including printed pictures and photographs; such as Trade advertising material, Commercial catalogues and the like, printed Posters, Commercial catalogues, Printed inlay cards, Pictures, designs and photographs, Plan and drawings for architectural engineering, industrial, commercial, topographical or similar purposes reproduced with the aid of computer or any other devices"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr1-2017-s3-398a",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "8601"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 18,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "Sch. III S.No. 398A: Rail locomotives powered from an external source of electricity or by electric accumulators"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr1-2017-s3-398b",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "8602"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 18,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "Sch. III S.No. 398B: Other rail locomotives; locomotive tenders; such as Diesel electric locomotives, Steam locomotives and tenders thereof"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr1-2017-s3-398c",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "8603"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 18,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "Sch. III S.No. 398C: Self-propelled railway or tramway coaches, vans and trucks, other than those of heading8604"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr1-2017-s3-398d",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "8604"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 18,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "Sch. III S.No. 398D: Railway or tramway maintenance or service vehicles, whether or not self-propelled (for example, workshops, cranes, ballast tampers, track liners, testing coaches and track inspection vehicles)"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr1-2017-s3-398e",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "8605"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 18,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "Sch. III S.No. 398E: Railway or tramway passenger coaches, not self-propelled; luggage vans, post office coaches and other special purpose railway or tramway coaches, not self-propelled (excluding those of heading 8604)"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr1-2017-s3-398f",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "8606"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 18,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "Sch. III S.No. 398F: Railway or tramway goods vans and wagons, not self-propelled"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr1-2017-s3-398g",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "8607"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 18,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "Sch. III S.No. 398G: Parts of railway or tramway locomotives or rolling-stock; such as Bogies, bissel-bogies, axles and wheels, and parts thereof"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr1-2017-s3-398h",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "8608"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 18,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "Sch. III S.No. 398H: Railway or tramway track fixtures and fittings; mechanical (including electro-mechanical) signalling, safety or traffic control equipment for railways, tramways, roads, inland waterways, parking facilities, port installations or airfields; parts of the foregoing"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr1-2017-s3-447@08-2021",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "9608"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 18,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "Sch. III S.No. 447: Fountain pens, stylograph pens and other pens [column (3) amended: against S. No. 447, in column (3), for the entry, the entry “Ball point pens; felt tipped and other porous-tipped pens and markers; fountain pens; stylograph pens and other pens; duplicating stylos; pen holders, pencil holders and similar holders; parts (including caps and clips) of the foregoing ar]"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr1-2017-s4-12b",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "2202"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 28,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "Sch. IV S.No. 12B: Carbonated Beverages of Fruit Drink or Carbonated Beverages with Fruit Juice"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   }
+  ]
+ },
+ "end": {
+  "taxRates": [
+   "ctr1-2017-s1-138",
+   "ctr1-2017-s1-139",
+   "ctr1-2017-s1-140",
+   "ctr1-2017-s1-141",
+   "ctr1-2017-s1-142",
+   "ctr1-2017-s1-143",
+   "ctr1-2017-s1-144",
+   "ctr1-2017-s1-145",
+   "ctr1-2017-s1-146",
+   "ctr1-2017-s1-147",
+   "ctr1-2017-s1-148",
+   "ctr1-2017-s1-187a",
+   "ctr1-2017-s1-234@24-2018",
+   "ctr1-2017-s2-80a",
+   "ctr1-2017-s2-122",
+   "ctr1-2017-s2-127",
+   "ctr1-2017-s2-128@27-2017",
+   "ctr1-2017-s2-129",
+   "ctr1-2017-s2-130",
+   "ctr1-2017-s2-131",
+   "ctr1-2017-s2-132",
+   "ctr1-2017-s2-205a",
+   "ctr1-2017-s2-205b",
+   "ctr1-2017-s2-205c",
+   "ctr1-2017-s2-205d",
+   "ctr1-2017-s2-205e",
+   "ctr1-2017-s2-205f",
+   "ctr1-2017-s2-205g",
+   "ctr1-2017-s2-205h",
+   "ctr1-2017-s2-232",
+   "ctr1-2017-s3-153a",
+   "ctr1-2017-s3-447"
+  ]
+ }
+}

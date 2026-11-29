@@ -1,0 +1,34 @@
+{
+ "notification": "18/2023-CT(R)",
+ "issued": "2023-10-19",
+ "effectiveFrom": "2023-10-20",
+ "sourceFile": "data/CBIC/18-2023-CTR-eng.pdf",
+ "verificationStatus": "primary_verified",
+ "treatment": "encoded",
+ "reason": "Amends 2/2017-CT(R). 1 clause(s) applied (extracted from the text and checked).",
+ "clauses": [
+  "in the Schedule, after S. No. 94 and the entries relating thereto, the following S. No. and entries shall be inserted, namely: -   “94A. 1901 Food preparation of millet flour, in powder form, containing at least 70% millets by weight, other than pre-packaged a"
+ ],
+ "add": {
+  "taxRates": [
+   {
+    "id": "ctr2-2017-94a",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "1901"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "S.No. 94A: Food preparation of millet flour, in powder form, containing at least 70% millets by weight, other than pre-packaged and labelled"
+    },
+    "exemptionBasis": "S.No. 94A, Schedule to Notif. 2/2017-CT(R) as amended by 18/2023-CT(R)",
+    "rcmCategoryCode": null
+   }
+  ]
+ }
+}

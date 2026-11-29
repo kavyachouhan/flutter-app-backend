@@ -1,0 +1,34 @@
+{
+ "notification": "07/2024-CT(R)",
+ "issued": "2024-10-08",
+ "effectiveFrom": "2024-10-10",
+ "sourceFile": "data/CBIC/CTR-07-2024.pdf",
+ "verificationStatus": "primary_verified",
+ "treatment": "encoded",
+ "reason": "Amends 11/2017-CT(R). Rate effect at heading level: +1 / -0 candidates from 1 rate clause(s); 1 text-only clause fragment(s) (descriptions, conditions, Explanations) change no rate.",
+ "clauses": [
+  "in the Table, against serial number 8, (i) after item (iva) and the entries relating thereto in columns (3), (4) and (5), the following item and entries relating thereto in columns (3), (4) and (5) sh"
+ ],
+ "add": {
+  "taxRates": [
+   {
+    "id": "ctr11-2017-8-ivb-r2_5@07-2024",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9964"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 5.0,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "11/2017 S.No. 8 item (ivb): (inserted by 07/2024-CT(R))"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   }
+  ]
+ }
+}

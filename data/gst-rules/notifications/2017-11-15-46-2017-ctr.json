@@ -1,0 +1,40 @@
+{
+ "notification": "46/2017-CT(R)",
+ "issued": "2017-11-14",
+ "effectiveFrom": "2017-11-15",
+ "sourceFile": "data/CBIC/46-2017-CTR-eng.pdf",
+ "verificationStatus": "primary_verified",
+ "treatment": "encoded",
+ "reason": "Amends 11/2017-CT(R). Rate effect at heading level: +1 / -1 candidates from 2 rate clause(s); 5 text-only clause fragment(s) (descriptions, conditions, Explanations) change no rate.",
+ "clauses": [
+  "for item (i) in column (3) and the entries relating thereto in columns (3), (4) and (5), the following shall be substituted, namely:-   “(i) Supply, by way of or as part of any service or in any other",
+  "for item (iii) in column (3) and the entries relating thereto in columns (3), (4) and (5), the following shall be substituted, namely:-   “(iii) Supply, by way of or as part of any service or in any o"
+ ],
+ "add": {
+  "taxRates": [
+   {
+    "id": "ctr11-2017-7-i-r2_5@46-2017",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9963"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 5.0,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "11/2017 S.No. 7 item (i): (substituted by 46/2017-CT(R))"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   }
+  ]
+ },
+ "end": {
+  "taxRates": [
+   "ctr11-2017-7-i-r6"
+  ]
+ }
+}

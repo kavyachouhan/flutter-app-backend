@@ -1,0 +1,39 @@
+{
+ "notification": "01/2021-CT(R)",
+ "issued": "2021-06-02",
+ "effectiveFrom": "2021-06-02",
+ "sourceFile": "data/CBIC/01-2021-CTR-eng.pdf",
+ "verificationStatus": "primary_verified",
+ "treatment": "encoded",
+ "reason": "Amends 1/2017-CT(R). 1 clause(s) applied (extracted from the text and checked). Inserts item 231 in List 1 appended to Schedule I (descriptive list; no code or rate change).",
+ "clauses": [
+  "against S. No. 259A, for the entry in column (2), the entry “9503” shall be substituted; (b) after Schedule I, in the List 1,after S. No. 230 and the entries relating thereto, the following shall be inserted, namely- “(231). Diethylcarbamazine ”."
+ ],
+ "add": {
+  "taxRates": [
+   {
+    "id": "ctr1-2017-s1-259a@01-2021",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "9503"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 5,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "Sch. I S.No. 259A: Toy balloons made of natural rubber latex"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   }
+  ]
+ },
+ "end": {
+  "taxRates": [
+   "ctr1-2017-s1-259a@41-2017"
+  ]
+ }
+}

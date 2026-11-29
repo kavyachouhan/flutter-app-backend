@@ -14,7 +14,12 @@ export type MapperVerification =
    * key is which row of the form is a reading, not a confirmed pairing (no sample file exists).
    * Exports are labelled draft.
    */
-  | 'schema_checked_mapping_unverified';
+  | 'schema_checked_mapping_unverified'
+  /**
+   * As above, and the key-to-row pairing was read from the import and export code of GSTN's own
+   * offline tool. Still a draft: no file the portal or the tool produced has been compared.
+   */
+  | 'schema_checked_mapping_tool_checked';
 
 export interface MapperIssue {
   readonly severity: 'error' | 'warning';

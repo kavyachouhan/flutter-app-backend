@@ -1,0 +1,34 @@
+{
+ "notification": "13/2023-CT(R)",
+ "issued": "2023-10-19",
+ "effectiveFrom": "2023-10-20",
+ "sourceFile": "data/CBIC/13-2023-CTR-eng.pdf",
+ "verificationStatus": "primary_verified",
+ "treatment": "encoded",
+ "reason": "Amends 12/2017-CT(R). Heading-level effect: +1 / -0 exempt candidates from 1 serial clause(s); other clauses edit descriptions or conditions only.",
+ "clauses": [
+  "after serial number 3A: \"3B Chapter 99 Services provided to a Governmental Authority ...\""
+ ],
+ "add": {
+  "taxRates": [
+   {
+    "id": "ctr12-2017-3b@13-2023",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "99"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "12/2017 S.No. 3B: Services provided to a Governmental Authority by way of specified activities in relation to functions entrusted under Article 243G/243W"
+    },
+    "exemptionBasis": "S.No. 3B of the Table to 12/2017-CT(R) as amended by 13/2023-CT(R)",
+    "rcmCategoryCode": null
+   }
+  ]
+ }
+}

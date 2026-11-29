@@ -1,0 +1,9 @@
+{
+ "notification": "17/2017-CT(R)",
+ "issued": "2017-06-28",
+ "effectiveFrom": "2017-07-01",
+ "sourceFile": "data/CBIC/17-2017-CTR-eng.pdf",
+ "verificationStatus": "primary_verified",
+ "treatment": "deferred",
+ "reason": "Principal 17/2017-CT(R): services on which the e-commerce operator pays tax under s.9(5); categories are described in words without SAC codes, so they are not encoded as code-prefix categories."
+}

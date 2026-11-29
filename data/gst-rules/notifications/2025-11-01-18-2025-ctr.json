@@ -1,0 +1,9 @@
+{
+ "notification": "18/2025-CT(R)",
+ "issued": "2025-10-24",
+ "effectiveFrom": "2025-11-01",
+ "sourceFile": "data/CBIC/18-2025-CTR-Eng.pdf",
+ "verificationStatus": "primary_verified",
+ "treatment": "no_rule_impact",
+ "reason": "Redefines \"Nominated Agency\" in 26/2018-CT(R) (gold supplied by nominated agencies): a definition the engine does not evaluate. Read from page images (the PDF has no text)."
+}

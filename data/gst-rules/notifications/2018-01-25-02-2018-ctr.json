@@ -1,0 +1,168 @@
+{
+ "notification": "02/2018-CT(R)",
+ "issued": "2018-01-25",
+ "effectiveFrom": "2018-01-25",
+ "sourceFile": "data/CBIC/02-2018-CTR-eng.pdf",
+ "verificationStatus": "primary_verified",
+ "treatment": "encoded",
+ "reason": "Amends 12/2017-CT(R). Heading-level effect: +8 / -0 exempt candidates from 7 serial clause(s); other clauses edit descriptions or conditions only. Date: no in-force clause: in force from the date of issue and publication.",
+ "clauses": [
+  "after serial number 3 and the entries relating thereto, the following serial number and entries shall be inserted, namely: - (1) (2)   “3A Chapter 99 Composite supply of goods and services in which th",
+  "after serial number 19 and the entries relating thereto, the following serial number and entries shall be inserted, namely: - (1) (2)   “19A Heading 9965 Services by way of transportation of goods by ",
+  "after serial number 29 and the entries relating thereto, the following serial number and entries shall be inserted, namely: - (1) (2)   “29A Heading 9971 or Heading 9991 Services of life insurance pro",
+  "after serial number 36 and the entries relating thereto, the following serial number and entries shall be inserted, namely: - (1) (2)   “36A Heading 9971 or Heading 9991 Services by way of reinsurance",
+  "after serial number 39 and the entries relating thereto, the following serial number and entries shall be inserted, namely: - (1) (2)   “39A Heading 9971 Services by an intermediary of financial servi",
+  "after serial number 53 and the entries relating thereto, the following serial number and entries shall be inserted, namely: - (1) (2)   “53A Heading 9985 Services by way of fumigation in a warehouse o",
+  "after serial number 65 and the entries relating thereto, the following serial number and entries shall be inserted, namely: - (1) (2)   “65A Heading 9991 Services by way of providing information under"
+ ],
+ "add": {
+  "taxRates": [
+   {
+    "id": "ctr12-2017-19a@02-2018",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9965"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "12/2017 S.No. 19A: (inserted by 02/2018-CT(R))"
+    },
+    "exemptionBasis": "S.No. 19A of the Table to 12/2017-CT(R) as amended by 02/2018-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr12-2017-19b@02-2018",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9965"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "12/2017 S.No. 19B: (inserted by 02/2018-CT(R))"
+    },
+    "exemptionBasis": "S.No. 19B of the Table to 12/2017-CT(R) as amended by 02/2018-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr12-2017-29a@02-2018",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9971",
+      "9991"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "12/2017 S.No. 29A: (inserted by 02/2018-CT(R))"
+    },
+    "exemptionBasis": "S.No. 29A of the Table to 12/2017-CT(R) as amended by 02/2018-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr12-2017-36a@02-2018",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9971",
+      "9991"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "12/2017 S.No. 36A: (inserted by 02/2018-CT(R))"
+    },
+    "exemptionBasis": "S.No. 36A of the Table to 12/2017-CT(R) as amended by 02/2018-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr12-2017-39a@02-2018",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9971"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "12/2017 S.No. 39A: (inserted by 02/2018-CT(R))"
+    },
+    "exemptionBasis": "S.No. 39A of the Table to 12/2017-CT(R) as amended by 02/2018-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr12-2017-3a@02-2018",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "99"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "12/2017 S.No. 3A: (inserted by 02/2018-CT(R))"
+    },
+    "exemptionBasis": "S.No. 3A of the Table to 12/2017-CT(R) as amended by 02/2018-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr12-2017-53a@02-2018",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9985"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "12/2017 S.No. 53A: (inserted by 02/2018-CT(R))"
+    },
+    "exemptionBasis": "S.No. 53A of the Table to 12/2017-CT(R) as amended by 02/2018-CT(R)",
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr12-2017-65a@02-2018",
+    "scope": {
+     "kind": "sac",
+     "codePrefixes": [
+      "9991"
+     ]
+    },
+    "taxability": "exempt",
+    "ratePercent": null,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "12/2017 S.No. 65A: (inserted by 02/2018-CT(R))"
+    },
+    "exemptionBasis": "S.No. 65A of the Table to 12/2017-CT(R) as amended by 02/2018-CT(R)",
+    "rcmCategoryCode": null
+   }
+  ]
+ }
+}

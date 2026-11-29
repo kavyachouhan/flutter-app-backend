@@ -1,0 +1,9 @@
+{
+ "notification": "33/2017-CT(R)",
+ "issued": "2017-10-13",
+ "effectiveFrom": "2017-10-13",
+ "sourceFile": "data/CBIC/33-2017-CTR-eng.pdf",
+ "verificationStatus": "primary_verified",
+ "treatment": "deferred",
+ "reason": "Reverse charge on services (13/2017-CT(R) chain). Its Table describes each category in words with the supplier and recipient (e.g. 'services supplied by a goods transport agency'), without SAC codes. A reverse-charge category in the rule set needs code prefixes, and choosing them would be inventing law, so this chain is not encoded; a description-based category type is needed first. First clause: \"(i) in the Table,after serial number9and the entries relating thereto, the following serial number and the entries shall be inserted,namely: - “10 Supply of services by the members of Overseeing Committee to Reserve Bank of India Members of Overseeing Committee constituted by the Reserve Bank of India Reserve Bank of India.”. [F. No. 354/173/2017- TRU] (Ruchi Bisht) Under Secretary to the Government of India Note: -T\" Date: no in-force clause: in force from the date of issue and publication."
+}

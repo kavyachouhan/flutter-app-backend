@@ -31,6 +31,7 @@ import {
   type Gstr1Ecommerce,
 } from '../../../domain/gst/returns/ecommerce.js';
 import { amendmentDifference } from '../../../domain/gst/amendments.js';
+import { thresholdRuleSets } from '../rule-sets/rule-set-provider.js';
 import {
   activeAmendments,
   toGstr1Amendments,
@@ -78,7 +79,11 @@ export async function computeGstr1(
     gstin: p.gstin,
     period: p.period,
     documents: forTables,
-    options: { excludeEinvoiceFromPortal: options.excludeEinvoiceFromPortal ?? true },
+    options: {
+      excludeEinvoiceFromPortal: options.excludeEinvoiceFromPortal ?? true,
+      // Thresholds for each document's own date, from the published GST rule sets.
+      ruleSets: await thresholdRuleSets(tx),
+    },
   });
   const base = withEcommerce(engine, ecommerce);
 

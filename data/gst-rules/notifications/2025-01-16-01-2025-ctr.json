@@ -1,0 +1,61 @@
+{
+ "notification": "01/2025-CT(R)",
+ "issued": "2025-01-16",
+ "effectiveFrom": "2025-01-16",
+ "sourceFile": "data/CBIC/ctr01-2025.pdf",
+ "verificationStatus": "primary_verified",
+ "treatment": "encoded",
+ "reason": "Amends 1/2017-CT(R). 2 clause(s) applied (extracted from the text and checked). Date: comes into force with immediate effect: from the date of issue. Also substitutes Explanation clause (ii) ('pre-packaged and labelled'); no code or rate change.",
+ "clauses": [
+  "against S. No. 15, in column (3), after the words “commonly known as Murki”, the words “, Fortified Rice Kernel (FRK)” shall be inserted; (c) after the Schedule VII, in the Explanation, for clause (ii) and the proviso appended to it, the following clause shall",
+  "(a) Sch I, after S. No. 98A: \"98B. 1904 Fortified Rice Kernel (FRK)\" (row printed apart from its clause)"
+ ],
+ "add": {
+  "taxRates": [
+   {
+    "id": "ctr1-2017-s3-15@01-2025",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "1904"
+     ],
+     "excludePrefixes": [
+      "19041020"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 18,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "Sch. III S.No. 15: All goods i.e. Corn flakes, bulgar wheat, prepared foods obtained from cereal flakes [other than Puffed rice, commonly known as Muri, flattened or beaten rice, commonly known as Chira, parched rice, commonly known as khoi, parched paddy or rice coated with sugar or gur, commonly known as Murki, Fortified Rice Kernel (FRK)]"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   },
+   {
+    "id": "ctr1-2017-s1-98b",
+    "scope": {
+     "kind": "hsn",
+     "codePrefixes": [
+      "1904"
+     ]
+    },
+    "taxability": "taxable",
+    "ratePercent": 5,
+    "condition": {
+     "key": "manual_selection",
+     "value": null,
+     "description": "Sch. I S.No. 98B: Fortified Rice Kernel (FRK)"
+    },
+    "exemptionBasis": null,
+    "rcmCategoryCode": null
+   }
+  ]
+ },
+ "end": {
+  "taxRates": [
+   "ctr1-2017-s3-15"
+  ]
+ }
+}

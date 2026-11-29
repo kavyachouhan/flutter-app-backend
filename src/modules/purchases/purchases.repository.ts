@@ -7,9 +7,13 @@ import type {
   TaxInvoiceResult,
 } from '../../domain/tax/types.js';
 import type { Cursor } from '../../lib/pagination.js';
+import { withUqc } from '../gst/uqc-reference.js';
+import type { TaxPointStamp } from '../gst/rule-sets/tax-point-stamp.js';
 import type { TermsSnapshot } from '../terms/terms.schemas.js';
 
 export interface PurchaseBillHeaderInsert {
+  /** Tax point and rule-set version (ordinary GST purchases only). */
+  taxPoint: TaxPointStamp | null;
   /** D8: who supplied, and who received, as they were on this bill. */
   sellerSnapshot: unknown;
   buyerSnapshot: unknown;
@@ -245,7 +249,8 @@ export const purchasesRepository = {
          landed_cost_basis, notes, status, received_at, created_by, is_reverse_charge,
          itc_category, itc_ineligible_reason, terms_id, terms_snapshot, attachments,
          seller_snapshot, buyer_snapshot, itc_use, blocked_credit_code, goods_received_date,
-         services_received_date, receipt_complete, boe_number, boe_date, boe_port_code)
+         services_received_date, receipt_complete, boe_number, boe_date, boe_port_code,
+         tax_point_date, tax_point_facts, tax_point_provision, rule_set_version)
        VALUES (
          $1, app.current_tenant_id(), $2, $3, $4, $5, $6,
          $7, $8, $9, $10, $11,
@@ -255,7 +260,8 @@ export const purchasesRepository = {
          $26, $27, $28, $29, $30, $31, $32,
          $33, $34, $35, $36, $37,
          $38, $39, 'issued', $40, $41, $42, $43, $44, $45, $46, $47::jsonb, $48, $49,
-         $50, $51, $52, $53, $54, $55, $56, $57)`,
+         $50, $51, $52, $53, $54, $55, $56, $57,
+         $58, $59::jsonb, $60, $61)`,
       [
         h.id,
         h.outletId,
@@ -314,6 +320,10 @@ export const purchasesRepository = {
         h.itc?.boeNumber ?? null,
         h.itc?.boeDate ?? null,
         h.itc?.boePortCode ?? null,
+        h.taxPoint?.date ?? null,
+        h.taxPoint ? JSON.stringify(h.taxPoint.facts) : null,
+        h.taxPoint?.provision ?? null,
+        h.taxPoint?.ruleSetVersion ?? null,
       ],
     );
   },
@@ -360,20 +370,21 @@ export const purchasesRepository = {
          outlet_id, document_date, line_no, item_id, item_name, hsn_code, unit, quantity, unit_price,
          discount, gross_amount, line_discount, bill_discount_share, taxable_amount,
          tax_rate_percent, cess_rate_percent, cgst, sgst, igst, cess, line_total,
-         landed_cost_share, effective_unit_cost, supply_category)
+         landed_cost_share, effective_unit_cost, supply_category, uqc)
        SELECT l.id, app.current_tenant_id(), $1, l."purchaseOrderLineId", $2, $3, l."lineNo",
               l."itemId", l."itemName", l."hsnCode", l.unit, l.quantity, l."unitPrice",
               l.discount, l."grossAmount", l."lineDiscount", l."billDiscountShare", l."taxableAmount",
               l."taxRatePercent", l."cessRatePercent", l.cgst, l.sgst, l.igst, l.cess, l."lineTotal",
-              l."landedCostShare", l."effectiveUnitCost", l."supplyCategory"
+              l."landedCostShare", l."effectiveUnitCost", l."supplyCategory", COALESCE(it.uqc, l.uqc)
        FROM jsonb_to_recordset($4::jsonb) AS l(
          id uuid, "purchaseOrderLineId" uuid, "lineNo" int, "itemId" uuid, "itemName" text,
          "hsnCode" text, unit text, quantity bigint, "unitPrice" bigint, discount jsonb,
          "grossAmount" bigint, "lineDiscount" bigint, "billDiscountShare" bigint,
          "taxableAmount" bigint, "taxRatePercent" numeric, "cessRatePercent" numeric,
          cgst bigint, sgst bigint, igst bigint, cess bigint, "lineTotal" bigint,
-         "landedCostShare" bigint, "effectiveUnitCost" bigint, "supplyCategory" text)`,
-      [billId, outletId, documentDate, JSON.stringify(lines)],
+         "landedCostShare" bigint, "effectiveUnitCost" bigint, "supplyCategory" text, uqc text)
+       LEFT JOIN items it ON it.id = l."itemId"`,
+      [billId, outletId, documentDate, JSON.stringify(withUqc(lines))],
     );
   },
 
