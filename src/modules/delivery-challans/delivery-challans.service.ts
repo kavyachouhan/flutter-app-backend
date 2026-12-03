@@ -6,8 +6,9 @@
  * purchase order (an intention that moves nothing), a challan moves real
  * stock the moment it is created: the goods are physically gone. It creates
  * no GST invoice value and no customer receivable, because no sale has
- * happened yet — that is what converting it to an invoice will later do
- * (not built here).
+ * happened yet — that is what converting it to an invoice later does (a
+ * line there carries this challan line's id, so stock is tagged rather than
+ * moved a second time; see invoices.schemas.ts's `deliveryChallanLineId`).
  *
  * Stock reuses the 'sale' / 'sale_void' entry types invoices already use,
  * tagged with referenceType 'delivery_challan' instead of 'invoice'. No new
