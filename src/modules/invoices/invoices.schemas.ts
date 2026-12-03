@@ -185,6 +185,11 @@ export const createInvoiceBody = z.object({
    * permission the policy requires.
    */
   discountApprovals: z.array(discountApproval).max(50).optional(),
+  /**
+   * How the device taxed the bill. Only 'non_gst' is acted on: a phone that had not yet heard the
+   * business registered for GST billed without it, and that bill stays without GST.
+   */
+  taxMode: z.enum(['gst', 'non_gst', 'composition']).optional(),
   /** The device's own computation, re-checked on the server. */
   expectedTotals: z.object({
     grandTotal: z.number().int(),

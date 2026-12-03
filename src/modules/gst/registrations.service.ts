@@ -5,7 +5,7 @@
  */
 import type { Tx } from '../../db/tx.js';
 import { withReadTransaction, withTransaction } from '../../db/tx.js';
-import { NotFoundError } from '../../lib/errors.js';
+import { ConflictError, ErrorCode, NotFoundError } from '../../lib/errors.js';
 import { recordAudit } from '../audit/audit.js';
 
 export interface TenantGstFacts {
@@ -20,6 +20,39 @@ export interface TenantGstFacts {
   readonly registrationEffectiveFrom: string | Date | null;
   readonly name: string;
   readonly legalName: string | null;
+}
+
+const CORRECTION_REFUSED: Readonly<Record<string, string>> = {
+  other_state: 'The new GSTIN is of another state. A business in another state needs a new account.',
+  gstin_in_use: 'That GSTIN is already used by another business.',
+  returns_filed:
+    'A GST return has already been filed under the old GSTIN, so it cannot be changed. Contact support.',
+  e_invoiced: 'E-invoices were generated under the old GSTIN, so it cannot be changed. Contact support.',
+  gst_records:
+    'GST portal records (GSTR-2B, ledgers, advances or ITC) exist under the old GSTIN, so it cannot be changed. Contact support.',
+};
+
+/**
+ * A changed GSTIN is a correction of the one typed in: every GST bill, credit note, register and
+ * report moves to the new GSTIN (0061). Refused, with nothing changed, once anything under the old
+ * GSTIN has been filed or exchanged with the GST portal.
+ */
+export async function correctTenantGstin(
+  tx: Tx,
+  tenantId: string,
+  oldGstin: string,
+  newGstin: string,
+): Promise<void> {
+  const { rows } = await tx.query<{ refused: string | null }>(
+    'SELECT app.correct_tenant_gstin($1, $2, $3) AS refused',
+    [tenantId, oldGstin, newGstin],
+  );
+  const refused = rows[0]?.refused ?? null;
+  // 'not_found': no registration carries the old GSTIN, so there is nothing to move.
+  if (refused === null || refused === 'not_found') return;
+  throw new ConflictError(CORRECTION_REFUSED[refused] ?? 'The GSTIN cannot be changed.', ErrorCode.CONFLICT, {
+    details: { reason: refused },
+  });
 }
 
 export async function setTenantGst(tx: Tx, f: TenantGstFacts): Promise<void> {

@@ -35,8 +35,15 @@ import { effectivePolicyFor } from '../price-lists/price-lists.service.js';
 import { purchasesRepository } from '../purchases/purchases.repository.js';
 import type { TenantSettings } from '../tenants/tenants.repository.js';
 
-export function taxModeFor(settings: TenantSettings): TaxMode {
+/**
+ * How a document is taxed. With [documentDate], a document dated before the business's GST
+ * registration took effect is taxed as it was made then: without GST.
+ */
+export function taxModeFor(settings: TenantSettings, documentDate?: string): TaxMode {
   if (!settings.isGstRegistered) return 'non_gst';
+  const from = settings.registrationEffectiveFrom;
+  // DATE columns come back from the driver as 'YYYY-MM-DD' (db/pool.ts).
+  if (documentDate !== undefined && from && documentDate < from.slice(0, 10)) return 'non_gst';
   return settings.isComposition ? 'composition' : 'gst';
 }
 

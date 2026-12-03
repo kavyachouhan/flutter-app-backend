@@ -7,7 +7,7 @@ import { diffFields, recordAudit } from '../audit/audit.js';
 import { createSession } from '../auth/auth.service.js';
 import { getSubscriptionWithUsage, insertSubscription } from '../entitlements/entitlements.js';
 import { membersRepository } from '../members/members.repository.js';
-import { setTenantGst } from '../gst/registrations.service.js';
+import { correctTenantGstin, setTenantGst } from '../gst/registrations.service.js';
 import { outletsRepository } from '../outlets/outlets.repository.js';
 import { tenantsRepository } from './tenants.repository.js';
 import type { CreateTenantBody, UpdateTenantBody } from './tenants.schemas.js';
@@ -164,10 +164,27 @@ export function updateTenant(patch: UpdateTenantBody) {
       patch.name !== undefined ||
       patch.legalName !== undefined;
     if (gstTouched) {
+      const registered = isGstRegistered ?? before.isGstRegistered;
+      const nextGstin = gstin === undefined ? before.gstin : gstin;
+      // A changed GSTIN corrects the old one: everything filed under it moves across.
+      if (before.isGstRegistered && registered && before.gstin && nextGstin && nextGstin !== before.gstin) {
+        await correctTenantGstin(tx, before.id, before.gstin, nextGstin);
+      }
+      // Registering after onboarding: GST applies from today unless the owner says otherwise.
+      // Bills made before then stay without GST.
+      let effectiveFrom =
+        registrationEffectiveFrom === undefined ? before.registrationEffectiveFrom : registrationEffectiveFrom;
+      if (!before.isGstRegistered && registered && registrationEffectiveFrom === undefined) {
+        const { rows } = await tx.query<{ today: string }>(
+          `SELECT (now() AT TIME ZONE $1)::date::text AS today`,
+          [before.timezone],
+        );
+        effectiveFrom = rows[0]!.today;
+      }
       await setTenantGst(tx, {
         tenantId: before.id,
-        isGstRegistered: isGstRegistered ?? before.isGstRegistered,
-        gstin: gstin === undefined ? before.gstin : gstin,
+        isGstRegistered: registered,
+        gstin: nextGstin,
         stateCode: stateCode ?? before.stateCode,
         isComposition: isComposition ?? before.isComposition,
         compositionCategory:
@@ -175,8 +192,7 @@ export function updateTenant(patch: UpdateTenantBody) {
         compositionRatePercent:
           compositionRatePercent === undefined ? before.compositionRatePercent : compositionRatePercent,
         filingFrequency: filingFrequency ?? before.filingFrequency,
-        registrationEffectiveFrom:
-          registrationEffectiveFrom === undefined ? before.registrationEffectiveFrom : registrationEffectiveFrom,
+        registrationEffectiveFrom: effectiveFrom,
         name: patch.name ?? before.name,
         legalName: patch.legalName === undefined ? before.legalName : patch.legalName,
       });

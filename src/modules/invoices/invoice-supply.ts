@@ -21,7 +21,7 @@ import type { TenantRow } from '../tenants/tenants.repository.js';
 import type { CreateInvoiceBody } from './invoices.schemas.js';
 
 export function sellerSnapshot(tenant: TenantRow, outlet: OutletRow, mode: TaxMode): PartySnapshot {
-  const gstin = outlet.gstin ?? tenant.gstin;
+  const gstin = mode === 'non_gst' ? null : (outlet.gstin ?? tenant.gstin);
   return {
     name: tenant.name,
     legalName: tenant.legalName,

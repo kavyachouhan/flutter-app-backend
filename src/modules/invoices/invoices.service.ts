@@ -59,7 +59,8 @@ import {
 } from '../sales-docs/prepare.js';
 import { creditNotesRepository } from '../credit-notes/credit-notes.repository.js';
 import { resolveTermsForDocument } from '../terms/terms.service.js';
-import { tenantsRepository } from '../tenants/tenants.repository.js';
+import { tenantsRepository, type TenantSettings } from '../tenants/tenants.repository.js';
+import type { TaxMode } from '../../domain/tax/types.js';
 import { voidRefusal } from '../../domain/gst/corrections.js';
 import { documentTypeFor } from '../../domain/gst/invoice-rules.js';
 import { gstr1FiledFor } from '../gst/filing-state.js';
@@ -165,6 +166,24 @@ async function assertAmendable(tx: Tx, originalId: string): Promise<void> {
 }
 
 /**
+ * How an invoice is taxed. A bill dated before the GST registration took effect stays without GST.
+ * So does one a phone billed without GST because it had not yet heard that the business registered
+ * (offline, or another phone): honoured for bills dated up to the day GST was switched on here.
+ */
+async function invoiceTaxMode(tx: Tx, settings: TenantSettings, body: CreateInvoiceBody): Promise<TaxMode> {
+  const mode = taxModeFor(settings, body.documentDate);
+  if (mode === 'non_gst' || body.taxMode !== 'non_gst') return mode;
+  const { rows } = await tx.query(
+    `SELECT 1 FROM outlets o
+       JOIN gst_registrations r ON r.id = o.registration_id
+       JOIN tenants t ON t.id = r.tenant_id
+      WHERE o.id = $1 AND $2::date <= (r.created_at AT TIME ZONE t.timezone)::date`,
+    [body.outletId, body.documentDate],
+  );
+  return rows.length > 0 ? 'non_gst' : mode;
+}
+
+/**
  * Issues an invoice uploaded by a device — usually one billed offline.
  *
  * The sale has already happened by the time this runs, which shapes the rules:
@@ -238,7 +257,7 @@ export async function createInvoice(body: CreateInvoiceBody) {
 
     const tenant = await tenantsRepository.findCurrent(tx);
     if (!tenant) throw new NotFoundError('Tenant');
-    const mode = taxModeFor(settings);
+    const mode = await invoiceTaxMode(tx, settings, body);
     const supply = await decideInvoiceSupply(tx, {
       body,
       mode,
@@ -442,7 +461,8 @@ export async function createInvoice(body: CreateInvoiceBody) {
       customerId: customer?.id ?? null,
       customerName: supply.buyer?.name ?? null,
       customerGstin: supply.buyer?.gstin ?? null,
-      supplierGstin: outlet.gstin ?? settings.gstin,
+      // A bill made without GST carries no seller GSTIN, even once the business has one.
+      supplierGstin: mode === 'non_gst' ? null : (outlet.gstin ?? settings.gstin),
       supplierStateCode: outlet.stateCode ?? settings.stateCode,
       placeOfSupplyStateCode: supply.placeOfSupply ?? customer?.stateCode ?? null,
       pricesIncludeTax: body.pricesIncludeTax,
