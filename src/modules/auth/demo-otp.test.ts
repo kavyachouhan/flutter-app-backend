@@ -132,3 +132,29 @@ describe('demo switch off', () => {
     await expect(verifyOtp(PHONE, sent[0]!.code)).resolves.toBeUndefined();
   });
 });
+
+describe('app-store review login', () => {
+  const REVIEW = '919999900123';
+  const review = () =>
+    Object.assign(overrides, {
+      AUTH_DEV_FIXED_OTP: undefined,
+      DEMO_OTP_ENABLED: false,
+      REVIEW_LOGIN_PHONE: REVIEW,
+      REVIEW_LOGIN_CODE: '000000',
+    });
+
+  it('the review number is sent no SMS, and its code signs in', async () => {
+    review();
+    await issueOtp(REVIEW);
+    expect(sent).toEqual([]);
+    await expect(verifyOtp(REVIEW, '123456')).rejects.toMatchObject({ code: 'OTP_INVALID' });
+    await expect(verifyOtp(REVIEW, '000000')).resolves.toBeUndefined();
+  });
+
+  it('every other number still gets a real SMS, and the review code does not work for it', async () => {
+    review();
+    await issueOtp(PHONE);
+    expect(sent).toHaveLength(1);
+    await expect(verifyOtp(PHONE, '000000')).rejects.toMatchObject({ code: 'OTP_INVALID' });
+  });
+});

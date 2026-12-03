@@ -178,6 +178,13 @@ const envSchema = z.object({
   // false = a real code by SMS. Refused in production.
   DEMO_OTP_ENABLED: optional(bool),
 
+  // App-store review login (modules/auth/otp.ts): this one number signs in with this fixed code and
+  // is never sent an SMS. Every other number is unaffected. Allowed in production: the reviewers of
+  // the Play Store and App Store need a login that works without a phone. The phone is in stored form,
+  // country code first (919999900123).
+  REVIEW_LOGIN_PHONE: optional(z.string().regex(/^\d{8,15}$/)),
+  REVIEW_LOGIN_CODE: optional(z.string().regex(/^\d+$/)),
+
   // Development-only; refused under APP_ENV=production.
   AUTH_DEV_BYPASS: required(bool),
   AUTH_DEV_FIXED_OTP: optional(z.string().regex(/^\d+$/)),
@@ -438,6 +445,12 @@ function assertCoherence(parsed: RawEnv): void {
     if (parsed.AUTH_DEV_FIXED_OTP.length !== parsed.OTP_LENGTH) {
       violations.push('AUTH_DEV_FIXED_OTP must be OTP_LENGTH digits long.');
     }
+  }
+  if ((parsed.REVIEW_LOGIN_PHONE === undefined) !== (parsed.REVIEW_LOGIN_CODE === undefined)) {
+    violations.push('REVIEW_LOGIN_PHONE and REVIEW_LOGIN_CODE are set together, or neither is.');
+  }
+  if (parsed.REVIEW_LOGIN_CODE !== undefined && parsed.REVIEW_LOGIN_CODE.length !== parsed.OTP_LENGTH) {
+    violations.push('REVIEW_LOGIN_CODE must be OTP_LENGTH digits long.');
   }
   if (parsed.DATABASE_SSL_CA !== undefined && !parsed.DATABASE_SSL) {
     violations.push('DATABASE_SSL_CA has no effect while DATABASE_SSL=false.');

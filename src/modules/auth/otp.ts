@@ -72,12 +72,21 @@ export async function issueOtp(phone: string): Promise<OtpIssued> {
       return;
     }
 
-    const code = String(randomInt(10 ** env.OTP_LENGTH)).padStart(env.OTP_LENGTH, '0');
+    // The app-store review number gets its fixed code, stored and checked like any other (same
+    // expiry, same limit on wrong tries), and no SMS: the number may well be someone else's.
+    const review = env.REVIEW_LOGIN_PHONE !== undefined && phone === env.REVIEW_LOGIN_PHONE;
+    const code = review
+      ? env.REVIEW_LOGIN_CODE!
+      : String(randomInt(10 ** env.OTP_LENGTH)).padStart(env.OTP_LENGTH, '0');
     await redis
       .multi()
       .hset(otpKey(phone), { hash: hashCode(phone, code).toString('hex'), attempts: 0 })
       .expire(otpKey(phone), env.OTP_TTL_SECONDS)
       .exec();
+    if (review) {
+      log.info({ provider: 'review' }, 'Review login: no SMS sent; the review code signs in');
+      return;
+    }
 
     const startedAt = performance.now();
     try {
