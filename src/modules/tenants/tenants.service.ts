@@ -5,7 +5,11 @@ import { ConflictError, ErrorCode, NotFoundError, ValidationError } from '../../
 import { newId } from '../../lib/ids.js';
 import { diffFields, recordAudit } from '../audit/audit.js';
 import { createSession } from '../auth/auth.service.js';
-import { getSubscriptionWithUsage, insertSubscription } from '../entitlements/entitlements.js';
+import {
+  displayFeatures,
+  getSubscriptionWithUsage,
+  insertSubscription,
+} from '../entitlements/entitlements.js';
 import { membersRepository } from '../members/members.repository.js';
 import { setTenantGst } from '../gst/registrations.service.js';
 import { outletsRepository } from '../outlets/outlets.repository.js';
@@ -193,6 +197,10 @@ export function updateTenant(patch: UpdateTenantBody) {
   });
 }
 
-export function getSubscription() {
-  return withReadTransaction((tx) => getSubscriptionWithUsage(tx));
+export async function getSubscription() {
+  const subscription = await withReadTransaction((tx) => getSubscriptionWithUsage(tx));
+  // Resolved to concrete keys for display — the app has no catalogue of its
+  // own to expand a bare '*' against, and `hasFeature`'s own precedence
+  // (an explicit withholding still wins) is exactly what a person should see.
+  return { ...subscription, features: displayFeatures(subscription.features) };
 }

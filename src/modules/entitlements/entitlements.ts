@@ -93,6 +93,17 @@ export function hasFeature(features: Record<string, unknown>, feature: string): 
 }
 
 /**
+ * Every feature this app has, each resolved to whether THIS subscription
+ * grants it — through the same precedence `hasFeature` enforces, rather than
+ * ever showing someone the literal `'*'`. The client has no catalogue of its
+ * own, so the full list (not just what's granted) comes from here: a plan
+ * screen can show a locked feature as a reason to upgrade, not just omit it.
+ */
+export function displayFeatures(features: Record<string, unknown>): Record<string, boolean> {
+  return Object.fromEntries(FEATURES.map((key) => [key, hasFeature(features, key)]));
+}
+
+/**
  * Seeds the subscription a new shop starts on, from the plan catalogue.
  *
  * The quotas and grants are copied rather than referenced, so a later pricing
