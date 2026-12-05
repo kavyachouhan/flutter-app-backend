@@ -428,7 +428,7 @@ export function buildGstr9(input: Gstr9Input): Gstr9Workings {
   }
   issue({ severity: 'info', code: 'table8_partial', message: '8A is the credit marked available in imported GSTR-2B statements (reverse-charge rows excluded). 8C, 8E, 8F and 8H1 are not tracked, so table 8 is not written to the JSON; complete it on the portal.' });
   if (HEADS.some((h) => diff6[h] !== 0)) {
-    issue({ severity: 'warning', code: 'itc_register_differs_from_3b', ref: '6J', message: `Credit per the register for the year differs from the credit declared in GSTR-3B by ${total(diff6)} paise in total (6J). A bill was added or changed after a return was prepared, or a reverse-charge purchase sits in a different month.` });
+    issue({ severity: 'warning', code: 'itc_register_differs_from_3b', ref: '6J', message: `The credit split in 6B to 6H differs from the credit declared in GSTR-3B (6A) by ${total(diff6)} paise in total (6J). This can come from reclaimed credit, or from a return stored without the details of its claims. Check Table 6 before filing.` });
   }
 
   // Do the period returns agree with each other and with the books?

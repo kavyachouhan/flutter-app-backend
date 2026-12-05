@@ -14,6 +14,7 @@ import {
   monthsIn,
   type Gstr9Period,
   type Gstr9Workings,
+  type ItcRegisterRow,
   type PeriodSource,
 } from '../../../domain/gst/returns/gstr9-engine.js';
 import type { Gstr1Return, Gstr3bReturn, TaxAmounts } from '../../../domain/gst/returns/model.js';
@@ -24,7 +25,7 @@ import { windowFromSettings } from '../period-window.js';
 import { tenantsRepository } from '../../tenants/tenants.repository.js';
 import { ledgerSummaryFor } from '../ledgers/ledger.service.js';
 import { returnsRepository } from './returns.repository.js';
-import { computeGstr1, computeGstr3b } from './returns.service.js';
+import { computeGstr1, computeGstr3b, type ItcProposal } from './returns.service.js';
 
 const log = createLogger('gstr9');
 
@@ -67,6 +68,9 @@ export async function computeGstr9(
   const yearDocs = await returnsRepository.outwardDocuments(tx, gstin, period.periodFrom, period.periodTo);
 
   const periods: Gstr9Period[] = [];
+  // Table 6 splits the credit each period's GSTR-3B claims, so it agrees with 6A.
+  const claims: { registerId: string; tax: TaxAmounts }[] = [];
+  const registerOnly: ItcRegisterRow[] = [];
   for (const key of keys) {
     const window = windowFromSettings(settings, 'gstr1', key.year, key.month);
     const bounds = { gstin, period: key, from: window.from, to: window.to };
@@ -108,13 +112,26 @@ export async function computeGstr9(
 
     let gstr3b: Gstr3bReturn;
     let used3: PeriodSource;
+    let proposal: ItcProposal | undefined;
     if (s3) {
       gstr3b = s3.model as Gstr3bReturn;
       used3 = row3?.status === 'filed' ? 'filed' : 'prepared';
+      proposal = (row3?.workings as { itc?: ItcProposal } | null)?.itc;
     } else {
-      gstr3b = (await computeGstr3b(tx, bounds, await liveGstr1())).model;
+      const computed = await computeGstr3b(tx, bounds, await liveGstr1());
+      gstr3b = computed.model;
+      proposal = computed.itc;
       used3 = 'live';
       notes.push('GSTR-3B was not prepared.');
+    }
+    if (proposal) {
+      // Reclaims are left out: 6H takes them from the credit reversal ledger.
+      for (const m of proposal.movements) {
+        if (m.kind === 'claim' && m.registerId) claims.push({ registerId: m.registerId, tax: m.tax });
+      }
+    } else {
+      // A return stored before the ITC engine has no movements: the register is all there is.
+      registerOnly.push(...(await returnsRepository.itcRegisterRows(tx, gstin, window.from, window.to)));
     }
 
     const source: PeriodSource =
@@ -141,9 +158,10 @@ export async function computeGstr9(
     to: period.periodTo,
   };
 
-  const itc = buildItcBreakdown(
-    await returnsRepository.itcRegisterRows(tx, gstin, period.periodFrom, period.periodTo),
-  );
+  const itc = buildItcBreakdown([
+    ...(await returnsRepository.itcClaimRows(tx, claims)),
+    ...registerOnly,
+  ]);
   const inward = await returnsRepository.inwardDocuments(tx, gstin, period.periodFrom, period.periodTo);
   const books = (
     await computeGstr1(tx, fyBounds, {

@@ -374,6 +374,52 @@ export const returnsRepository = {
     }));
   },
 
+  /**
+   * Credit claimed by GSTR-3B movements, with what each register entry says about its nature, in
+   * the shape GSTR-9 Table 6 is split from. The amount is the movement's (what was claimed), not
+   * the register's (what the books hold).
+   */
+  async itcClaimRows(
+    tx: Tx,
+    claims: readonly { registerId: string; tax: ItcRegisterRow['tax'] }[],
+  ): Promise<ItcRegisterRow[]> {
+    if (claims.length === 0) return [];
+    const found = await tx.many<{
+      id: string;
+      category: ItcRegisterRow['category'];
+      rcm: boolean;
+      registered: boolean;
+      importGoods: boolean;
+      foreign: boolean;
+    }>(
+      `SELECT r.id, r.itc_category AS category, r.is_reverse_charge AS rcm,
+              (r.supplier_gstin IS NOT NULL) AS registered,
+              (COALESCE(pb.boe_number, pb2.boe_number) IS NOT NULL) AS "importGoods",
+              (COALESCE(s.country_code, 'IN') <> 'IN') AS foreign
+       FROM itc_register r
+       LEFT JOIN purchase_bills pb ON r.source_type = 'purchase_bill' AND pb.id = r.source_id
+       LEFT JOIN debit_notes dn ON r.source_type = 'debit_note' AND dn.id = r.source_id
+       LEFT JOIN purchase_bills pb2 ON pb2.id = dn.purchase_bill_id
+       LEFT JOIN suppliers s ON s.id = r.supplier_id
+       WHERE r.id = ANY($1::uuid[])`,
+      [[...new Set(claims.map((c) => c.registerId))]],
+    );
+    const byId = new Map(found.map((r) => [r.id, r]));
+    return claims.map((c) => {
+      const r = byId.get(c.registerId);
+      if (!r) throw new Error(`ITC register entry ${c.registerId} of a claim was not found`);
+      return {
+        category: r.category,
+        reverseCharge: r.rcm,
+        supplierRegistered: r.registered,
+        importGoods: r.importGoods,
+        foreignSupplier: r.foreign,
+        tax: c.tax,
+        rows: 1,
+      };
+    });
+  },
+
   /** Descriptions from the HSN/SAC master for the codes in use; a code the master lacks is absent. */
   async hsnDescriptions(tx: Tx, codes: readonly string[]): Promise<Map<string, string>> {
     if (codes.length === 0) return new Map();

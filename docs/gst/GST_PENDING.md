@@ -24,7 +24,6 @@ Kept next to the architecture freeze (`A0A_ARCHITECTURE_FREEZE.md`). New to the 
 | **IMS JSON** downloaded from the IMS dashboard, and the JSON the IMS Offline Utility v2.0 writes after an action | Verifies the IMS import/export (ECO/ECOA keys were cut off in the macro extraction) | `data/gstn-schemas/samples/` |
 | **ECRRS and RCM Liability/ITC Statement** exports or screenshots with opening balances | Statement mirrors in the ITC engine | `data/gstn-ledger/` |
 | **Marketplace reports**: anonymised monthly exports, with returns, of every report tenants use (Amazon MTR B2B and B2C, Flipkart sales/tax report, others). Not official data | Marketplace import (blocked until samples exist; manual channel and ECO GSTIN tagging ships first) | `data/marketplace/` (new) |
-| Optional: composition threshold for service providers under s.10(2A) (2/2019-CT(Rate)) | Composition eligibility check for services | `docs/gst/notification/` |
 | Optional: a CBIC clarification on Rule 43(1)(g), which still uses `Tr` after 16/2020-CT omitted clause (f) | Removes the Rule 43 assumption in section 3 | `docs/gst/` |
 | QRMP and IFF API documents (GSTR-1A has no API document either; under the import/export decision it is an Excel/CA export) | Quarterly filers (see section 3) | `data/gstn-schemas/` |
 | **A sample JSON saved from the GSTR-9 Offline Tool** (fill two tables, Generate JSON) and, ideally, one downloaded from the portal after saving a GSTR-9 | Confirms which Save-schema key is which row of the form (Table 6 `other` / `itc_otr`, all of Table 8), whether credit notes (4I, 5H) are written positive, and lets the file be called portal-compatible. Until then every GSTR-9 JSON is a draft. The Offline Tool will not generate a JSON until one downloaded from the portal has been opened in it, so this needs a GSTIN login | `data/gstn-schemas/samples/` |
@@ -161,7 +160,7 @@ Received and filed. The rate notifications were encoded on 28-29 Nov 2026 (secti
 | HSN quantity is rounded to two decimals | `mappers/gstr1-v2026.11.ts` (warning) | Schema takes two |
 | GSTR-9 key-to-row pairing was checked against the Offline Tool v2.2 import code, and positive 4I/5H against its formulas (29 Nov), but no tool- or portal-generated file | `mappers/gstr9-v2026.11.ts`, registry `schema_checked_mapping_tool_checked` | Every export is still labelled DRAFT |
 | GSTR-9 4B excludes outward reverse-charge supplies, which go to 5C | `gstr9-engine.ts` | Read from the Offline Tool labels; instructions not checked |
-| GSTR-9 6B-6D / 6E / 6F split comes from the credit register by category, reverse charge, supplier registration, bill of entry and country; ineligible credit has lost its type and is shown as inputs | `gstr9-engine.ts` (`buildItcBreakdown`), warning `itc_type_assumed` | 6J (difference from the 3B total) flags any gap |
+| GSTR-9 6B-6F are split from the credit each period's GSTR-3B claims (register only for returns stored without movements), by category, reverse charge, supplier registration, bill of entry and country; ineligible credit has lost its type and is shown as inputs | `gstr9-engine.ts` (`buildItcBreakdown`), warning `itc_type_assumed` | 6J (difference from the 3B total) flags any gap |
 | GSTR-9 blocked credit (7E) is taken as all of GSTR-3B 4(B)(1); 4(B)(2) goes to 7H1 "other" | `gstr9-engine.ts` | Rules 37, 37A, 38, 39, 42, 43 are not split |
 | GSTR-9 8A is credit marked available in imported GSTR-2B (reverse-charge rows excluded) | `gstr9.service.ts` | Not confirmed against 2B Table 3(I); 8G and 8H come from the same register rows, so 8I is zero |
 | A GSTR-1 stored without e-invoiced invoices is recomputed for GSTR-9 | `gstr9.service.ts` (issue `period_recomputed`) | Recomputing means that month is not exactly the filed snapshot |
@@ -202,6 +201,7 @@ Other follow-ups:
 
 ## 5. Done (for reference)
 
+- **2/2019-CT(Rate), composition for service providers under s.10(2A)** (closed 1 Dec 2026; was optional in section 1): the text is held at `data/CBIC/02-2019-CTR-eng.pdf` and has a rule file (`data/gst-rules/notifications/2019-04-01-02-2019-ctr.json`), but that file is `deferred`: its rates and conditions are **not encoded**, so no composition eligibility check for services rests on it yet.
 - **Second data batch (29 Nov 2026)**, published on TEST as new revisions:
   - The five 2017 corrigenda to 1/2017 and 2/2017 (inserts Sch. I S.No. 103A, II 16A, IV 163A; corrects codes). All applied; 30.06.2017 item (ii) is Sch. III S.No. 42 (nitrogenous fertilisers).
   - 4/2020, 4/2024 and 18/2025-CT(R). **Fixed:** 12/2017 S.Nos. 19A and 19B were still exempt today; they lapse after 30.09.2022.
