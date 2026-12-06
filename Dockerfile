@@ -42,6 +42,9 @@ COPY --from=build     --chown=node:node /app/dist         ./dist
 COPY --from=build     --chown=node:node /app/data/gstn-schemas ./data/gstn-schemas
 # Official ledger schemas and the ledger classification rules (read when ledgers are imported and when GSTR-9 is worked out).
 COPY --from=build     --chown=node:node /app/data/gstn-ledger ./data/gstn-ledger
+# UQC reference list (units of measure): read on every document insert (uqc-reference.ts). Without it every
+# invoice with lines fails with "GST base reference not found" and sits in the phone's outbox forever.
+COPY --from=build     --chown=node:node /app/data/gst-rules/base.json ./data/gst-rules/base.json
 COPY --chown=node:node package.json ./
 
 USER node

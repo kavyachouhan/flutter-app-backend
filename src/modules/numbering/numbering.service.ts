@@ -532,6 +532,27 @@ async function ensureBootstrapSeries(
   return numberingRepository.findSeries(tx, id, true);
 }
 
+/** Types every shop can issue on any plan or role: no feature or permission gate (see LEASE_REQUIREMENTS). */
+const ALWAYS_SEEDED: readonly LeasedDocumentType[] = [
+  'invoice',
+  'credit_note',
+  'sales_debit_note',
+  'financial_credit_note',
+];
+
+/**
+ * Creates the default series of a business that was just registered, in its onboarding transaction.
+ * Gated types (estimates, orders, purchases) are still provisioned on first pull, once the plan and
+ * role are known. Safe to repeat: an outlet that already has a series for a type is left alone.
+ */
+export async function seedDefaultSeries(tx: Tx, outletId: string): Promise<void> {
+  const settings = await tenantsRepository.getSettings(tx);
+  const fy = financialYearOf(businessDateOf(new Date()), settings.fyStartMonth);
+  for (const documentType of ALWAYS_SEEDED) {
+    await ensureBootstrapSeries(tx, outletId, documentType, fy.startYear);
+  }
+}
+
 /**
  * Leases the device its first block on each series a till must be able to
  * issue from, so a freshly registered device can bill and take returns

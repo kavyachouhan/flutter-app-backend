@@ -4,6 +4,7 @@ import { env } from './config/env.js';
 import { logger } from './lib/logger.js';
 import { closePool } from './db/pool.js';
 import { closeRedis, connectRedis } from './cache/redis.js';
+import { uqcReference } from './modules/gst/uqc-reference.js';
 import {
   startAccountPurgeSchedule,
   type PurgeSchedule,
@@ -17,6 +18,10 @@ async function start(): Promise<void> {
   // Postgres is checked by /readyz rather than here, so a rolling deploy can
   // start while the database is briefly unreachable.
   await connectRedis();
+
+  // Reference data every sale reads. Missing in the image means every invoice fails with a 500 and
+  // piles up in phones' outboxes, so refuse to start (the old container keeps serving) instead.
+  uqcReference();
 
   server = createApp().listen(env.PORT, env.HOST, () => {
     logger.info(
