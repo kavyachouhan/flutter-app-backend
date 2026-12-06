@@ -288,6 +288,13 @@ const envSchema = z.object({
   // seeding a subscription.
   PLAN_DEV_GRANT_ALL: required(bool),
 
+  // --- Admin panel ----------------------------------------------------------
+  // The Nexorynth admin panel holds support tickets (/v1/support). Its address
+  // and this project's API key from the panel; leave both blank to switch
+  // support off (those endpoints then answer 503).
+  ADMIN_PANEL_URL: optional(z.string().url()),
+  ADMIN_PANEL_KEY: optional(z.string().min(1)),
+
   // --- OpenAPI --------------------------------------------------------------
   // Serves GET /v1/openapi.json and the Swagger UI at /v1/docs, unauthenticated.
   OPENAPI_ENABLED: required(bool),
@@ -451,6 +458,9 @@ function assertCoherence(parsed: RawEnv): void {
   }
   if (parsed.REVIEW_LOGIN_CODE !== undefined && parsed.REVIEW_LOGIN_CODE.length !== parsed.OTP_LENGTH) {
     violations.push('REVIEW_LOGIN_CODE must be OTP_LENGTH digits long.');
+  }
+  if ((parsed.ADMIN_PANEL_URL === undefined) !== (parsed.ADMIN_PANEL_KEY === undefined)) {
+    violations.push('ADMIN_PANEL_URL and ADMIN_PANEL_KEY are set together, or neither is.');
   }
   if (parsed.DATABASE_SSL_CA !== undefined && !parsed.DATABASE_SSL) {
     violations.push('DATABASE_SSL_CA has no effect while DATABASE_SSL=false.');

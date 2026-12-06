@@ -42,6 +42,7 @@ import '../modules/operations/operations.openapi.js';
 import '../modules/reports/reports.openapi.js';
 import '../modules/audit/audit.openapi.js';
 import '../modules/sync/sync.openapi.js';
+import '../modules/support/support.openapi.js';
 
 export type OpenApiDocument = ReturnType<OpenApiGeneratorV31['generateDocument']>;
 
@@ -74,6 +75,7 @@ export function buildOpenApiDocument(): OpenApiDocument {
       { name: 'Onboarding', description: 'Creating and choosing a business (identity token).' },
       { name: 'Tenant', description: 'The current business and its subscription.' },
       { name: 'Members', description: 'Staff and roles.' },
+      { name: 'Support', description: 'Help tickets, answered by the BillBanaoo team from the admin panel.' },
       { name: 'Account', description: 'Deleting the business or your own sign-in.' },
       { name: 'Devices', description: 'Registered devices and their outlet/counter binding.' },
       { name: 'Outlets', description: 'Outlets (branches) and counters (tills).' },

@@ -42,6 +42,7 @@ import { salesOrdersRouter } from './modules/sales-orders/sales-orders.routes.js
 import { estimatesRouter } from './modules/estimates/estimates.routes.js';
 import { proformaInvoicesRouter } from './modules/proforma-invoices/proforma-invoices.routes.js';
 import { suppliersRouter } from './modules/suppliers/suppliers.routes.js';
+import { supportRouter } from './modules/support/support.routes.js';
 import { termsRouter } from './modules/terms/terms.routes.js';
 import { customFieldsRouter, printProfilesRouter } from './modules/print/print.routes.js';
 import { reportsRouter } from './modules/reports/reports.routes.js';
@@ -121,6 +122,7 @@ export function createV1Router(): Router {
   tenantScoped.use('/reports', reportsRouter);
   tenantScoped.use('/audit', auditRouter);
   tenantScoped.use('/sync', syncRouter);
+  tenantScoped.use('/support', supportRouter);
 
   router.use(tenantScoped);
   return router;
