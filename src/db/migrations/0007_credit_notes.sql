@@ -13,6 +13,27 @@
 SET LOCAL search_path = public, extensions;
 
 -- ===========================================================================
+-- invoice_lines needs a (tenant_id, id) key before anything can reference it
+--
+-- credit_note_lines below carries a composite foreign key to it, which Postgres
+-- only accepts against a unique constraint on exactly those columns. 0004 did
+-- not declare one, so a fresh database failed here. The guard keeps this a no-op
+-- on databases where the constraint was already added by hand.
+-- ===========================================================================
+
+DO $$
+BEGIN
+  IF NOT EXISTS (
+    SELECT 1 FROM pg_constraint
+     WHERE conrelid = 'public.invoice_lines'::regclass
+       AND conname = 'invoice_lines_tenant_id_id_key'
+  ) THEN
+    ALTER TABLE invoice_lines ADD CONSTRAINT invoice_lines_tenant_id_id_key UNIQUE (tenant_id, id);
+  END IF;
+END
+$$;
+
+-- ===========================================================================
 -- Widen enumerations once, for every planned document type
 -- ===========================================================================
 

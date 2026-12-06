@@ -114,7 +114,12 @@ async function issueSession(
 
 export async function createSession(
   userId: string,
-  input: { tenantId: string; device: DeviceInput },
+  input: {
+    tenantId: string;
+    device: DeviceInput;
+    /** First registration: the till this device is. Applied only while the device has none yet. */
+    till?: { outletId: string; counterId: string };
+  },
 ): Promise<Session> {
   const membership = (await listTenantsForUser(userId)).find((m) => m.tenantId === input.tenantId);
   if (!membership) throw new NotFoundError('Tenant');
@@ -128,6 +133,13 @@ export async function createSession(
       });
       if (!device.isActive) {
         throw new ForbiddenError('This device has been deactivated.', ErrorCode.ACCOUNT_DISABLED);
+      }
+      if (input.till) {
+        // Never overwrites a till someone already chose (a retried onboarding, a re-sign-in).
+        const current = await devicesRepository.findById(tx, device.id);
+        if (current && !current.outletId && !current.counterId) {
+          await devicesRepository.update(tx, device.id, input.till);
+        }
       }
       return issueSession(tx, membership, userId, device.id, newId());
     },

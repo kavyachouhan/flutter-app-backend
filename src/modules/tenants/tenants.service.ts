@@ -12,6 +12,7 @@ import {
 } from '../entitlements/entitlements.js';
 import { membersRepository } from '../members/members.repository.js';
 import { correctTenantGstin, setTenantGst } from '../gst/registrations.service.js';
+import { seedDefaultSeries } from '../numbering/numbering.service.js';
 import { outletsRepository } from '../outlets/outlets.repository.js';
 import { tenantsRepository } from './tenants.repository.js';
 import type { CreateTenantBody, UpdateTenantBody } from './tenants.schemas.js';
@@ -123,13 +124,22 @@ export async function onboardTenant(userId: string, body: CreateTenantBody) {
         name: body.name,
         legalName: body.legalName ?? null,
       });
+      // Sensible bill numbers from the first minute (INV/26-27/0001 …). Idempotent and race-safe, and
+      // never replaces a series that already exists; the owner can change them in Bill Number Settings.
+      await seedDefaultSeries(tx, body.outlet.id);
       await recordAudit(tx, { action: 'tenant.created', entityType: 'tenant', entityId: body.id });
       return tenantsRepository.findCurrent(tx);
     },
     { tenantId: body.id },
   );
 
-  const session = await createSession(userId, { tenantId: body.id, device: body.device });
+  // The first device of a new business is the first counter's till: link them, so the phone is never
+  // asked "which counter am I" on its very first bill.
+  const session = await createSession(userId, {
+    tenantId: body.id,
+    device: body.device,
+    till: { outletId: body.outlet.id, counterId: body.counter.id },
+  });
   return { tenant, session };
 }
 
