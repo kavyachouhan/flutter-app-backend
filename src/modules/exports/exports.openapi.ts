@@ -22,6 +22,12 @@ const exportResult = registry.register(
       description: 'True when the export hit the row cap, so the file is incomplete.',
     }),
     sizeBytes: z.number().int(),
+    sheets: z
+      .array(z.object({ sheet: z.string(), rows: z.number().int(), truncated: z.boolean() }))
+      .optional()
+      .openapi({
+        description: 'Archive only: rows per sheet; a truncated sheet needs a shorter period.',
+      }),
     downloadUrl: z.string().url(),
     expiresAt: timestamp.openapi({
       description: 'After this, re-sign the objectKey with GET /v1/uploads/url.',

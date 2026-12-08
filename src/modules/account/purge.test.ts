@@ -27,6 +27,22 @@ vi.mock('../../db/pool.js', () => {
   };
 });
 
+// The deletion ledger, scripted: written to the same log, so its place in the order shows.
+const ledger = vi.hoisted(() => ({
+  error: undefined as Error | undefined,
+  entries: [] as unknown[],
+}));
+vi.mock('../../lib/storage.js', () => ({
+  removeAllForTenant: () => Promise.resolve(0),
+  readOpsRecords: () => Promise.resolve(ledger.entries),
+  putOpsRecord: (_folder: string, _name: string, record: unknown) => {
+    if (ledger.error) return Promise.reject(ledger.error);
+    db.log.push('ledger');
+    ledger.entries.push(record);
+    return Promise.resolve();
+  },
+}));
+
 const { purgeBusiness, purgeDueDeletions } = await import('./purge.js');
 
 const TENANT = '0190a000-0000-7000-8000-000000000001';
@@ -36,6 +52,8 @@ beforeEach(() => {
   db.purgeResult = [{ rows_deleted: '157', users_deleted: 1 }];
   db.purgeError = undefined;
   db.due = [];
+  ledger.error = undefined;
+  ledger.entries = [];
 });
 
 describe('purgeBusiness', () => {
@@ -53,6 +71,9 @@ describe('purgeBusiness', () => {
       filesDeleted: 17,
     });
     expect(db.log[0]).toBe('files');
+    // The ledger is written before the rows go, so it lists every business that may be purged.
+    expect(db.log[1]).toBe('ledger');
+    expect(ledger.entries).toEqual([expect.objectContaining({ tenantId: TENANT })]);
     expect(db.log).toContain('BEGIN');
     expect(db.log.some((s) => s.startsWith('SET LOCAL lock_timeout'))).toBe(true);
     expect(db.log.at(-2)).toBe('COMMIT');
@@ -89,6 +110,21 @@ describe('purgeBusiness', () => {
     expect(outcome.error).toContain('lock timeout');
     expect(db.log).toContain('ROLLBACK');
     expect(db.log.at(-1)).toBe('release');
+  });
+});
+
+describe('the deletion ledger', () => {
+  it('a ledger that cannot be written stops the purge before any row is deleted', async () => {
+    ledger.error = new Error('storage down');
+    const outcome = await purgeBusiness(TENANT, { deleteFiles: () => Promise.resolve(3) });
+    expect(outcome.status).toBe('failed');
+    expect(outcome.error).toContain('deletion ledger');
+    expect(db.log).not.toContain('BEGIN');
+  });
+
+  it('a rehearsal writes nothing to the ledger', async () => {
+    await purgeBusiness(TENANT, { rehearse: true, deleteFiles: () => Promise.resolve(0) });
+    expect(ledger.entries).toEqual([]);
   });
 });
 

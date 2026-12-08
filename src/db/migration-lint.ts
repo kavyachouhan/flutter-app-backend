@@ -126,3 +126,30 @@ export function tenantTableProblems(sql: string): string[] {
   }
   return problems;
 }
+
+/**
+ * BillBanaoo's own billing records (what tenants pay for their plan) are the
+ * company's statutory books: kept 8 financial years (Companies Act s.128(5))
+ * and 72 months under GST. The account purge (app.purge_deleted_business)
+ * deletes every row with a tenant_id in schemas public and app, so such a
+ * table there would be erased when its tenant deletes the business. They must
+ * live in schema `billing`, which the purge never reads.
+ */
+const BILLING_TABLE = /(^|_)(billing|subscription_(invoice|payment|receipt|charge)s?|platform_invoices?)(_|$)/i;
+
+export function purgeExposureProblems(sql: string): string[] {
+  const code = stripNoise(sql);
+  const problems: string[] = [];
+  for (const m of code.matchAll(
+    /CREATE TABLE\s+(?:IF NOT EXISTS\s+)?(?:(public|app|billing)\.)?([a-z_][a-z0-9_]*)\s*\(/gi,
+  )) {
+    const schema = (m[1] ?? 'public').toLowerCase();
+    const table = m[2] as string;
+    if (schema !== 'billing' && BILLING_TABLE.test(table)) {
+      problems.push(
+        `${table} looks like BillBanaoo's own billing records; create it in schema billing, out of the account purge's reach`,
+      );
+    }
+  }
+  return problems;
+}

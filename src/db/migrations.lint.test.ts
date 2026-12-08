@@ -3,6 +3,7 @@ import { fileURLToPath } from 'node:url';
 import { describe, expect, it } from 'vitest';
 import {
   FIRST_STRICT_MIGRATION,
+  purgeExposureProblems,
   tenantTableProblems,
   unapprovedDestructive,
 } from './migration-lint.js';
@@ -66,6 +67,10 @@ describe('migrations from 0023 on', () => {
     });
 
     if (strict) {
+      it(`${file} keeps BillBanaoo's own billing tables out of the account purge`, () => {
+        expect(purgeExposureProblems(sql)).toEqual([]);
+      });
+
       it(`${file} removes or rewrites no existing data without saying so`, () => {
         // Drops, deletes, un-WHERE'd updates, renames and type changes each need an explicit
         // `-- destructive-ok: <KIND> — <reason>` line, so a reviewer sees the decision.

@@ -545,37 +545,113 @@ export async function remove(objectKey: string): Promise<void> {
 
 /**
  * Deletes every stored file of a business — for the account purge only, run
- * by an operator outside any request (so no tenant context is checked).
- * Keys are `{tenantId}/{kind}/{file}`, so listing each kind's folder finds
- * them all. Returns how many files were deleted.
+ * outside any request (so no tenant context is checked). Walks everything
+ * under `{tenantId}/`, folders included, so a file under a kind added later —
+ * or under no known kind at all — is not left behind. Returns how many files
+ * were deleted; throws if any remain afterwards.
  */
 export async function removeAllForTenant(tenantId: string): Promise<number> {
   if (!/^[0-9a-f-]{36}$/i.test(tenantId)) throw new Error('removeAllForTenant needs a tenant id');
-  const bucket = env.SUPABASE_STORAGE_BUCKET;
-  let removed = 0;
-  for (const kind of OBJECT_KINDS) {
-    const prefix = `${tenantId}/${kind}`;
-    for (;;) {
-      // Always offset 0: each pass deletes what it listed, so the next page moves up.
-      const listed = await call(`/object/list/${bucket}`, {
-        method: 'POST',
-        headers: { 'content-type': 'application/json' },
-        body: JSON.stringify({ prefix, limit: 1000, offset: 0 }),
-      });
-      const names = ((await listed.json()) as { name?: string; id?: string | null }[])
-        // A null id is a "folder" placeholder, not a file.
-        .filter((o) => o.name && o.id !== null)
-        .map((o) => `${prefix}/${o.name}`);
-      if (names.length === 0) break;
-      await call(`/object/${bucket}`, {
-        method: 'DELETE',
-        headers: { 'content-type': 'application/json' },
-        body: JSON.stringify({ prefixes: names }),
-      });
-      removed += names.length;
-    }
+  const removed = await removeUnder(tenantId);
+  const left = await listUnder(tenantId);
+  if (left.files.length > 0 || left.folders.length > 0) {
+    throw new Error(`storage still holds objects under ${tenantId}/ after deletion`);
   }
   return removed;
+}
+
+const STORAGE_PAGE = 1000;
+
+/** One page of the direct children of [prefix]: files and sub-folders. */
+async function listUnder(prefix: string): Promise<{ files: string[]; folders: string[] }> {
+  const listed = await call(`/object/list/${env.SUPABASE_STORAGE_BUCKET}`, {
+    method: 'POST',
+    headers: { 'content-type': 'application/json' },
+    // Always offset 0: callers delete what they listed, so the next page moves up.
+    body: JSON.stringify({ prefix, limit: STORAGE_PAGE, offset: 0 }),
+  });
+  const entries = (await listed.json()) as { name?: string; id?: string | null }[];
+  const files: string[] = [];
+  const folders: string[] = [];
+  for (const e of entries) {
+    if (!e.name) continue;
+    // A null id is a "folder" placeholder, not a file.
+    (e.id === null ? folders : files).push(`${prefix}/${e.name}`);
+  }
+  return { files, folders };
+}
+
+async function removeUnder(prefix: string, depth = 0): Promise<number> {
+  if (depth > 8) throw new Error(`storage folders nested too deep under ${prefix}`);
+  let removed = 0;
+  for (;;) {
+    const { files, folders } = await listUnder(prefix);
+    for (const folder of folders) removed += await removeUnder(folder, depth + 1);
+    if (files.length > 0) {
+      await call(`/object/${env.SUPABASE_STORAGE_BUCKET}`, {
+        method: 'DELETE',
+        headers: { 'content-type': 'application/json' },
+        body: JSON.stringify({ prefixes: files }),
+      });
+      removed += files.length;
+    }
+    // A short page was the whole folder; a full one may have more behind it.
+    if (files.length + folders.length < STORAGE_PAGE) break;
+  }
+  return removed;
+}
+
+// ---------------------------------------------------------------------------
+// Operations records: small JSON files outside every tenant's prefix
+// ---------------------------------------------------------------------------
+
+/**
+ * Operations bookkeeping lives under `ops/`, which is no tenant's prefix:
+ * assertKeyBelongsToTenant refuses it for every client, and removeAllForTenant
+ * never reaches it. Used for the deletion ledger, which must outlive both the
+ * business and any database restore.
+ */
+const OPS_PREFIX = 'ops';
+
+function opsKey(folder: string, name: string): string {
+  if (!/^[a-z0-9-]+$/.test(folder) || !/^[A-Za-z0-9._-]+$/.test(name)) {
+    throw new Error(`bad ops record name ${folder}/${name}`);
+  }
+  return `${OPS_PREFIX}/${folder}/${name}`;
+}
+
+/** Writes (or overwrites) `ops/{folder}/{name}` with [record] as JSON. */
+export async function putOpsRecord(folder: string, name: string, record: unknown): Promise<void> {
+  await call(`/object/${env.SUPABASE_STORAGE_BUCKET}/${encodeKey(opsKey(folder, name))}`, {
+    method: 'POST',
+    headers: { 'content-type': 'application/json', 'x-upsert': 'true' },
+    body: JSON.stringify(record),
+  });
+}
+
+/** Every record in `ops/{folder}`, parsed. */
+export async function readOpsRecords<T>(folder: string): Promise<T[]> {
+  const prefix = opsKey(folder, 'x').slice(0, -2);
+  const names: string[] = [];
+  for (let offset = 0; ; offset += STORAGE_PAGE) {
+    const listed = await call(`/object/list/${env.SUPABASE_STORAGE_BUCKET}`, {
+      method: 'POST',
+      headers: { 'content-type': 'application/json' },
+      body: JSON.stringify({ prefix, limit: STORAGE_PAGE, offset }),
+    });
+    const page = (await listed.json()) as { name?: string; id?: string | null }[];
+    for (const e of page) if (e.name && e.id !== null) names.push(e.name);
+    if (page.length < STORAGE_PAGE) break;
+  }
+  const records: T[] = [];
+  for (const name of names) {
+    const response = await call(
+      `/object/${env.SUPABASE_STORAGE_BUCKET}/${encodeKey(opsKey(folder, name))}`,
+      { method: 'GET' },
+    );
+    records.push((await response.json()) as T);
+  }
+  return records;
 }
 
 /** Each path segment is encoded; the slashes between them are structural. */

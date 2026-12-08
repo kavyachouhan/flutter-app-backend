@@ -173,8 +173,12 @@ export async function refreshSession(refreshToken: string): Promise<Session> {
         { tenantId: record.tenantId, deviceId: record.deviceId },
         'Refresh token reuse detected',
       );
+      throw invalid();
     }
-    throw invalid();
+    // Revoked without a successor: logged out, or access was taken away. The
+    // app wipes its copy of the business when told which (accessLost).
+    const reason = await accessLostReason(record.tenantId, record.userId);
+    throw reason ? accessLost(reason) : invalid();
   }
   if (record.expiresAt <= new Date()) {
     throw new AuthError('The refresh token has expired.', ErrorCode.TOKEN_EXPIRED);
@@ -185,11 +189,11 @@ export async function refreshSession(refreshToken: string): Promise<Session> {
     (m) => m.tenantId === record.tenantId,
   );
 
-  return withTransaction(
+  const session = await withTransaction(
     async (tx) => {
       if (!membership) {
         await authRepository.revokeForUser(tx, record.userId, 'membership_removed');
-        throw invalid();
+        return undefined;
       }
       const device = await devicesRepository.findById(tx, record.deviceId);
       if (!device?.isActive) throw invalid();
@@ -201,6 +205,55 @@ export async function refreshSession(refreshToken: string): Promise<Session> {
     },
     { tenantId: record.tenantId, retries: 0 },
   );
+  if (session) return session;
+  // The revocation above is committed; now say why.
+  throw accessLost(
+    (await accessLostReason(record.tenantId, record.userId)) ?? 'membership_removed',
+  );
+}
+
+/**
+ * Why a person can no longer use a business, when it was taken from them
+ * rather than given up by logging out:
+ *   business_deleted    an owner deleted the business;
+ *   login_deleted       the person deleted their own sign-in;
+ *   membership_removed  an owner or manager removed them from the staff.
+ * Null when they are still a member (an ordinary logout or revoked token).
+ */
+export type AccessLostReason = 'business_deleted' | 'login_deleted' | 'membership_removed';
+
+async function accessLostReason(
+  tenantId: string,
+  userId: string,
+): Promise<AccessLostReason | null> {
+  const deletion = await withReadTransaction((tx) => accountDeletionReason(tx, tenantId, userId), {
+    tenantId,
+  });
+  if (deletion) return deletion;
+  const member = (await listTenantsForUser(userId)).some((m) => m.tenantId === tenantId);
+  return member ? null : 'membership_removed';
+}
+
+async function accountDeletionReason(
+  tx: Tx,
+  tenantId: string,
+  userId: string,
+): Promise<'business_deleted' | 'login_deleted' | null> {
+  const row = await tx.one<{ scope: 'business' | 'login' }>(
+    `SELECT scope FROM account_deletions
+     WHERE tenant_id = $1 AND (scope = 'business' OR user_id = $2)
+     ORDER BY (scope = 'business') DESC
+     LIMIT 1`,
+    [tenantId, userId],
+  );
+  if (!row) return null;
+  return row.scope === 'business' ? 'business_deleted' : 'login_deleted';
+}
+
+function accessLost(reason: AccessLostReason): AuthError {
+  return new AuthError('You no longer have access to this business.', ErrorCode.ACCOUNT_DISABLED, {
+    details: { reason },
+  });
 }
 
 export async function logout(allDevices: boolean): Promise<void> {

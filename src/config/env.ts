@@ -87,6 +87,18 @@ const envSchema = z.object({
   // these bound one request's work, not the size of an import.
   // When the API purges businesses whose owners deleted them: "HH:MM" Indian
   // time, daily (default 02:00), or "off". See modules/account/purge-scheduler.ts.
+  // Days between a business deletion request and the purge's deadline. The
+  // Privacy Policy promises 30; never more.
+  ACCOUNT_PURGE_WITHIN_DAYS: z.preprocess(blankToUndefined, positiveInt.max(30).default(30)),
+  // How long the proof that a deletion was asked for and done is kept (ids and
+  // dates only). At least a year; default three.
+  ACCOUNT_DELETION_RECORD_RETENTION_DAYS: z.preprocess(
+    blankToUndefined,
+    positiveInt.min(365).default(1095),
+  ),
+  // IP addresses in the audit trail are cleared after this many days (CERT-In
+  // asks for 180 days of logs; nothing needs them longer).
+  AUDIT_IP_RETENTION_DAYS: z.preprocess(blankToUndefined, positiveInt.min(1).default(180)),
   ACCOUNT_PURGE_DAILY_AT: optional(
     z.string().regex(/^(off|([01]\d|2[0-3]):[0-5]\d)$/, 'must be HH:MM (24-hour) or off'),
   ),

@@ -17,11 +17,13 @@ import { CUSTOMER_COLUMNS, SUPPLIER_COLUMNS } from '../../domain/import/party-co
 import { resolveLabels } from '../../domain/labels/resolve.js';
 import { stateNameFor } from '../../domain/print/states.js';
 import { LABEL_TEMPLATES, labelsPerPage } from '../../domain/labels/templates.js';
-import { NotFoundError } from '../../lib/errors.js';
+import { requireAuthContext } from '../../lib/context.js';
+import { ErrorCode, ForbiddenError, NotFoundError } from '../../lib/errors.js';
 import { upload } from '../../lib/storage.js';
 import { accessibleOutletIds, assertOutletAccess } from '../../middleware/authorize.js';
 import { assertFeature } from '../entitlements/entitlements.js';
 import { tenantsRepository } from '../tenants/tenants.repository.js';
+import { archiveReadme, buildArchiveSheets, type ArchiveSheetSummary } from './archive.js';
 import { exportsRepository } from './exports.repository.js';
 import type { CreateExportBody, LabelPayloadBody } from './exports.schemas.js';
 import {
@@ -251,6 +253,7 @@ async function invoicesSheet(tx: Tx, body: CreateExportBody): Promise<SheetSpec>
  * pooled connection is not held across a network call.
  */
 export async function createExport(body: CreateExportBody) {
+  if (body.kind === 'archive') return createArchive(body);
   if (body.outletId) assertOutletAccess(body.outletId);
 
   const { sheet, rowCount, filename } = await withReadTransaction(async (tx) => {
@@ -278,6 +281,46 @@ export async function createExport(body: CreateExportBody) {
   };
 }
 
+/**
+ * Every record of the business, one sheet per kind (archive.ts).
+ *
+ * Owner only: it is the whole business in one file. Not behind a plan
+ * feature: the records are the business's own, and it may be legally bound
+ * to keep them after it stops paying or deletes its account.
+ */
+async function createArchive(body: CreateExportBody) {
+  if (requireAuthContext().role !== 'owner') {
+    throw new ForbiddenError(
+      'Only an owner can download all of the business records.',
+      ErrorCode.INSUFFICIENT_ROLE,
+    );
+  }
+  const range = { from: body.from, to: body.to };
+  const { sheets, summary, businessName } = await withReadTransaction(
+    async (tx) => {
+      const tenant = await tenantsRepository.findCurrent(tx);
+      if (!tenant) throw new NotFoundError('Tenant');
+      const built = await buildArchiveSheets(tx, range, MAX_ROWS);
+      return { ...built, businessName: tenant.name };
+    },
+    // One snapshot for every sheet, so the file agrees with itself.
+    { isolation: 'repeatable_read' },
+  );
+
+  const buffer = await buildWorkbook([archiveReadme(businessName, range, summary), ...sheets]);
+  const objectKey = await upload('export', SPREADSHEET_CONTENT_TYPE, buffer);
+  const period = body.from || body.to ? `-${body.from ?? 'start'}-to-${body.to ?? 'today'}` : '';
+  return {
+    objectKey,
+    filename: `all-records${period}-${new Date().toISOString().slice(0, 10)}.xlsx`,
+    kind: body.kind,
+    rowCount: summary.reduce((n, s) => n + s.rows, 0),
+    truncated: summary.some((s) => s.truncated),
+    sizeBytes: buffer.byteLength,
+    sheets: summary satisfies ArchiveSheetSummary[],
+  };
+}
+
 function buildSheet(tx: Tx, body: CreateExportBody): Promise<SheetSpec> {
   switch (body.kind) {
     case 'items':
@@ -291,6 +334,8 @@ function buildSheet(tx: Tx, body: CreateExportBody): Promise<SheetSpec> {
       return stockSheet(tx, body.outletId as string);
     case 'invoices':
       return invoicesSheet(tx, body);
+    case 'archive':
+      throw new Error('an archive is built by createArchive');
   }
 }
 

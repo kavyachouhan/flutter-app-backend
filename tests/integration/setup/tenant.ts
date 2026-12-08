@@ -16,7 +16,7 @@ interface DevLoginResult {
 
 interface OnboardResult {
   tenant: { id: string; name: string };
-  session: { accessToken: string; userId: string; deviceId: string };
+  session: { accessToken: string; refreshToken: string; userId: string; deviceId: string };
 }
 
 const app = createApp();
@@ -49,6 +49,7 @@ export interface TenantFixture {
   userId: string;
   deviceId: string;
   accessToken: string;
+  refreshToken: string;
   phone: string;
   get: (path: string) => request.Test;
   post: (path: string) => request.Test;
@@ -104,6 +105,7 @@ export async function createTenant(options: TenantOptions = {}): Promise<TenantF
     userId: session.userId,
     deviceId: session.deviceId,
     accessToken: session.accessToken,
+    refreshToken: session.refreshToken,
     phone,
     get: (path) => request(app).get(path).set('Authorization', auth),
     post: (path) => request(app).post(path).set('Authorization', auth),
