@@ -37,6 +37,18 @@ describe('startAccountPurgeSchedule', () => {
   });
   afterEach(() => vi.useRealTimers());
 
+  // The upkeep after each run, stubbed: it talks to the database.
+  const housekeep = vi.fn(() => Promise.resolve());
+
+  it('runs the deletion upkeep after every purge run', async () => {
+    housekeep.mockClear();
+    const { run } = recorder();
+    const schedule = startAccountPurgeSchedule(run, '02:00', housekeep);
+    await vi.advanceTimersByTimeAsync(11 * HOUR); // catch-up, then 02:00 IST
+    expect(housekeep).toHaveBeenCalledTimes(2);
+    schedule.stop();
+  });
+
   const recorder = () => {
     const calls: PurgeOptions[] = [];
     const run = vi.fn((options: PurgeOptions): Promise<PurgeOutcome[]> => {
@@ -48,7 +60,7 @@ describe('startAccountPurgeSchedule', () => {
 
   it('catches up shortly after start-up, for anything promised within a few days', async () => {
     const { calls, run } = recorder();
-    const schedule = startAccountPurgeSchedule(run, '02:00');
+    const schedule = startAccountPurgeSchedule(run, '02:00', housekeep);
     await vi.advanceTimersByTimeAsync(60_000);
     expect(calls).toHaveLength(1);
     expect(calls[0]?.dueBy?.getTime()).toBe(Date.now() + CATCH_UP_DAYS * 24 * HOUR);
@@ -57,7 +69,7 @@ describe('startAccountPurgeSchedule', () => {
 
   it('then purges everything due at 02:00 IST, every day', async () => {
     const { calls, run } = recorder();
-    const schedule = startAccountPurgeSchedule(run, '02:00');
+    const schedule = startAccountPurgeSchedule(run, '02:00', housekeep);
     await vi.advanceTimersByTimeAsync(11 * HOUR); // to 02:00 IST
     expect(calls).toHaveLength(2);
     expect(calls[1]).toEqual({});
@@ -74,7 +86,7 @@ describe('startAccountPurgeSchedule', () => {
           finish = () => resolve([]);
         }),
     );
-    const schedule = startAccountPurgeSchedule(run, '15:02'); // 2 minutes after start
+    const schedule = startAccountPurgeSchedule(run, '15:02', housekeep); // 2 minutes after start
     await vi.advanceTimersByTimeAsync(60_000); // catch-up starts, and hangs
     await vi.advanceTimersByTimeAsync(60_000); // daily time arrives
     expect(run).toHaveBeenCalledTimes(1);
@@ -84,7 +96,7 @@ describe('startAccountPurgeSchedule', () => {
 
   it('keeps going after a run that throws', async () => {
     const run = vi.fn(() => Promise.reject(new Error('database unreachable')));
-    const schedule = startAccountPurgeSchedule(run, '02:00');
+    const schedule = startAccountPurgeSchedule(run, '02:00', housekeep);
     await vi.advanceTimersByTimeAsync(11 * HOUR + 24 * HOUR);
     expect(run).toHaveBeenCalledTimes(3); // catch-up, tonight, tomorrow night
     schedule.stop();
@@ -92,14 +104,14 @@ describe('startAccountPurgeSchedule', () => {
 
   it('"off" schedules nothing', async () => {
     const { run } = recorder();
-    startAccountPurgeSchedule(run, 'off');
+    startAccountPurgeSchedule(run, 'off', housekeep);
     await vi.advanceTimersByTimeAsync(48 * HOUR);
     expect(run).not.toHaveBeenCalled();
   });
 
   it('stop() cancels what is scheduled', async () => {
     const { run } = recorder();
-    startAccountPurgeSchedule(run, '02:00').stop();
+    startAccountPurgeSchedule(run, '02:00', housekeep).stop();
     await vi.advanceTimersByTimeAsync(48 * HOUR);
     expect(run).not.toHaveBeenCalled();
   });

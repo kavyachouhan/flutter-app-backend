@@ -1,4 +1,4 @@
-import { Counter, Histogram, collectDefaultMetrics, register } from 'prom-client';
+import { Counter, Gauge, Histogram, collectDefaultMetrics, register } from 'prom-client';
 import type { Request, RequestHandler } from 'express';
 import { env } from '../config/env.js';
 
@@ -18,6 +18,14 @@ export const businessEvents = new Counter({
   name: `${env.METRICS_PREFIX}business_events_total`,
   help: 'Domain events such as invoices issued and voided',
   labelNames: ['event'] as const,
+  registers: [register],
+});
+
+// Business deletions past their promised purge date (Privacy Policy: 30 days).
+// Anything above 0 is a broken promise in the making: alert on it.
+export const accountPurgeOverdue = new Gauge({
+  name: `${env.METRICS_PREFIX}account_purge_overdue`,
+  help: 'Business deletion requests past their purge deadline and not yet purged',
   registers: [register],
 });
 

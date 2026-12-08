@@ -25,6 +25,8 @@
     "migrate:deploy": "node dist/db/migrate.js up",
     "purge:accounts": "tsx --env-file=.env.development src/db/purge-deleted-accounts.ts",
     "purge:accounts:deploy": "node dist/db/purge-deleted-accounts.js",
+    "account:delete": "tsx --env-file=.env.development src/db/request-account-deletion.ts",
+    "account:delete:deploy": "node dist/db/request-account-deletion.js",
     "db:bootstrap:deploy": "node dist/db/bootstrap.js",
     "test": "vitest run",
     "test:watch": "vitest",

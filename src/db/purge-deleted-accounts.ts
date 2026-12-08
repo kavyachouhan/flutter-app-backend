@@ -7,6 +7,10 @@
  *   npm run purge:accounts -- --rehearse    do every delete, then roll back
  *   npm run purge:accounts -- --execute     purge now
  *   ... --tenant <id>                       only that business
+ *   npm run purge:accounts -- --reconcile   after a database restore: close
+ *                                           again every business the deletion
+ *                                           ledger says was deleted, then
+ *                                           purge them (run before traffic)
  *
  * Uses the API's own database connection: the privileged step is the
  * `app.purge_deleted_business` function (migration 0051), so no owner
@@ -14,7 +18,14 @@
  * listed or purged. See modules/account/purge.ts for how one is purged.
  */
 import { closePool } from './pool.js';
-import { listDueDeletions, purgeBusiness, type PurgeOutcome } from '../modules/account/purge.js';
+import { closeRedis, connectRedis } from '../cache/redis.js';
+import {
+  listDueDeletions,
+  purgeBusiness,
+  purgeDueDeletions,
+  reconcileDeletionLedger,
+  type PurgeOutcome,
+} from '../modules/account/purge.js';
 
 type Mode = 'list' | 'execute' | 'rehearse';
 
@@ -33,6 +44,10 @@ function describe(o: PurgeOutcome): string {
 
 async function main(): Promise<void> {
   const args = process.argv.slice(2);
+  if (args.includes('--reconcile')) {
+    await reconcile();
+    return;
+  }
   const mode: Mode = args.includes('--execute')
     ? 'execute'
     : args.includes('--rehearse')
@@ -70,6 +85,27 @@ async function main(): Promise<void> {
     }
   } finally {
     await closePool();
+  }
+}
+
+async function reconcile(): Promise<void> {
+  try {
+    // Re-closing revokes access tokens, which lives in Redis.
+    await connectRedis();
+    const outcomes = await reconcileDeletionLedger();
+    console.log(`${outcomes.length} business(es) in the deletion ledger.`);
+    for (const o of outcomes) {
+      console.log(`${o.tenantId}  ${o.status}${o.error ? `: ${o.error}` : ''}`);
+      if (o.status === 'failed') process.exitCode = 1;
+    }
+    const purged = await purgeDueDeletions({ dueBy: new Date() });
+    for (const p of purged) {
+      console.log(`${p.tenantId}  ${describe(p)}`);
+      if (p.status === 'failed') process.exitCode = 1;
+    }
+  } finally {
+    await closePool();
+    await closeRedis();
   }
 }
 

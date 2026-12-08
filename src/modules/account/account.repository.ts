@@ -66,6 +66,43 @@ export const accountRepository = {
     return rows.map((r) => r.userId);
   },
 
+  /**
+   * Locks the business row for the rest of the transaction; false when it is
+   * already closed. Serialises deletion requests against each other.
+   */
+  async lockOpenTenant(tx: Tx, tenantId: string): Promise<boolean> {
+    const row = await tx.one<{ id: string }>(
+      `SELECT id FROM tenants
+       WHERE id = $1 AND status = 'active' AND deleted_at IS NULL
+       FOR UPDATE`,
+      [tenantId],
+    );
+    return row !== undefined;
+  },
+
+  /** The business row, locked, whatever its status; undefined when it does not exist. */
+  lockTenant(tx: Tx, tenantId: string): Promise<{ status: string } | undefined> {
+    return tx.one<{ status: string }>('SELECT status FROM tenants WHERE id = $1 FOR UPDATE', [
+      tenantId,
+    ]);
+  },
+
+  /** Whether the current business already has a whole-business deletion request. */
+  async hasBusinessDeletion(tx: Tx): Promise<boolean> {
+    const row = await tx.one<{ id: string }>(
+      "SELECT id FROM account_deletions WHERE tenant_id = app.current_tenant_id() AND scope = 'business'",
+    );
+    return row !== undefined;
+  },
+
+  /**
+   * The person's IP addresses and device names out of the current business's
+   * audit trail (migration 0062). The rows themselves stay.
+   */
+  async scrubUserAudit(tx: Tx, userId: string): Promise<void> {
+    await tx.query('SELECT app.scrub_user_audit($1)', [userId]);
+  },
+
   /** Closes the business: sign-in stops finding it (app.find_memberships_for_login). */
   async closeTenant(tx: Tx, tenantId: string): Promise<void> {
     await tx.query(
@@ -81,6 +118,7 @@ export const accountRepository = {
       tenantId: string;
       userId: string;
       scope: 'business' | 'login';
+      channel: 'app' | 'support';
       /** Days from now the purge must have run by. 0 for a request that is complete when made. */
       purgeWithinDays: number;
       purged: boolean;
@@ -89,10 +127,18 @@ export const accountRepository = {
     // Dates from the database clock, so the CHECK (due >= requested) can never
     // trip on a difference between this server's clock and the database's.
     const row = await tx.one<{ purgeDueAt: Date }>(
-      `INSERT INTO account_deletions (id, tenant_id, user_id, scope, purge_due_at, purged_at)
-       VALUES ($1, $2, $3, $4, now() + make_interval(days => $5), CASE WHEN $6 THEN now() END)
+      `INSERT INTO account_deletions (id, tenant_id, user_id, scope, channel, purge_due_at, purged_at)
+       VALUES ($1, $2, $3, $4, $5, now() + make_interval(days => $6), CASE WHEN $7 THEN now() END)
        RETURNING purge_due_at AS "purgeDueAt"`,
-      [entry.id, entry.tenantId, entry.userId, entry.scope, entry.purgeWithinDays, entry.purged],
+      [
+        entry.id,
+        entry.tenantId,
+        entry.userId,
+        entry.scope,
+        entry.channel,
+        entry.purgeWithinDays,
+        entry.purged,
+      ],
     );
     if (!row) throw new Error('account_deletions insert returned no row');
     return row;

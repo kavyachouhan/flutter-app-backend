@@ -2,7 +2,19 @@ import { z } from 'zod';
 import { LABEL_TEMPLATE_KEYS } from '../../domain/labels/templates.js';
 import { isoDate } from '../../lib/validators.js';
 
-export const EXPORT_KINDS = ['items', 'customers', 'suppliers', 'stock', 'invoices'] as const;
+/**
+ * `archive` is every record of the business in one workbook (archive.ts): what
+ * an owner takes before deleting the business. from/to, when given, limit its
+ * transactions to that period; master data is always whole.
+ */
+export const EXPORT_KINDS = [
+  'items',
+  'customers',
+  'suppliers',
+  'stock',
+  'invoices',
+  'archive',
+] as const;
 
 export const createExportBody = z
   .object({

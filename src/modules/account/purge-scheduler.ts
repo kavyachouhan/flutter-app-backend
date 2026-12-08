@@ -1,7 +1,8 @@
 /**
  * Runs the account purge inside the API, daily at ACCOUNT_PURGE_DAILY_AT
- * (Indian time; default 02:00, when hardly anyone is billing — the purge
- * briefly blocks writes to the tables it empties). `off` disables it.
+ * (Indian time; default 02:00, when hardly anyone is billing). `off` disables
+ * it. Each run is followed by the deletion upkeep: old audit IP addresses
+ * cleared, old proofs of deletion removed, the overdue gauge refreshed.
  *
  * Safe with any number of API instances: they may all start a run, but each
  * business is purged once (the purge function locks its deletion request and
@@ -14,7 +15,12 @@
  */
 import { env } from '../../config/env.js';
 import { createLogger } from '../../lib/logger.js';
-import { purgeDueDeletions, type PurgeOptions, type PurgeOutcome } from './purge.js';
+import {
+  purgeDueDeletions,
+  runDeletionHousekeeping,
+  type PurgeOptions,
+  type PurgeOutcome,
+} from './purge.js';
 
 const log = createLogger('account-purge');
 
@@ -46,6 +52,7 @@ export interface PurgeSchedule {
 export function startAccountPurgeSchedule(
   run: (options: PurgeOptions) => Promise<PurgeOutcome[]> = purgeDueDeletions,
   at: string = env.ACCOUNT_PURGE_DAILY_AT ?? '02:00',
+  housekeeping: () => Promise<void> = runDeletionHousekeeping,
 ): PurgeSchedule {
   if (at === 'off') {
     log.info('Account purge schedule is off (ACCOUNT_PURGE_DAILY_AT=off)');
@@ -62,6 +69,7 @@ export function startAccountPurgeSchedule(
     try {
       const outcomes = await run(options);
       report(label, outcomes);
+      await housekeeping();
     } catch (error) {
       // The database or storage is unreachable. The next run tries again.
       log.error({ err: error }, `Account purge (${label}) could not run`);

@@ -67,6 +67,7 @@ export default tseslint.config(
       'src/db/preflight/**/*.ts',
       'src/db/gst/rules-cli.ts',
       'src/db/purge-deleted-accounts.ts',
+      'src/db/request-account-deletion.ts',
       'tests/integration/setup/write-env-file.ts',
       'eslint.config.js',
     ],

@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import {
   findDestructive,
+  purgeExposureProblems,
   stripNoise,
   tenantTableProblems,
   unapprovedDestructive,
@@ -84,5 +85,16 @@ describe('migration lint helpers', () => {
       CREATE POLICY tenant_isolation ON t USING (true);
     `;
     expect(tenantTableProblems(optOutWithRls)).toEqual([]);
+  });
+
+  it("keeps BillBanaoo's own billing tables out of the purged schemas", () => {
+    expect(purgeExposureProblems('CREATE TABLE subscription_invoices (id UUID);')).toHaveLength(1);
+    expect(purgeExposureProblems('CREATE TABLE public.billing_events (id UUID);')).toHaveLength(1);
+    expect(purgeExposureProblems('CREATE TABLE billing.subscription_invoices (id UUID);')).toEqual(
+      [],
+    );
+    // A tenant's own bills are not BillBanaoo's billing.
+    expect(purgeExposureProblems('CREATE TABLE invoices (id UUID);')).toEqual([]);
+    expect(purgeExposureProblems('CREATE TABLE subscriptions (id UUID);')).toEqual([]);
   });
 });
